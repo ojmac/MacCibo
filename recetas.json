@@ -7350,6 +7350,234 @@
     "cuchara"
    ],
    "tipo": "plato"
+  },
+  {
+   "id": "caldo-pollo",
+   "apodo": "El caldo de la abuela",
+   "titulo": "Caldo de pollo casero",
+   "categoria": "Salsas y bases",
+   "descripcion": "Caldo de carcasa y muslo con verduras, hervido suave y desgrasado en frío. Sale para sopas, arroces y guisos de toda la semana.",
+   "raciones": 8,
+   "unidad": "tazas (unos 2 l)",
+   "porcion": "1 taza (250 ml)",
+   "tiempo": "2 h 30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 2,
+     "nombre": "carcasas de pollo"
+    },
+    {
+     "cant": 1,
+     "nombre": "muslo de pollo (o 2 alitas)"
+    },
+    {
+     "cant": 1,
+     "nombre": "hueso de jamón (opcional)"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla, en mitades"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro, la parte blanca y algo de verde"
+    },
+    {
+     "cant": 1,
+     "nombre": "rama de apio"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 6,
+     "nombre": "granos de pimienta"
+    },
+    {
+     "cant": 3,
+     "ud": "l",
+     "nombre": "agua fría"
+    },
+    {
+     "nombre": "sal, al final y al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Lavar el pollo",
+     "texto": "Enjuaga carcasas y muslo con agua fría y quítales los restos de sangre o grasa suelta."
+    },
+    {
+     "titulo": "A la olla en frío",
+     "texto": "Pollo (y el hueso de jamón si lo usas) en la olla con el agua fría. Que empiece a calentar a fuego medio."
+    },
+    {
+     "titulo": "Espumar",
+     "texto": "Cuando rompa a hervir, baja el fuego y quita con una espumadera la espuma gris que sube. Así sale limpio.",
+     "seg": 600
+    },
+    {
+     "titulo": "Verduras y a fuego suave",
+     "texto": "Añade cebolla, zanahorias, puerro, apio, laurel y pimienta. Fuego mínimo, que solo tiemble, sin hervir a borbotones. Tapa a medias.",
+     "seg": 7200
+    },
+    {
+     "titulo": "Colar",
+     "texto": "Cuela por un colador fino. Desmiga la carne del muslo y guárdala para la sopa o una ensalada."
+    },
+    {
+     "titulo": "Desgrasar",
+     "texto": "Deja enfriar y mételo en la nevera. La grasa sube y cuaja arriba: quítala con una cuchara.",
+     "seg": 21600
+    },
+    {
+     "titulo": "Sal y guardar",
+     "texto": "Sala solo al usarlo, según el plato. En la nevera aguanta 4 días; en el congelador, en táperes o bolsas de 500 ml, unos 3 meses."
+    }
+   ],
+   "notas": [
+    "Agua siempre fría al principio y fuego suave: así sale claro y no turbio.",
+    "Con la olla rápida: 40 min desde que sube la válvula, y espuma antes de cerrar.",
+    "Sin sal se puede usar para cualquier cosa: sopa, arroz, risotto, cremas."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Se toma solo, en taza y caliente",
+    "porque": "Día de diario: entona y casi no suma calorías.",
+    "alt": "Con un chorrito de jerez fino, como en el consomé."
+   },
+   "kcal": 40,
+   "prot": 5,
+   "grupos": [
+    "ave",
+    "cuchara"
+   ],
+   "tipo": "salsa"
+  },
+  {
+   "id": "caldo-huesos",
+   "apodo": "El caldo que cuaja",
+   "titulo": "Caldo de huesos",
+   "categoria": "Salsas y bases",
+   "descripcion": "Huesos de ternera tostados al horno y cocidos muchas horas con un chorro de vinagre. Sale oscuro, sabroso y con mucha gelatina.",
+   "raciones": 8,
+   "unidad": "tazas (unos 2 l)",
+   "porcion": "1 taza (250 ml)",
+   "tiempo": "8-12 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1.5,
+     "ud": "kg",
+     "nombre": "huesos de ternera variados (rodilla, caña con tuétano, y alguno con carne)"
+    },
+    {
+     "cant": 1,
+     "nombre": "pata o manita de cerdo, partida (opcional, da más gelatina)"
+    },
+    {
+     "cant": 1,
+     "nombre": "hueso de jamón (opcional)"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla, en mitades con la piel"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro"
+    },
+    {
+     "cant": 1,
+     "nombre": "cabeza de ajos, partida por la mitad"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "cant": 8,
+     "nombre": "granos de pimienta"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "vinagre de vino o de manzana"
+    },
+    {
+     "cant": 3.5,
+     "ud": "l",
+     "nombre": "agua fría"
+    },
+    {
+     "nombre": "sal, al final y al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Tostar los huesos",
+     "texto": "Huesos en una bandeja de horno a 200 °C, con la cebolla y las zanahorias, hasta que estén bien dorados. Dales la vuelta a mitad.",
+     "seg": 2400
+    },
+    {
+     "titulo": "Escaldar la pata",
+     "texto": "Si usas pata de cerdo, hiérvela 5 minutos aparte, tira esa agua y enjuágala. Así el caldo no sale turbio.",
+     "seg": 300
+    },
+    {
+     "titulo": "A la olla con vinagre",
+     "texto": "Todo a la olla con el agua fría y el vinagre. Rasca el fondo de la bandeja con un poco de agua y échalo también, que ahí está el sabor. Deja reposar 30 minutos antes de encender.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Espumar",
+     "texto": "Fuego medio hasta que hierva y quita la espuma con la espumadera.",
+     "seg": 900
+    },
+    {
+     "titulo": "Cocción larga",
+     "texto": "Añade puerro, ajos, laurel y pimienta. Fuego mínimo, tapado a medias, entre 8 y 12 horas. Si baja mucho, añade agua caliente para que los huesos sigan cubiertos.",
+     "seg": 28800
+    },
+    {
+     "titulo": "Colar y desgrasar",
+     "texto": "Cuela fino, deja enfriar y a la nevera. Quita la capa de grasa de arriba. Si ha salido bien, por debajo estará cuajado como gelatina.",
+     "seg": 21600
+    },
+    {
+     "titulo": "Sal y guardar",
+     "texto": "Sala al usarlo. Nevera 5 días; congelador 3 meses, en táperes o cubiteras."
+    }
+   ],
+   "notas": [
+    "Con la olla rápida: 2 horas desde que sube la válvula, tras tostar los huesos.",
+    "El vinagre no se nota en el sabor: ayuda a sacar la gelatina de los huesos.",
+    "Que cuaje en frío es la señal buena; al calentarlo vuelve a ser líquido.",
+    "Pide los huesos troceados en la carnicería: sueltan más."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Se toma solo, en taza y caliente",
+    "porque": "Para entonar o abrir la cena: sacia y apenas tiene calorías.",
+    "alt": "Con un chorrito de jerez o una piel de limón."
+   },
+   "kcal": 50,
+   "prot": 9,
+   "grupos": [
+    "carne",
+    "cuchara"
+   ],
+   "tipo": "salsa"
   }
  ]
 }
