@@ -281,3 +281,4 @@ body.detail #view{padding-bottom:0}
 @media (min-width:900px){ .grid{grid-template-columns:repeat(3,1fr)} }
 .slot .rt{display:block;color:var(--mut);font-weight:600}
 .dhero .ph small{display:none}
+.btn.gold.green{background:var(--bas);border-color:var(--bas)}

@@ -336,7 +336,8 @@ function renderSemana() {
         <button class="slot ${v ? "full" : ""}" data-slot="${i + k}"><small>${l}</small>
           ${v ? `<b>${esc(slotName(v))}</b>${r ? `<span class="nut">${r.apodo ? `<span class="rt">${esc(r.titulo)}</span>` : ""}${nut(r)}</span>` : `<span class="nut">Plato libre</span>`}` : `<span class="add">${I.plus} Elegir</span>`}
         </button>`; }).join("")}</section>`; }).join("")}</div>
-    <div class="cta"><button class="btn gold" id="tocart">${I.cart} A la compra</button><button class="btn" id="wclear">Vaciar semana</button></div>
+    <div class="cta"><button class="btn gold" id="tocart">${I.cart} A la compra</button><button class="btn gold green" id="tofit">${I.share} A Oscar Fit</button></div>
+    <div class="tools" style="margin:4px 0 10px"><button class="btn" id="wclear">Vaciar semana</button></div>
   </div>`;
   const re = () => { const y = scrollY; save(); renderSemana(); scrollTo(0, y); };
   $("#wprev").onclick = () => { wkOff--; renderSemana(); };
@@ -346,6 +347,17 @@ function renderSemana() {
   $("#auto").onclick = () => { autoPlan(w); re(); toast("Semana propuesta: cambia lo que no te apetezca"); };
   $("#wclear").onclick = () => { S.sem[mon] = {}; re(); };
   $$("[data-slot]").forEach(b => b.onclick = () => openPicker(mon, b.dataset.slot));
+  $("#tofit").onclick = async () => {
+    const d = {};
+    for (const [k, v] of Object.entries(w)) {
+      if (isTxt(v)) d[k] = { t: v.slice(4) };
+      else if (byId[v]) { const r = byId[v]; d[k] = { t: r.titulo, a: r.apodo || "", kcal: r.kcal, prot: r.prot, id: r.id }; }
+    }
+    if (!Object.keys(d).length) { toast("La semana está vacía"); return; }
+    const code = "MACCIBO-MENU:" + btoa(unescape(encodeURIComponent(JSON.stringify({ v: 1, mon, d }))));
+    try { await navigator.clipboard.writeText(code); toast("Menú copiado. En Oscar Fit: Hoy → Pegar menú de MacCibo"); }
+    catch (e) { sheetText(code); }
+  };
   $("#tocart").onclick = () => {
     const ids = Object.values(w).filter(v => byId[v]);
     if (!ids.length) { toast("La semana está vacía"); return; }
