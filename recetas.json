@@ -1,0 +1,7355 @@
+{
+ "version": 1,
+ "categorias": [
+  "Legumbres",
+  "Pescados",
+  "Carnes y salteados",
+  "Huevos y tortillas",
+  "Cremas y ensaladas",
+  "Guisos y cuchara",
+  "Masas y arroces",
+  "Verduras y guarniciones",
+  "Fríos y entrantes",
+  "Salsas y bases",
+  "Curados"
+ ],
+ "recetas": [
+  {
+   "id": "bullit",
+   "apodo": "El Bullit que lo cura todo",
+   "titulo": "Bullit valenciano con boniato",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Todo a la olla desde agua fría: verduras, boniato y huevo, aliñado en el plato.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 2,
+     "ud": "l",
+     "nombre": "agua fría"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimienta en grano"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "aceite de oliva (para el agua)"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla mediana, en cuartos"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo enteros, pelados"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias, en rodajas gruesas"
+    },
+    {
+     "cant": 2,
+     "nombre": "patatas medianas, chascadas en trozos"
+    },
+    {
+     "cant": 1,
+     "nombre": "boniato mediano, pelado y en trozos"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "judía verde plana, sin puntas ni hilos"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos"
+    },
+    {
+     "seccion": "Para aliñar en el plato"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "vinagre o zumo de limón"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cortar",
+     "texto": "Zanahoria en rodajas, patata chascada en trozos medianos, boniato del mismo tamaño que la patata y la judía en trozos largos."
+    },
+    {
+     "titulo": "Todo a la olla en frío",
+     "texto": "Agua fría con laurel, pimienta, aceite y sal. Echa cebolla, ajo, zanahoria, patata, judía y los huevos con cáscara. Fuego fuerte hasta que rompa a hervir.",
+     "seg": 600
+    },
+    {
+     "titulo": "Boniato",
+     "texto": "En cuanto hierva, baja a hervor suave y cuenta 5 minutos. Luego echa el boniato.",
+     "seg": 300
+    },
+    {
+     "titulo": "Sacar los huevos",
+     "texto": "5 minutos más (10 desde que hirvió) y saca los huevos a agua fría.",
+     "seg": 300
+    },
+    {
+     "titulo": "Terminar",
+     "texto": "Deja el resto al mismo hervor suave unos minutos más.",
+     "seg": 420
+    },
+    {
+     "titulo": "Comprobar y escurrir",
+     "texto": "Pincha patata y zanahoria: deben entrar sin resistencia. Escurre enseguida para que no se pase y guarda el caldo aparte."
+    },
+    {
+     "titulo": "Aliñar en el plato",
+     "texto": "Sirve con el huevo partido y aliña cada plato con aceite, vinagre y una pizca de sal."
+    }
+   ],
+   "notas": [
+    "Para varios días: escurrido, en táperes por raciones y a la nevera en cuanto esté tibio. Aguanta 3-4 días, siempre sin aliñar.",
+    "Huevo al día: 10 min en agua hirviendo para duro, 7 min para yema cremosa.",
+    "Judías frescas crudas: 5-7 días en nevera, sin lavar y con papel de cocina.",
+    "Con pescado: merluza o bacalao encima en los últimos 5 minutos."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Blanco joven valenciano de merseguera o un Verdejo de Rueda",
+    "porque": "Plato limpio y vegetal: pide frescura y algo de acidez, sin madera.",
+    "alt": "Agua con gas y limón, o una cerveza lager suave."
+   },
+   "kcal": 380,
+   "prot": 14,
+   "grupos": [
+    "verdura",
+    "huevo",
+    "cuchara"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "pollo-comino",
+   "apodo": "Pollo Marrakech Express",
+   "titulo": "Pollo guisado al pimentón y comino",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Pollo tierno en caldo rojizo con zanahoria y calabacín, de estilo marroquí.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "contramuslos de pollo deshuesados, en trozos"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "cant": 0.25,
+     "ud": "cdta",
+     "nombre": "pimienta negra molida"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla mediana, picada"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo, picados"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cdta",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cdta",
+     "nombre": "comino molido"
+    },
+    {
+     "cant": 400,
+     "ud": "ml",
+     "nombre": "caldo de pollo (o el del bullit)"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias, en rodajas gruesas"
+    },
+    {
+     "cant": 1,
+     "nombre": "calabacín mediano, en dados grandes"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Dorar el pollo",
+     "texto": "Salpimienta el pollo y dóralo en la cazuela con el aceite a fuego medio-alto, sin moverlo mucho. Sácalo y resérvalo.",
+     "seg": 360
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "En el mismo aceite, pocha la cebolla a fuego medio. Añade el ajo el último minuto.",
+     "seg": 420
+    },
+    {
+     "titulo": "Especias",
+     "texto": "Aparta del fuego y echa pimentón y comino. Remueve 20-30 segundos: el pimentón se quema enseguida y amarga.",
+     "seg": 30
+    },
+    {
+     "titulo": "Guisar con zanahoria",
+     "texto": "Vuelve al fuego con el caldo, el pollo y sus jugos y la zanahoria. Tapa y cuece a fuego suave.",
+     "seg": 900
+    },
+    {
+     "titulo": "Calabacín",
+     "texto": "Añade el calabacín y cuece destapado para que el caldo reduzca un poco.",
+     "seg": 600
+    },
+    {
+     "titulo": "Rectificar",
+     "texto": "Prueba de sal. Para espesar, aplasta un par de trozos de calabacín contra la cazuela."
+    }
+   ],
+   "notas": [
+    "Variantes: una pizca de cúrcuma o jengibre, tomate rallado en el sofrito, o cilantro y limón al final.",
+    "Va muy bien con arroz o cuscús."
+   ],
+   "maridaje": {
+    "tipo": "Rosado",
+    "vino": "Rosado de Navarra (garnacha)",
+    "porque": "Aguanta el comino y el pimentón sin tapar el pollo; fruta roja y frescura.",
+    "alt": "Tinto joven de garnacha, ligeramente fresco."
+   },
+   "kcal": 520,
+   "prot": 42,
+   "grupos": [
+    "ave",
+    "cuchara",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "carrilleras",
+   "apodo": "Las Mofletudas",
+   "titulo": "Carrilleras al vino tinto con ñora",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "En olla exprés, melosas, con salsa de verduras, vino y ñora.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "2 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1.2,
+     "ud": "kg",
+     "nombre": "carrilleras de cerdo, limpias de telilla"
+    },
+    {
+     "cant": 3,
+     "nombre": "ñoras o choriceros"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas grandes"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro (la parte blanca)"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento rojo"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates maduros, rallados"
+    },
+    {
+     "cant": 5,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 300,
+     "ud": "ml",
+     "nombre": "vino tinto"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "caldo de carne o agua"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "harina para enharinar"
+    },
+    {
+     "cant": 5,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce de la Vera"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "tomillo seco"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimienta negra molida"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Ñoras",
+     "texto": "Quita rabo y pepitas a las ñoras y ponlas en agua muy caliente. Sin tiempo: trocéalas y échalas directas al sofrito.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Sellar las carrilleras",
+     "texto": "Salpimienta, enharina y dora en tandas a fuego fuerte con el aceite, en la olla sin tapa, hasta que tengan costra. Resérvalas.",
+     "seg": 600
+    },
+    {
+     "titulo": "Sofrito lento",
+     "texto": "En el mismo aceite, pocha cebolla, puerro, zanahoria, pimiento y ajo, todo picado, hasta que empiecen a caramelizar.",
+     "seg": 900
+    },
+    {
+     "titulo": "Tomate, ñora y especias",
+     "texto": "Añade la carne de las ñoras, el tomate, el pimentón, el laurel y el tomillo. Cocina hasta que el tomate pierda el agua.",
+     "seg": 300
+    },
+    {
+     "titulo": "Reducir el vino",
+     "texto": "Sube el fuego, echa el vino, rasca el fondo y deja que reduzca a la mitad.",
+     "seg": 300
+    },
+    {
+     "titulo": "Olla exprés",
+     "texto": "Mete la carne con sus jugos y el caldo (más un chorrito del agua de las ñoras). Cierra y, cuando suba la válvula, cuenta 40 min a fuego medio-bajo (50 si es ternera).",
+     "seg": 2400
+    },
+    {
+     "titulo": "Despresurizar",
+     "texto": "Apaga y deja que la presión baje sola, sin forzar la válvula.",
+     "seg": 600
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Saca la carne y el laurel. Tritura la salsa y redúcela hasta que napee la cuchara. Prueba de sal.",
+     "seg": 480
+    },
+    {
+     "titulo": "Glasear y reposar",
+     "texto": "Devuelve la carne a la salsa, hervor suave bañándola por encima y luego tapada a reposar.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Una onza de chocolate negro o una cucharadita de miel al reducir le da brillo.",
+    "Con los recortes, verdura y una cucharadita de Bovril sale un caldo rápido.",
+    "Acompaña con puré o patatas en dados, y pan."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto de Jumilla (monastrell) o un Ribera del Duero crianza",
+    "porque": "La salsa de vino y ñora es potente y melosa: necesita un tinto con cuerpo y fruta madura.",
+    "alt": "Toro roble si lo quieres más intenso."
+   },
+   "kcal": 650,
+   "prot": 45,
+   "grupos": [
+    "carne",
+    "cuchara"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "ossobuco",
+   "apodo": "Ossobuco del Padrino",
+   "titulo": "Ossobuco alla milanese con risotto",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Ossobuco in bianco en olla exprés, gremolata de limón y anchoa, sobre risotto al azafrán.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "seccion": "Ossobuco"
+    },
+    {
+     "cant": 4,
+     "nombre": "rodajas de jarrete de 4 cm"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "harina de trigo"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimienta negra molida"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla mediana, picada fina"
+    },
+    {
+     "cant": 1,
+     "nombre": "zanahoria, picada fina"
+    },
+    {
+     "cant": 1,
+     "nombre": "rama de apio, picada fina"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "puerro, parte blanca, picado (opcional)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "vino blanco seco"
+    },
+    {
+     "cant": 300,
+     "ud": "ml",
+     "nombre": "caldo de carne caliente"
+    },
+    {
+     "seccion": "Gremolata"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo sin germen"
+    },
+    {
+     "cant": 1,
+     "nombre": "filete de anchoa en aceite"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón sin tratar (ralladura)"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "perejil picado"
+    },
+    {
+     "seccion": "Risotto"
+    },
+    {
+     "cant": 320,
+     "ud": "g",
+     "nombre": "arroz carnaroli, arborio o redondo"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla pequeña, picada fina"
+    },
+    {
+     "cant": 20,
+     "ud": "g",
+     "nombre": "mantequilla para rehogar"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "tuétano (opcional)"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino blanco seco"
+    },
+    {
+     "cant": 1.2,
+     "ud": "l",
+     "nombre": "caldo caliente"
+    },
+    {
+     "cant": 0.3,
+     "ud": "g",
+     "nombre": "azafrán en hebras"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "mantequilla fría en dados"
+    },
+    {
+     "cant": 80,
+     "ud": "g",
+     "nombre": "parmigiano rallado"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón (ralladura y unas gotas)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar la carne",
+     "texto": "Ata las rodajas con bramante o hazles cortes en el borde para que no se curven. Sécalas, salpimienta y enharina."
+    },
+    {
+     "titulo": "Dorar",
+     "texto": "Dora en tandas en aceite y mantequilla, en la misma olla, hasta tener costra. Resérvalas con su jugo.",
+     "seg": 600
+    },
+    {
+     "titulo": "Soffritto",
+     "texto": "Pocha cebolla, zanahoria, apio y puerro a fuego medio hasta que estén blandos.",
+     "seg": 540
+    },
+    {
+     "titulo": "Vino y caldo",
+     "texto": "Echa el vino, rasca el fondo y deja evaporar. Devuelve la carne y añade el caldo hasta un tercio o la mitad de su altura.",
+     "seg": 180
+    },
+    {
+     "titulo": "Presión",
+     "texto": "Cierra y, cuando suba la válvula, fuego medio-bajo. 35 min para ternera de 4 cm; 45 si es vaca o rodaja de 5 cm.",
+     "seg": 2100
+    },
+    {
+     "titulo": "Despresurizar",
+     "texto": "Apaga y deja bajar la presión sola. Si la carne no se separa del hueso, cierra y 10 min más.",
+     "seg": 600
+    },
+    {
+     "titulo": "Gremolata",
+     "texto": "Pica el ajo con la anchoa casi hasta hacer pasta, añade el perejil y por último la ralladura de limón. Al momento, que se oxida."
+    },
+    {
+     "titulo": "Caldo y azafrán",
+     "texto": "Calienta el caldo del risotto y deja el azafrán en un cazo de ese caldo. Si la salsa del ossobuco está líquida, redúcela destapada."
+    },
+    {
+     "titulo": "Pochar la base",
+     "texto": "Derrite la mantequilla (con el tuétano si lo usas) y pocha la cebolla sin que tome color.",
+     "seg": 360
+    },
+    {
+     "titulo": "Tostar el arroz",
+     "texto": "Añade el arroz y remueve hasta que esté brillante y nacarado.",
+     "seg": 120
+    },
+    {
+     "titulo": "Vino",
+     "texto": "Echa el vino y remueve hasta que se evapore.",
+     "seg": 90
+    },
+    {
+     "titulo": "Caldo cazo a cazo",
+     "texto": "Añade caldo caliente cazo a cazo, removiendo a menudo, a hervor suave.",
+     "seg": 600
+    },
+    {
+     "titulo": "Azafrán",
+     "texto": "Añade el caldo con azafrán y sigue. El arroz debe quedar tierno con un punto firme.",
+     "seg": 480
+    },
+    {
+     "titulo": "Mantecatura",
+     "texto": "Fuera del fuego, mantequilla fría, parmigiano, ralladura y unas gotas de limón. Remueve con energía hasta que quede cremoso.",
+     "seg": 60
+    },
+    {
+     "titulo": "Emplatar",
+     "texto": "Risotto en el plato, ossobuco encima con su salsa y la gremolata. Una cucharilla para el tuétano."
+    }
+   ],
+   "notas": [
+    "El ajo solo va crudo en la gremolata, nunca en el guiso.",
+    "Para 1,8 kg de carne, pon 6 raciones.",
+    "El risotto se come recién hecho. Si sobra, al día siguiente risotto al salto: aplastado y dorado en sartén con mantequilla."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Nebbiolo del Piamonte (Langhe) o un Barbera d'Alba",
+    "porque": "El maridaje clásico milanés: acidez para la mantequilla del risotto y taninos finos para el jarrete.",
+    "alt": "Si prefieres blanco, un Godello con algo de lías."
+   },
+   "kcal": 850,
+   "prot": 48,
+   "grupos": [
+    "carne",
+    "cereal"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "chiretas",
+   "apodo": "Chiretas del pastor gruñón",
+   "titulo": "Chiretas del Alto Aragón",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Tripa de cordero rellena de arroz, casquería, jamón y panceta, cocida en caldo.",
+   "raciones": 11,
+   "unidad": "chiretas",
+   "tiempo": "3 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "tripa o panza de cordero, limpia"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vinagre o zumo de limón (para limpiar)"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "pulmón (bofe) de cordero"
+    },
+    {
+     "cant": 1,
+     "nombre": "corazón de cordero"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "jamón serrano en taquitos"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "panceta o tocino"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "arroz redondo crudo"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "perejil picado"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "canela molida"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimienta blanca molida"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "seccion": "Caldo"
+    },
+    {
+     "cant": 4,
+     "ud": "l",
+     "nombre": "agua"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Limpiar la tripa",
+     "texto": "Dale la vuelta, raspa y lava muy bien. Déjala en agua fría con el vinagre. Es el paso clave: si no queda limpia, sabe mal.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Coser las bolsas",
+     "texto": "Corta cuadrados de 12-15 cm, dóblalos y cose dos lados con hilo de bridar."
+    },
+    {
+     "titulo": "Relleno",
+     "texto": "Pica a cuchillo pulmón, corazón, jamón y panceta. Mezcla con el arroz crudo, ajo, perejil, canela, pimienta y sal."
+    },
+    {
+     "titulo": "Rellenar sin pasarse",
+     "texto": "Solo hasta la mitad o dos tercios: el arroz se hincha. Cose la boca y pincha cada chireta un par de veces."
+    },
+    {
+     "titulo": "Caldo",
+     "texto": "Hierve el agua con cebolla, zanahorias, puerro, laurel y un poco de sal.",
+     "seg": 900
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Mete las chiretas y cuece a fuego suave, que tiemble sin borbotones, hasta que el arroz esté tierno.",
+     "seg": 4800
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Calientes con su caldo. Para tapa: frías, en rodajas, rebozadas en harina y huevo y fritas."
+    }
+   ],
+   "notas": [
+    "Aguantan cocidas varios días en nevera y se congelan bien.",
+    "Pide al carnicero la tripa ya limpia si puedes."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Somontano tinto joven (moristel o garnacha)",
+    "porque": "Vino de la misma tierra, fresco y frutal para cortar la grasa de la casquería.",
+    "alt": "Rosado de Somontano bien frío."
+   },
+   "kcal": 350,
+   "prot": 18,
+   "grupos": [
+    "carne",
+    "cereal"
+   ],
+   "tipo": "plato",
+   "porcion": "1 chireta",
+   "especial": true
+  },
+  {
+   "id": "lubina",
+   "apodo": "Lubina top secret",
+   "titulo": "Lubina al papillote con escarola",
+   "categoria": "Pescados",
+   "descripcion": "Dos lubinas enteras sobre cebolla y pimiento, con escarola y refrito de ajo.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "35 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 2,
+     "nombre": "lubinas enteras de ~440 g, limpias y escamadas"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde o rojo"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "vino blanco o agua"
+    },
+    {
+     "cant": 4,
+     "nombre": "rodajas de limón (opcional)"
+    },
+    {
+     "cant": 1,
+     "nombre": "escarola"
+    },
+    {
+     "seccion": "Refrito"
+    },
+    {
+     "cant": 5,
+     "nombre": "dientes de ajo laminados"
+    },
+    {
+     "cant": 6,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "cant": 1,
+     "nombre": "guindilla seca (opcional)"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "vinagre de vino o de Jerez"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Precalentar",
+     "texto": "Horno a 200 °C, calor arriba y abajo. Tiene que estar bien caliente.",
+     "seg": 600
+    },
+    {
+     "titulo": "Saltear verduras",
+     "texto": "Cebolla y pimiento en juliana fina, en la mitad del aceite con una pizca de sal. Blandos, sin dorar.",
+     "seg": 300
+    },
+    {
+     "titulo": "Montar los papillotes",
+     "texto": "Sobre papel de horno: verduras y encima la lubina seca y salada por dentro y por fuera. Limón en la tripa, el resto del aceite y el vino. Cierra doblando los bordes varias veces."
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "A media altura y sin abrir el horno.",
+     "seg": 1080
+    },
+    {
+     "titulo": "Comprobar el punto",
+     "texto": "55-57 °C junto a la espina, o carne blanca que se separa fácil. Si se ve translúcida, cierra y 3 minutos más."
+    },
+    {
+     "titulo": "Refrito y escarola",
+     "texto": "Dora el ajo con la guindilla en el aceite, retira y añade el vinagre con cuidado. Mitad sobre la escarola troceada.",
+     "seg": 180
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Abre los papillotes en la mesa y riega las lubinas con el resto del refrito."
+    }
+   ],
+   "notas": [
+    "Con papel de aluminio también vale: pon papel de horno debajo para que limón y vino no toquen el aluminio, y mira el punto a los 16-17 min.",
+    "Sin papillote, al horno sobre las verduras: 18-20 min."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño de Rías Baixas",
+    "porque": "Salinidad y cítrico que acompañan al pescado y aguantan el vinagre del refrito.",
+    "alt": "Txakoli o un Godello joven."
+   },
+   "kcal": 520,
+   "prot": 40,
+   "grupos": [
+    "pescado",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "salmon",
+   "apodo": "Salmón con la miel en los labios",
+   "titulo": "Salmón con miel, ajo y limón",
+   "categoria": "Pescados",
+   "descripcion": "A la plancha tras 2 horas de marinada sin soja, con glaseado de miel y limón.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "2 h 30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 2,
+     "nombre": "rodajas de salmón (~200 g cada una)"
+    },
+    {
+     "seccion": "Marinada"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo rallados"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "jengibre en polvo"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón (ralladura; zumo para el glaseado)"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimienta negra molida"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimentón"
+    },
+    {
+     "cant": 0.75,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "seccion": "Glaseado"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cda",
+     "nombre": "miel o azúcar moreno"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "mostaza (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Marinada",
+     "texto": "Mezcla aceite, ajo, jengibre, ralladura de limón, pimienta, pimentón y sal. El zumo se guarda para el final."
+    },
+    {
+     "titulo": "Marinar",
+     "texto": "Seca el salmón, úntalo bien y a la nevera tapado. Dale la vuelta a mitad.",
+     "seg": 7200
+    },
+    {
+     "titulo": "Atemperar",
+     "texto": "Sácalo antes de cocinar y quita el exceso de ajo para que no se queme.",
+     "seg": 900
+    },
+    {
+     "titulo": "Glaseado",
+     "texto": "Mezcla la miel, el zumo del limón, el ajo y la mostaza."
+    },
+    {
+     "titulo": "Primera vuelta",
+     "texto": "Plancha bien caliente con un hilo de aceite. Pon el salmón y no lo toques.",
+     "seg": 240
+    },
+    {
+     "titulo": "Segunda vuelta",
+     "texto": "Dale la vuelta. Si es grueso, un poco más.",
+     "seg": 180
+    },
+    {
+     "titulo": "Glasear",
+     "texto": "Baja el fuego, echa el glaseado alrededor y báñalo con una cuchara mientras espesa.",
+     "seg": 60
+    }
+   ],
+   "notas": [
+    "Una cucharada de Worcestershire imita la soja; en ese caso usa la mitad de sal.",
+    "El glaseado va al final porque la miel se quema enseguida."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello del Bierzo o Valdeorras",
+    "porque": "Untuoso pero fresco: acompaña la grasa del salmón y el dulzor de la miel.",
+    "alt": "Pinot noir ligero si prefieres tinto."
+   },
+   "kcal": 480,
+   "prot": 40,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "trucha-barber",
+   "apodo": "La trucha del Médico",
+   "titulo": "Trucha al estilo de Barber",
+   "categoria": "Pescados",
+   "descripcion": "De El Médico de Noah Gordon: trucha frita en grasa de tocino, setas, cebolleta y pan con queso.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "35 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "tocino entreverado o panceta en lonchas gruesas"
+    },
+    {
+     "cant": 2,
+     "nombre": "truchas limpias (~250 g cada una)"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "harina de trigo"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "setas de temporada o colmenillas"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebolletas o ajetes"
+    },
+    {
+     "cant": 4,
+     "nombre": "rebanadas de pan de cebada o centeno"
+    },
+    {
+     "cant": 80,
+     "ud": "g",
+     "nombre": "queso curado con corteza"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar",
+     "texto": "Seca y sala las truchas. Cebolleta en juliana, setas limpias con un paño y queso en láminas."
+    },
+    {
+     "titulo": "Fundir el tocino",
+     "texto": "Sartén de hierro, desde frío a fuego medio, hasta que se dore y suelte la grasa. Retíralo y deja la grasa.",
+     "seg": 480
+    },
+    {
+     "titulo": "Freír las truchas",
+     "texto": "Enharinadas, en la grasa caliente hasta que la piel cruja. Una sola vuelta.",
+     "seg": 480
+    },
+    {
+     "titulo": "Setas y cebolleta",
+     "texto": "Saltéalas en la misma grasa hasta que se doren.",
+     "seg": 240
+    },
+    {
+     "titulo": "Pan con queso",
+     "texto": "Fríe el pan, dale la vuelta, pon el queso, tapa y deja que burbujee.",
+     "seg": 180
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Truchas con tocino, setas y cebolleta, y el pan al lado. En tabla de madera, como en el libro."
+    }
+   ],
+   "notas": [
+    "Colmenillas secas: unos 20 g hidratados 20 min en agua templada.",
+    "El libro no da cantidades: son una propuesta para dos."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Ale tostada o una cerveza de abadía",
+    "porque": "Tocino, pan de cebada y queso curado: cocina de taberna, pide cerveza con malta.",
+    "alt": "Tinto joven de mencía."
+   },
+   "kcal": 900,
+   "prot": 55,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "pizza",
+   "apodo": "La Macarrona",
+   "titulo": "Pizza fina casera",
+   "categoria": "Masas y arroces",
+   "descripcion": "8 pizzas de 28-30 cm con 1 kg de harina. Masa por la mañana, pizzas por la noche.",
+   "raciones": 8,
+   "unidad": "pizzas",
+   "tiempo": "10 h",
+   "foto": "fotos/pizza.jpg",
+   "ingredientes": [
+    {
+     "seccion": "Masa"
+    },
+    {
+     "cant": 1000,
+     "ud": "g",
+     "nombre": "harina 00 o de fuerza"
+    },
+    {
+     "cant": 8,
+     "ud": "g",
+     "nombre": "levadura fresca (o 3 g seca)"
+    },
+    {
+     "cant": 600,
+     "ud": "ml",
+     "nombre": "agua a unos 25 °C"
+    },
+    {
+     "cant": 20,
+     "ud": "g",
+     "nombre": "sal"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "seccion": "Para montar"
+    },
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "tomate pelado triturado"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "sal para el tomate"
+    },
+    {
+     "cant": 8,
+     "ud": "cda",
+     "nombre": "aceite de oliva (salsa y acabado)"
+    },
+    {
+     "cant": 1000,
+     "ud": "g",
+     "nombre": "mozzarella fresca"
+    },
+    {
+     "cant": 24,
+     "nombre": "hojas de albahaca"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "sémola o harina para la pala"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Disolver la levadura",
+     "texto": "Desmenuza la levadura en 100 ml del agua templada. La harina en un bol grande."
+    },
+    {
+     "titulo": "Mezclar",
+     "texto": "Agua con levadura sobre la harina, luego la mitad del agua restante. Ahora la sal (que no toque la levadura directamente), el resto del agua poco a poco y por último el aceite."
+    },
+    {
+     "titulo": "Amasar",
+     "texto": "Estira, dobla y gira hasta que quede lisa y elástica y recupere la forma al presionarla.",
+     "seg": 660
+    },
+    {
+     "titulo": "Reposo corto",
+     "texto": "Tapada con el bol del revés.",
+     "seg": 600
+    },
+    {
+     "titulo": "Pliegues y bola",
+     "texto": "Lleva cada extremo al centro, dale la vuelta y bolea hasta que quede tensa."
+    },
+    {
+     "titulo": "Primer levado",
+     "texto": "En bol aceitado y tapado, a 20-24 °C, hasta que doble. Si la casa está fría, al horno apagado con la luz encendida.",
+     "seg": 18000
+    },
+    {
+     "titulo": "Dividir en bolas",
+     "texto": "Divide en 8 bolas de unos 200 g, pliegues al centro y cierre hacia abajo. Escurre la mozzarella troceada."
+    },
+    {
+     "titulo": "Segundo levado",
+     "texto": "Bolas separadas y bien tapadas. Si suben de más, a la nevera y fuera 30-45 min antes de estirar.",
+     "seg": 10800
+    },
+    {
+     "titulo": "Precalentar el horno",
+     "texto": "Al máximo (250-280 °C), arriba y abajo sin ventilador, con la bandeja del revés en la parte baja-media.",
+     "seg": 3600
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Tomate con la sal y 2-3 cucharadas de aceite. No se cocina."
+    },
+    {
+     "titulo": "Estirar",
+     "texto": "Enharina bien. Aplana con la mano y pasa el rodillo sin apretar de más, hasta 4-5 mm. Si se encoge, déjala 5 min."
+    },
+    {
+     "titulo": "Primera cocción",
+     "texto": "Sobre papel de horno, capa fina de tomate sin llegar al borde. A la bandeja caliente.",
+     "seg": 240
+    },
+    {
+     "titulo": "Mozzarella",
+     "texto": "Saca, reparte la mozzarella y otra vez al horno. Grill el último minuto si va pálida. Albahaca y aceite al salir.",
+     "seg": 180
+    },
+    {
+     "titulo": "Repetir",
+     "texto": "Mientras se hace una, estira la siguiente. Deja la puerta cerrada 2-3 min entre pizzas."
+    }
+   ],
+   "notas": [
+    "Capricciosa: tomate, mozzarella, jamón cocido, champiñón salteado 4-5 min a fuego fuerte, alcachofa de bote escurrida y seca, y aceitunas negras.",
+    "Si la base se quema, sube la bandeja un nivel. Si se quema el queso, bájala.",
+    "Las bolas que sobren: 2 días en nevera o congeladas tras el segundo levado."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Chianti o un tinto joven de tempranillo",
+    "porque": "La acidez del tomate pide un tinto fresco y con acidez propia, sin mucha madera.",
+    "alt": "Lambrusco seco o una lager bien fría."
+   },
+   "kcal": 800,
+   "prot": 32,
+   "grupos": [
+    "cereal"
+   ],
+   "tipo": "plato",
+   "porcion": "1 pizza",
+   "especial": true
+  },
+  {
+   "id": "basmati",
+   "apodo": "Arroz que no se pega (palabrita)",
+   "titulo": "Arroz basmati blanco suelto",
+   "categoria": "Masas y arroces",
+   "descripcion": "Guarnición neutra, sin especias ni ajo, por absorción.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "55 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "arroz basmati"
+    },
+    {
+     "cant": 480,
+     "ud": "ml",
+     "nombre": "agua para cocer"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "mantequilla o aceite neutro (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Lavar",
+     "texto": "Agua fría, remueve con la mano y tira el agua. 4-5 veces, hasta que salga casi transparente."
+    },
+    {
+     "titulo": "Remojar",
+     "texto": "Cubierto de agua fría.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Escurrir bien",
+     "texto": "En colador fino. Si queda agua retenida, sale pastoso.",
+     "seg": 300
+    },
+    {
+     "titulo": "Nacarar (opcional)",
+     "texto": "En la mantequilla a fuego medio, hasta que se vea algo translúcido sin tomar color.",
+     "seg": 90
+    },
+    {
+     "titulo": "Agua y hervor",
+     "texto": "Añade el agua y la sal, remueve una sola vez y lleva a ebullición. Ya no se remueve más."
+    },
+    {
+     "titulo": "Cocer tapado",
+     "texto": "Al mínimo, bien tapado y sin levantar la tapa.",
+     "seg": 720
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Fuera del fuego, sin destapar. Un paño entre el cazo y la tapa ayuda.",
+     "seg": 600
+    },
+    {
+     "titulo": "Soltar",
+     "texto": "Separa los granos con un tenedor, levantando desde el fondo."
+    }
+   ],
+   "notas": [
+    "Sin remojo: 550 ml de agua y 15 min de cocción.",
+    "Una hoja de laurel en el agua le da aroma suave."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Acompaña al plato principal",
+    "porque": "Es guarnición: marida con lo que sirvas al lado.",
+    "alt": "Té jazmín frío si va con un salteado."
+   },
+   "kcal": 290,
+   "prot": 5,
+   "grupos": [
+    "cereal"
+   ],
+   "tipo": "guarnicion",
+   "especial": true
+  },
+  {
+   "id": "lomo",
+   "apodo": "Lomo de la paciencia",
+   "titulo": "Lomo curado casero",
+   "categoria": "Curados",
+   "descripcion": "En sal y azúcar, adobado con pimentón y curado envuelto en gasa, todo en la nevera.",
+   "raciones": 1,
+   "unidad": "pieza de ~850 g",
+   "fija": true,
+   "tiempo": "3-4 semanas",
+   "foto": "fotos/lomo.jpg",
+   "ingredientes": [
+    {
+     "cant": 856,
+     "ud": "g",
+     "nombre": "lomo de cerdo limpio, con su grasa"
+    },
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "sal gorda"
+    },
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "azúcar"
+    },
+    {
+     "seccion": "Adobo"
+    },
+    {
+     "cant": 14,
+     "ud": "g",
+     "nombre": "pimentón dulce de la Vera (2 cda rasas)"
+    },
+    {
+     "cant": 1,
+     "ud": "g",
+     "nombre": "pimentón picante, opcional (½ cdta)"
+    },
+    {
+     "cant": 3,
+     "ud": "g",
+     "nombre": "ajo en polvo (1 cdta rasa)"
+    },
+    {
+     "cant": 1,
+     "ud": "g",
+     "nombre": "orégano seco (1 cdta)"
+    },
+    {
+     "cant": 1,
+     "ud": "g",
+     "nombre": "pimienta negra molida (½ cdta rasa)"
+    },
+    {
+     "cant": 15,
+     "ud": "ml",
+     "nombre": "aceite de oliva virgen extra (1 cda)"
+    },
+    {
+     "cant": 20,
+     "ud": "ml",
+     "nombre": "vino blanco (1-2 cda)"
+    },
+    {
+     "nombre": "venda o gasa de algodón sin usar, y cuerda de cocina"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Pesar",
+     "texto": "Pesa la pieza limpia y apunta el peso."
+    },
+    {
+     "titulo": "Sal y azúcar",
+     "texto": "Mezcla sal y azúcar. Capa en un táper ajustado, el lomo encima y cubierto entero. Tapado, en la nevera. Mínimo 1 día por kilo; la pieza de 856 g llevó unas 42 horas."
+    },
+    {
+     "titulo": "Lavar y secar",
+     "texto": "Lávalo rápido bajo el grifo y sécalo muy bien con papel de cocina."
+    },
+    {
+     "titulo": "Adobar",
+     "texto": "Especias con aceite y vino hasta una pasta espesa. Úntala por toda la pieza, también por la grasa."
+    },
+    {
+     "titulo": "Envolver",
+     "texto": "Venda en espiral, solapando, 2-3 pasadas bien apretadas. Átalo dejando un lazo."
+    },
+    {
+     "titulo": "Calcular el objetivo",
+     "texto": "Pésalo envuelto. Peso × 0,65 si lo quieres más curado; × 0,70 si lo quieres más jugoso."
+    },
+    {
+     "titulo": "Curar en nevera",
+     "texto": "Colgado o sobre rejilla. Dale la vuelta cada 2 días y pésalo cada semana hasta llegar al objetivo."
+    },
+    {
+     "titulo": "Reposo final",
+     "texto": "Una semana envuelto en film en la nevera para que se iguale la humedad."
+    }
+   ],
+   "notas": [
+    "Nada de plástico mientras cura: no transpira.",
+    "Si se seca por fuera y sigue blando por dentro, unos días envuelto en papel de horno.",
+    "El de Navidad se empieza el 8-10 de noviembre."
+   ],
+   "maridaje": {
+    "tipo": "Generoso",
+    "vino": "Fino o manzanilla bien fríos",
+    "porque": "Para tomarlo en lonchas finas como aperitivo: la sal y el pimentón piden un generoso seco.",
+    "alt": "Tinto joven de la Vera o un vermut."
+   },
+   "kcal": 200,
+   "prot": 30,
+   "grupos": [
+    "carne"
+   ],
+   "tipo": "curado",
+   "porcion": "70 g",
+   "especial": true
+  },
+  {
+   "id": "tomate-frito",
+   "apodo": "Tomate sin trampa ni cartón",
+   "titulo": "Tomate frito casero",
+   "categoria": "Salsas y bases",
+   "descripcion": "Con zanahoria, puerro y pimiento verde, sin azúcar. Espeso para que la lasaña no quede aguada. Salen unos 300 ml.",
+   "raciones": 4,
+   "unidad": "raciones de lasaña",
+   "tiempo": "55 min",
+   "foto": "fotos/tomate-frito.jpg",
+   "ingredientes": [
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "tomate entero pelado en lata"
+    },
+    {
+     "cant": 30,
+     "ud": "ml",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla mediana, picada fina"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "puerro (parte blanca), picado fino"
+    },
+    {
+     "cant": 1,
+     "nombre": "zanahoria pequeña, rallada fina"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pimiento verde italiano, picado fino"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo, picado"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar el tomate",
+     "texto": "Trocea el tomate con su jugo, en la misma lata con unas tijeras o en un bol."
+    },
+    {
+     "titulo": "Pochar las verduras",
+     "texto": "Aceite en una cazuela a fuego medio-bajo. Cebolla, puerro, zanahoria y pimiento con una pizca de sal, hasta que todo esté muy blando y la zanahoria haya perdido el tono crudo, sin dorar.",
+     "seg": 720
+    },
+    {
+     "titulo": "Añadir el ajo",
+     "texto": "Rehoga un minuto, solo hasta que huela.",
+     "seg": 60
+    },
+    {
+     "titulo": "Cocinar el tomate",
+     "texto": "Añade el tomate, el laurel y la sal. Destapado a fuego medio-bajo, removiendo a menudo y raspando el fondo, hasta que pierda la acidez y el aceite asome por los bordes.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Triturar y colar",
+     "texto": "Retira el laurel. Tritura y pásalo por el pasapurés o un colador fino."
+    },
+    {
+     "titulo": "Reducir al punto",
+     "texto": "De nuevo al fuego, removiendo, hasta que al pasar la cuchara por el fondo la raya tarde en cerrarse.",
+     "seg": 420
+    },
+    {
+     "titulo": "Rectificar",
+     "texto": "Ajusta la sal. Si sigue ácido, una pizca de azúcar."
+    }
+   ],
+   "notas": [
+    "400 g de tomate bastan si va mezclado con la carne (400-500 g, fuente mediana). Si quieres además una capa de tomate solo, o es para canelones, usa 800 g y dobla todo.",
+    "Si quitas las verduras, pon 1 cdta de azúcar en su lugar.",
+    "Aguanta 4-5 días en nevera y congela bien."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Depende del plato",
+    "porque": "Es una base: marida con la lasaña o el plato que acompañe.",
+    "alt": "Con lasaña, un tinto joven de tempranillo."
+   },
+   "kcal": 90,
+   "prot": 2,
+   "grupos": [
+    "verdura"
+   ],
+   "tipo": "salsa",
+   "especial": true
+  },
+  {
+   "id": "bechamel",
+   "apodo": "Bechamel sin grumos o te devuelvo el dinero",
+   "titulo": "Bechamel para lasaña",
+   "categoria": "Salsas y bases",
+   "descripcion": "Cremosa, sin grumos y sin sabor a harina cruda. Para una lasaña mediana.",
+   "raciones": 4,
+   "unidad": "raciones de lasaña",
+   "tiempo": "20 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 750,
+     "ud": "ml",
+     "nombre": "leche entera"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "harina de trigo"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "nombre": "pimienta blanca molida, una pizca"
+    },
+    {
+     "nombre": "nuez moscada rallada, una pizca"
+    },
+    {
+     "seccion": "Para gratinar"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "Parmigiano Reggiano o Grana Padano, rallado"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "mozzarella para fundir o emmental, rallado"
+    },
+    {
+     "nombre": "unas bolitas de mantequilla"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Calentar la leche",
+     "texto": "En un cazo hasta que humee, sin que hierva. Mantenla caliente."
+    },
+    {
+     "titulo": "Fundir la mantequilla",
+     "texto": "En una cazuela de fondo grueso, a fuego medio-bajo, sin que se dore."
+    },
+    {
+     "titulo": "Tostar el roux",
+     "texto": "Harina de golpe y cocina removiendo con varillas. Debe hacer espuma y oler a galleta, sin tomar color. Esto quita el sabor a harina cruda.",
+     "seg": 180
+    },
+    {
+     "titulo": "Incorporar la leche",
+     "texto": "La leche caliente en 3 o 4 tandas, batiendo con energía. No añadas la siguiente hasta que la anterior esté lisa."
+    },
+    {
+     "titulo": "Cocer la bechamel",
+     "texto": "Fuego bajo, removiendo sin parar y rascando fondo y esquinas, hasta que espese y nape la cuchara. Chup-chup suave todo el tiempo.",
+     "seg": 600
+    },
+    {
+     "titulo": "Sazonar",
+     "texto": "Fuera del fuego: sal, pimienta y nuez moscada. Prueba y rectifica; con la nuez moscada, mejor quedarse corto."
+    },
+    {
+     "titulo": "Montar o reservar",
+     "texto": "Úsala templada. Si tienes que esperar, film a piel para que no haga costra."
+    },
+    {
+     "titulo": "Gratinar",
+     "texto": "Sobre la última capa de bechamel, los dos quesos rallados y unas bolitas de mantequilla. Al final del horno, grill vigilándolo.",
+     "seg": 240
+    }
+   ],
+   "notas": [
+    "Proporción: mismo peso de mantequilla que de harina y unos 15 ml de leche por gramo de harina.",
+    "Con placas que no se cuecen antes, añade unos 100 ml más de leche.",
+    "Si salen grumos, un golpe de batidora de mano.",
+    "Queso: rállalo tú (el ya rallado lleva almidón y funde peor) y no uses mozzarella fresca de bola arriba, suelta agua.",
+    "Extra: infusiona la leche con laurel y un trozo de cebolla, o añade un puñado de parmesano a la bechamel al apagar el fuego."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Depende del plato",
+    "porque": "Es una base: marida con la lasaña o el gratinado.",
+    "alt": "Con lasaña de carne, un Chianti; con verduras, un Godello."
+   },
+   "kcal": 250,
+   "prot": 9,
+   "grupos": [],
+   "tipo": "salsa",
+   "especial": true
+  },
+  {
+   "id": "lombarda",
+   "apodo": "Lombarda de Nochebuena",
+   "titulo": "Lombarda con manzana, pasas, piñones y pimentón",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Braseada sin hervir, con vinagre de Jerez, ajo y pimentón. Manzana fundida dentro y salteada encima; pasas y piñones al final.",
+   "raciones": 8,
+   "unidad": "raciones",
+   "tiempo": "2 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1350,
+     "ud": "g",
+     "nombre": "lombarda limpia (sin troncho), en juliana de 5-7 cm"
+    },
+    {
+     "cant": 70,
+     "ud": "ml",
+     "nombre": "vinagre de Jerez"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "azúcar moreno (generosa)"
+    },
+    {
+     "cant": 1.75,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "cant": 110,
+     "ud": "g",
+     "nombre": "pasas sultanas"
+    },
+    {
+     "cant": 110,
+     "ud": "ml",
+     "nombre": "moscatel, PX o vino tinto para las pasas"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "cebolla en juliana (grande + 1-2 francesas)"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo, laminados finos"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "cant": 35,
+     "ud": "g",
+     "nombre": "mantequilla (repartida en dos usos)"
+    },
+    {
+     "cant": 1,
+     "nombre": "rama de canela"
+    },
+    {
+     "cant": 5,
+     "nombre": "clavos de olor"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce o de la Vera (colmada)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "vino tinto para el braseado"
+    },
+    {
+     "cant": 1,
+     "nombre": "manzana amarilla en dados pequeños (para el guiso)"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimienta negra molida"
+    },
+    {
+     "seccion": "Para terminar"
+    },
+    {
+     "cant": 1,
+     "nombre": "manzana amarilla en dados grandes (para saltear)"
+    },
+    {
+     "cant": 80,
+     "ud": "g",
+     "nombre": "piñones"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Macerar lombarda y pasas",
+     "texto": "En una olla grande de inox, mezcla la lombarda con el vinagre, el azúcar y la sal, amasando con las manos. Aparte, pon las pasas en remojo con el vino dulce. Apenas suelta jugo en frío: es normal.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Pochar la cebolla",
+     "texto": "En una cazuela ancha de inox o esmaltada, calienta el aceite con la mitad de la mantequilla y pocha la cebolla a fuego medio-bajo, sin que tome color oscuro.",
+     "seg": 600
+    },
+    {
+     "titulo": "Añadir el ajo",
+     "texto": "Cuando a la cebolla le falte poco, añade el ajo y rehoga sin que se dore.",
+     "seg": 120
+    },
+    {
+     "titulo": "Especias y pimentón",
+     "texto": "Canela, clavos y laurel un minuto. Aparta del fuego, echa el pimentón, remueve 10 segundos y añade enseguida la mitad de la lombarda para que no se queme.",
+     "seg": 60
+    },
+    {
+     "titulo": "Saltear la lombarda",
+     "texto": "Vuelve al fuego, súbelo y remueve 2-3 minutos hasta que baje. Añade el resto con lo que haya en el fondo de la olla y sigue salteando.",
+     "seg": 480
+    },
+    {
+     "titulo": "Brasear",
+     "texto": "Escurre las pasas y reserva. Añade su vino de remojo, el vino tinto y la manzana pequeña. Tapa y cocina a fuego suave, removiendo de vez en cuando. Solo si se pega, un chorrito de agua.",
+     "seg": 3000
+    },
+    {
+     "titulo": "Reducir",
+     "texto": "Si aún la notas firme, 5-10 minutos más tapada. Luego destapa y deja evaporar casi todo el líquido hasta que quede brillante y melosa.",
+     "seg": 900
+    },
+    {
+     "titulo": "Tostar piñones",
+     "texto": "Mientras reduce, tuesta los piñones en sartén sin aceite a fuego medio sin dejar de mover. Pásalos a un plato en cuanto se doren.",
+     "seg": 240
+    },
+    {
+     "titulo": "Saltear la manzana",
+     "texto": "En la misma sartén, a fuego fuerte, el resto de la mantequilla y la manzana grande, sin moverla mucho, hasta que se dore por fuera y siga firme.",
+     "seg": 180
+    },
+    {
+     "titulo": "Pasas, ajuste y servir",
+     "texto": "Apaga, añade las pasas y mezcla. Retira canela, clavos y laurel. Ajusta con pimienta, sal y unas gotas de vinagre si está dulce. Sirve con la manzana salteada y los piñones por encima."
+    }
+   ],
+   "notas": [
+    "Estilo de casa, casi puré: alarga el braseado 30-40 min con medio vaso de agua y aplasta al final; o rehógala por tandas en sartén con 3-4 cdas de aceite y un ajo, 10-15 min aplastando, hasta que se tueste por los bordes. Unas gotas de vinagre al final le devuelven el color.",
+    "Color: siempre vinagre y cazuela de inox o esmaltada; hierro o aluminio la viran a azul grisáceo.",
+    "Congelar: solo la lombarda con las pasas, en raciones, hasta 3 meses. Descongela en nevera y recalienta (o rehoga) con un chorrito de agua y unas gotas de vinagre. Piñones y manzana salteada, siempre frescos.",
+    "Variante madrileña: 120 g de panceta en dados dorada antes de la cebolla, con la mitad de aceite."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto ligero de garnacha o un Pinot noir",
+    "porque": "Dulzor de manzana y pasas con acidez de vinagre: necesita fruta y poco tanino.",
+    "alt": "Riesling semiseco si es plato de Navidad con asado."
+   },
+   "kcal": 180,
+   "prot": 2,
+   "grupos": [
+    "verdura"
+   ],
+   "tipo": "guarnicion",
+   "especial": true
+  },
+  {
+   "id": "tres-delicias",
+   "apodo": "Tres delicias y media",
+   "titulo": "Arroz tres delicias",
+   "categoria": "Masas y arroces",
+   "descripcion": "Arroz frito estilo restaurante chino con huevo, jamón york y gambas. Mejor con arroz del día anterior.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "25 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "arroz cocido y frío (del día anterior)"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos grandes"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "jamón york en dados (o bacon, ver notas)"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "gambas peladas"
+    },
+    {
+     "cant": 60,
+     "ud": "g",
+     "nombre": "guisantes (congelados valen)"
+    },
+    {
+     "cant": 60,
+     "ud": "g",
+     "nombre": "zanahoria en dados pequeños"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebolletas, la parte verde picada"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de girasol"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "salsa de soja"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "aceite de sésamo (opcional)"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "cant": 0.25,
+     "ud": "cdta",
+     "nombre": "pimienta blanca"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar todo",
+     "texto": "Ten todo cortado y a mano antes de encender el fuego: luego va muy rápido. Desgrana el arroz con los dedos para que no queden grumos."
+    },
+    {
+     "titulo": "Escaldar verduras",
+     "texto": "Cuece la zanahoria y los guisantes en agua hirviendo con sal. Escurre y seca bien.",
+     "seg": 180
+    },
+    {
+     "titulo": "Hacer el huevo",
+     "texto": "Bate los huevos con una pizca de sal. Con 1 cda de aceite en el wok a fuego fuerte, cuaja una tortilla fina, trocéala y resérvala.",
+     "seg": 60
+    },
+    {
+     "titulo": "Saltear las gambas",
+     "texto": "Con otra cda de aceite, saltea las gambas a fuego muy fuerte hasta que cambien de color. Añade el jamón, unas vueltas y resérvalo todo.",
+     "seg": 120
+    },
+    {
+     "titulo": "Freír el arroz",
+     "texto": "El resto del aceite, espera a que humee y echa el arroz. Extiéndelo y déjalo quieto para que se tueste; remueve y repite.",
+     "seg": 240
+    },
+    {
+     "titulo": "Juntar y sazonar",
+     "texto": "Incorpora verduras, gambas, jamón y huevo. La soja por los bordes del wok para que caramelice, la pimienta blanca y ajusta de sal.",
+     "seg": 60
+    },
+    {
+     "titulo": "Terminar",
+     "texto": "Fuera del fuego, el aceite de sésamo y la cebolleta. Mezcla y sirve enseguida."
+    }
+   ],
+   "notas": [
+    "Con arroz recién hecho: extiéndelo en una bandeja y 30 min a la nevera sin tapar.",
+    "No llenes la sartén: si es pequeña, fríe el arroz en dos tandas para que se tueste y no se cueza al vapor.",
+    "Con bacon (80-100 g para 2): fríelo primero sin aceite hasta que suelte la grasa y quede crujiente, y usa esa grasa para freír el arroz. Baja la sal y un poco la soja. La panceta sin ahumar es más neutra.",
+    "Más de restaurante: lacón o cerdo asado en dados en vez de jamón york.",
+    "Con la ternera con bambú y setas: primero el salteado y después el arroz en el mismo wok sin lavar."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Lager asiática o pilsner muy fría",
+    "porque": "Limpia el paladar del frito y la soja.",
+    "alt": "Riesling seco o un Verdejo."
+   },
+   "kcal": 650,
+   "prot": 28,
+   "grupos": [
+    "cereal",
+    "huevo",
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "ternera-bambu",
+   "apodo": "Kung Fu Ternera",
+   "titulo": "Ternera con bambú y setas",
+   "categoria": "Carnes y salteados",
+   "descripcion": "El clásico del chino: ternera tierna con brotes de bambú, shiitake, pimiento y cebolla, salteada al wok con salsa de ostras.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "ternera (cadera, babilla o solomillo) en tiras finas"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "salsa de soja (para marinar)"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "maicena (para marinar)"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de girasol"
+    },
+    {
+     "cant": 6,
+     "nombre": "setas shiitake secas (o 150 g de champiñón fresco)"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "brotes de bambú en conserva, escurridos, en tiras"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde en tiras"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla mediana en gajos"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo laminados"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "jengibre fresco rallado"
+    },
+    {
+     "seccion": "Salsa"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "salsa de ostras"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "salsa de soja"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 80,
+     "ud": "ml",
+     "nombre": "agua de hidratar las setas (o agua normal)"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "maicena"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Hidratar las setas",
+     "texto": "Las shiitake en un bol con agua caliente. Luego quita el tallo, láminalas y guarda el agua. Con champiñón fresco, láminalo y salta este paso.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Marinar la carne",
+     "texto": "Mientras tanto, corta la ternera a contrafibra y mézclala con la soja, la maicena y una cucharadita del aceite.",
+     "seg": 900
+    },
+    {
+     "titulo": "Bambú y salsa",
+     "texto": "Enjuaga el bambú para quitarle el sabor a lata y sécalo. En un vaso, mezcla salsa de ostras, soja, azúcar, el agua de las setas colada y la maicena."
+    },
+    {
+     "titulo": "Sellar la ternera",
+     "texto": "1 cda de aceite en el wok a fuego muy fuerte hasta que humee. Sella la carne en una sola capa por los dos lados y resérvala.",
+     "seg": 90
+    },
+    {
+     "titulo": "Setas y bambú",
+     "texto": "Con otra cda de aceite, saltea setas y bambú hasta que las setas se doren un poco.",
+     "seg": 120
+    },
+    {
+     "titulo": "Verduras",
+     "texto": "El resto del aceite, la cebolla y el pimiento a fuego fuerte; que queden crujientes. Al final, ajo y jengibre unos segundos.",
+     "seg": 150
+    },
+    {
+     "titulo": "Juntar y espesar",
+     "texto": "Devuelve la carne, remueve la salsa (la maicena se va al fondo) y viértela. Saltea hasta que espese y brille.",
+     "seg": 60
+    }
+   ],
+   "notas": [
+    "La maicena de la marinada (velveting) protege la carne y la deja muy tierna.",
+    "Las shiitake secas dan mucho más sabor que las frescas, y su agua es un fondo muy sabroso para la salsa. Las hay en supermercados asiáticos o en la sección internacional.",
+    "Versión con pimiento y cebolla: sin setas ni bambú, añade un pimiento rojo y usa 60 ml de agua normal en la salsa.",
+    "Va con el arroz tres delicias: primero este salteado y el arroz después en el mismo wok."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Garnacha joven o un Beaujolais",
+    "porque": "La salsa de ostras es umami y algo dulce: un tinto frutal y fresco sin madera la acompaña sin pelearse.",
+    "alt": "Cerveza lager asiática bien fría."
+   },
+   "kcal": 420,
+   "prot": 35,
+   "grupos": [
+    "carne",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "ternera-ostras",
+   "apodo": "Ternera Wok'n'Roll",
+   "titulo": "Ternera con verduras en salsa de ostras",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Salteado cantonés con brócoli, pimiento verde, cebolla y champiñón. Versión de casa, con aceite de oliva y harina en vez de maicena.",
+   "raciones": 3,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 600,
+     "ud": "g",
+     "nombre": "ternera (falda, babilla o entrecot) en tiras finas"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cda",
+     "nombre": "salsa de soja (para marinar)"
+    },
+    {
+     "cant": 3,
+     "ud": "cdta",
+     "nombre": "harina (para marinar)"
+    },
+    {
+     "cant": 0.25,
+     "ud": "cdta",
+     "nombre": "bicarbonato (opcional, para ablandar)"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "brócoli en ramilletes"
+    },
+    {
+     "cant": 2,
+     "nombre": "pimientos verdes en tiras o dados grandes"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla grande en gajos"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "champiñones en láminas gruesas"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "jengibre fresco rallado"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva suave (0,4º)"
+    },
+    {
+     "seccion": "Salsa"
+    },
+    {
+     "cant": 5,
+     "ud": "cda",
+     "nombre": "salsa de ostras"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cda",
+     "nombre": "salsa de soja"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cdta",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 3,
+     "ud": "cdta",
+     "nombre": "harina"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "agua"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Marinar la carne",
+     "texto": "Corta la ternera fina y a contrafibra. Mézclala con la soja, la harina y el bicarbonato.",
+     "seg": 900
+    },
+    {
+     "titulo": "Preparar la salsa",
+     "texto": "En un vaso, mezcla salsa de ostras, soja, azúcar, harina y agua hasta que no queden grumos."
+    },
+    {
+     "titulo": "Escaldar el brócoli",
+     "texto": "En agua hirviendo con sal, hasta que esté verde intenso y aún crujiente. Escurre.",
+     "seg": 90
+    },
+    {
+     "titulo": "Sellar la ternera",
+     "texto": "Wok a fuego máximo con 1 cda de aceite. Sella la carne en 2 o 3 tandas, en una sola capa, solo hasta dorar. Resérvala.",
+     "seg": 270
+    },
+    {
+     "titulo": "Champiñones",
+     "texto": "Otra cda de aceite y los champiñones a fuego fuerte hasta que suelten el agua y se doren.",
+     "seg": 180
+    },
+    {
+     "titulo": "Cebolla y pimiento",
+     "texto": "El resto del aceite, cebolla y pimiento a fuego fuerte. Que queden crujientes.",
+     "seg": 120
+    },
+    {
+     "titulo": "Ajo y jengibre",
+     "texto": "Añade ajo y jengibre y saltea solo hasta que huelan, sin quemarlos.",
+     "seg": 30
+    },
+    {
+     "titulo": "Juntar y ligar",
+     "texto": "Vuelve la carne y el brócoli. Remueve la salsa (la harina se va al fondo) y viértela. Saltea hasta que espese y brille, unos segundos más que con maicena para que no sepa a harina.",
+     "seg": 90
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Enseguida, con arroz basmati blanco."
+    }
+   ],
+   "notas": [
+    "La salsa de ostras ya es salada: prueba antes de añadir más soja.",
+    "Con maicena: la mitad de cantidad que de harina, y la salsa queda más brillante.",
+    "Si tienes aceite de sésamo, 1 cdta al apagar el fuego.",
+    "Acompaña con el arroz basmati blanco suelto (pon 250 g para 3)."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Garnacha joven de Campo de Borja o Calatayud, algo fresca (14-15 °C)",
+    "porque": "Fruta roja y poco tanino para el umami salado de la salsa de ostras; la madera y los taninos duros chocarían.",
+    "alt": "Riesling semiseco o una cerveza lager bien fría."
+   },
+   "kcal": 450,
+   "prot": 42,
+   "grupos": [
+    "carne",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "tartar-salmon",
+   "apodo": "Tartar oh là là",
+   "titulo": "Tartar de salmón del chef francés",
+   "categoria": "Pescados",
+   "descripcion": "Salmón a cuchillo con limón, ajo, jengibre, cebolleta, chalota, cilantro y eneldo, ligado con huevos de codorniz crudos. Reposa 30 minutos.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "salmón sin piel ni espinas (congelado antes al menos 5 días)"
+    },
+    {
+     "cant": 4,
+     "nombre": "huevos de codorniz muy frescos"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón (zumo)"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "cant": 15,
+     "ud": "g",
+     "nombre": "jengibre fresco (un trozo como una nuez)"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebolletas"
+    },
+    {
+     "cant": 4,
+     "nombre": "chalotas"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "cilantro fresco picado (al gusto)"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "eneldo fresco picado (al gusto)"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "sal fina"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Descongelar",
+     "texto": "La noche antes, pasa el salmón del congelador a la nevera para que se descongele despacio.",
+     "seg": 43200
+    },
+    {
+     "titulo": "Picar las verduras",
+     "texto": "Pica muy fino las chalotas y las cebolletas (la parte blanca y algo de la verde). Ralla el ajo y el jengibre. Pica el cilantro y el eneldo."
+    },
+    {
+     "titulo": "Cortar el salmón",
+     "texto": "Sécalo y córtalo a cuchillo en dados de unos 5 mm. No lo tritures. Guárdalo en la nevera en un bol de cristal."
+    },
+    {
+     "titulo": "Hacer el aliño",
+     "texto": "Mezcla el zumo del limón, el aceite, el ajo, el jengibre y la sal. Casca los huevos de codorniz con un cuchillo de sierra, añádelos enteros y bate hasta integrar."
+    },
+    {
+     "titulo": "Mezclar",
+     "texto": "Junta el salmón con las chalotas, la cebolleta y las hierbas. Añade el aliño y mezcla con suavidad."
+    },
+    {
+     "titulo": "Reposar en la nevera",
+     "texto": "Film pegado a la superficie y a la nevera. Antes de servir, remueve, prueba y ajusta la sal.",
+     "seg": 1800
+    }
+   ],
+   "notas": [
+    "El reposo con el limón lo deja algo más firme por fuera, como un ceviche suave. Si algún día lo quieres más crudo, guarda la mitad del zumo y échala al servir.",
+    "No lo dejes mucho más de una hora: se queda gomoso.",
+    "Huevos crudos: muy frescos y todo en frío hasta servir.",
+    "La víspera puedes dejar picadas las verduras y cortado el salmón, en recipientes separados.",
+    "Para el tartar, los trozos más irregulares del salmón; los más gruesos, para ahumar."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Chablis o un Albariño de Rías Baixas",
+    "porque": "Acidez y mineralidad que acompañan al limón y a la grasa del salmón sin tapar las hierbas.",
+    "alt": "Cava brut nature o champán."
+   },
+   "kcal": 330,
+   "prot": 27,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "entrante",
+   "especial": true
+  },
+  {
+   "id": "salmon-ahumado",
+   "apodo": "Ahumado sin humo (magia negra)",
+   "titulo": "Salmón ahumado casero",
+   "categoria": "Curados",
+   "descripcion": "Curado con mitad sal y mitad azúcar moreno, con sal ahumada del Mercadona para el sabor a humo. Sin ahumador.",
+   "raciones": 10,
+   "unidad": "raciones de 100 g",
+   "tiempo": "3 días",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1000,
+     "ud": "g",
+     "nombre": "salmón con piel, sin espinas (congelado antes al menos 5 días)"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "sal gorda normal (no fina ni yodada)"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "sal ahumada Mercadona"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "azúcar moreno"
+    },
+    {
+     "cant": 2,
+     "ud": "cdta",
+     "nombre": "pimienta negra recién molida"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva suave"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Descongelar en nevera",
+     "texto": "La noche antes de curar, pasa el salmón a la nevera. Ya descongelado, quita las espinas con pinzas, sécalo, pésalo y mide con una regla la parte más gruesa. Pon tantas raciones como cientos de gramos pese (650 g → 6,5) y la mezcla se recalcula.",
+     "seg": 86400
+    },
+    {
+     "titulo": "Preparar la mezcla",
+     "texto": "Mezcla las dos sales, el azúcar moreno y la pimienta. Para un humo más suave: 50 g de ahumada y 200 g de normal por kilo."
+    },
+    {
+     "titulo": "Curar con peso",
+     "texto": "En fuente de cristal o plástico (no metálica): cama de mezcla, el salmón con la piel abajo y cubierto con el resto, más en la parte gruesa. Film, peso encima (2-3 bricks) y a la nevera. Según el grosor máximo: 2 cm → 12 h; 3 cm → 18 h; 4 cm → 24 h; 4,5 cm o más → 30 h. Más firme, como el de tienda: +6 h. A mitad, tira el líquido. El temporizador va a 18 h (3 cm).",
+     "seg": 64800
+    },
+    {
+     "titulo": "Lavar y secar",
+     "texto": "Quita la mezcla, enjuaga con agua fría y seca muy bien. La parte gruesa debe estar firme, como un músculo en tensión."
+    },
+    {
+     "titulo": "Orear destapado",
+     "texto": "En rejilla dentro de la nevera, sin tapar. La superficie queda seca y brillante y la sal empieza a repartirse.",
+     "seg": 43200
+    },
+    {
+     "titulo": "Reposar envuelto",
+     "texto": "Úntalo con un poco de aceite, envuélvelo bien en film y un día en la nevera. Así la sal se iguala y no sabe salado por fuera y crudo por dentro.",
+     "seg": 86400
+    },
+    {
+     "titulo": "Lonchear",
+     "texto": "30 minutos al congelador para cortarlo mejor. Con cuchillo largo y muy afilado, lonchas finas casi horizontales, de la cola a la cabeza, separándolas de la piel. Prueba una antes de cortarlo todo.",
+     "seg": 1800
+    }
+   ],
+   "notas": [
+    "Para que sepa como el de tienda: nada de cítricos ni eneldo. Solo sal, sal ahumada, azúcar y pimienta.",
+    "Variante: ralladura de 1 naranja por kilo (solo la parte naranja) en la mezcla. El eneldo, mejor fresco por encima al servir.",
+    "Conservación: envuelto o al vacío y a 4 °C como mucho, 5-6 días. Lo que no vayas a gastar, congélalo al vacío.",
+    "Calendario tipo: descongelar la noche del día 1, curar la noche del 2, lavar y orear el 3, envolver la mañana del 4 y listo el 5. Para dos fiestas separadas, haz dos tandas.",
+    "Navidad: para tenerlo el 23 de diciembre, descongelar la noche del 19, curar la noche del 20, lavar y orear el 21, envolver la mañana del 22.",
+    "Si sale salado: lonchas 10 minutos en agua fría y secar. La próxima vez, 4-6 horas menos de cura."
+   ],
+   "maridaje": {
+    "tipo": "Espumoso",
+    "vino": "Cava brut nature o champán",
+    "porque": "La burbuja y la acidez limpian la grasa y el humo; el clásico de Navidad.",
+    "alt": "Fino o manzanilla muy fríos, o un Riesling seco."
+   },
+   "kcal": 200,
+   "prot": 22,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "curado",
+   "porcion": "100 g",
+   "especial": true
+  },
+  {
+   "id": "gazpacho",
+   "apodo": "Gazpacho Mac-Andaluz",
+   "titulo": "Gazpacho de Óscar",
+   "categoria": "Fríos y entrantes",
+   "descripcion": "Tomate maduro, pimiento, pepino, cebolla y un ajo, ligado con pan y emulsionado con el aceite a hilo.",
+   "raciones": 6,
+   "unidad": "vasos",
+   "tiempo": "15 min + frío",
+   "foto": "fotos/gazpacho.jpg",
+   "ingredientes": [
+    {
+     "cant": 1000,
+     "ud": "g",
+     "nombre": "tomates maduros"
+    },
+    {
+     "cant": 0.25,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "cant": 1,
+     "nombre": "cuscurro de pan, remojado en agua"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pimiento verde"
+    },
+    {
+     "nombre": "un trozo de pimiento rojo (opcional)"
+    },
+    {
+     "cant": 1,
+     "nombre": "rodaja de pepino de 1,5 cm"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "sal (rasa)"
+    },
+    {
+     "cant": 3.5,
+     "ud": "cda",
+     "nombre": "vinagre (3-4, al gusto)"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "cant": 550,
+     "ud": "ml",
+     "nombre": "agua fría (al gusto)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Remojar el pan",
+     "texto": "Pon el cuscurro en agua para que se ablande.",
+     "seg": 300
+    },
+    {
+     "titulo": "Trocear",
+     "texto": "Trocea los tomates, la cebolla, los pimientos y el pepino. Pela el ajo."
+    },
+    {
+     "titulo": "Triturar",
+     "texto": "Al vaso de la batidora: verduras, ajo, pan escurrido, sal y vinagre. Bate bien hasta que quede muy fino.",
+     "seg": 120
+    },
+    {
+     "titulo": "Emulsionar con el aceite",
+     "texto": "Sin dejar de batir, echa el aceite a hilo. Así liga y queda cremoso y de color anaranjado."
+    },
+    {
+     "titulo": "Ajustar con agua",
+     "texto": "Añade el agua poco a poco hasta la textura que te guste (suele ir medio litro largo). Prueba y ajusta sal y vinagre."
+    },
+    {
+     "titulo": "Enfriar",
+     "texto": "A la nevera hasta que esté bien frío.",
+     "seg": 7200
+    }
+   ],
+   "notas": [
+    "Si lo quieres más fino, pásalo por el colador o el chino.",
+    "Se mantiene 2-3 días en la nevera. Remueve antes de servir.",
+    "Para servir: picadillo de pepino, pimiento y pan frito por encima, o unos hielos si hay prisa."
+   ],
+   "maridaje": {
+    "tipo": "Generoso",
+    "vino": "Fino o manzanilla muy fríos",
+    "porque": "La sal y la punta salina del generoso van de lujo con el tomate y el vinagre.",
+    "alt": "Un Verdejo joven, o cerveza bien fría."
+   },
+   "kcal": 180,
+   "prot": 2,
+   "grupos": [
+    "verdura"
+   ],
+   "tipo": "entrante",
+   "porcion": "1 vaso",
+   "especial": true
+  },
+  {
+   "id": "melanzane",
+   "apodo": "Mac-lanzane alla Parmigiana",
+   "titulo": "Melanzane alla parmigiana con cecina",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Berenjena fina desflemada en sal y dorada, en capas con tomate frito casero, mozzarella, parmesano y una capa de cecina en medio.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "3 h (2 h de sal)",
+   "foto": "fotos/melanzane-2.jpg",
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "berenjenas grandes (unos 1,6 kg)"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "sal gorda para desflemar"
+    },
+    {
+     "cant": 8,
+     "ud": "cda",
+     "nombre": "aceite de oliva para dorar"
+    },
+    {
+     "cant": 800,
+     "ud": "ml",
+     "nombre": "tomate frito casero (el del recetario, receta triple)"
+    },
+    {
+     "cant": 4,
+     "nombre": "bolas de mozzarella (una por berenjena), escurridas y en lonchas"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "parmesano rallado"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "cecina en lonchas finas"
+    },
+    {
+     "seccion": "Si las rebozas (opcional)"
+    },
+    {
+     "cant": 3,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 80,
+     "ud": "g",
+     "nombre": "harina"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cortar",
+     "texto": "Corta las berenjenas en rodajas de unos 4 mm."
+    },
+    {
+     "titulo": "Desflemar en sal",
+     "texto": "Capas de berenjena y sal gorda, con peso encima.",
+     "seg": 7200
+    },
+    {
+     "titulo": "Lavar y secar",
+     "texto": "Lávalas bajo el grifo para quitar la sal y sécalas muy bien con papel o un paño."
+    },
+    {
+     "titulo": "Dorar",
+     "texto": "Dóralas por los dos lados en sartén con un poco de aceite, en tandas. Opcional: al horno, o rebozadas en harina y huevo y fritas. Escúrrelas en papel."
+    },
+    {
+     "titulo": "Precalentar",
+     "texto": "Horno a 180 °C, arriba y abajo.",
+     "seg": 600
+    },
+    {
+     "titulo": "Montar la primera capa",
+     "texto": "En la fuente: una capa fina de tomate, berenjena, tomate, mozzarella y parmesano."
+    },
+    {
+     "titulo": "Segunda capa con cecina",
+     "texto": "Berenjena, tomate, mozzarella y parmesano. Encima, una capita de cecina antes de la siguiente berenjena."
+    },
+    {
+     "titulo": "Última capa",
+     "texto": "Berenjena, tomate, mozzarella y parmesano para cerrar."
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Hasta que burbujee por los bordes y el queso se dore. Si se dora antes de tiempo, tápala con papel de aluminio.",
+     "seg": 2400
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Fuera del horno antes de cortar, para que las capas se asienten y no se desmorone.",
+     "seg": 600
+    }
+   ],
+   "notas": [
+    "Ojo con la sal: la berenjena ya ha estado en sal y la cecina es salada. No sales las capas.",
+    "Escurre bien la mozzarella para que no suelte agua y quede aguada.",
+    "Regla de la casa: una bola de mozzarella por berenjena. Parmesano, cecina y tiempo de horno, orientativos para una fuente grande.",
+    "Al día siguiente está incluso mejor: recalienta al horno tapada."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Chianti Classico o Montepulciano d'Abruzzo",
+    "porque": "La acidez del tomate y la grasa del queso piden un tinto italiano fresco, con acidez y tanino suave; aguanta también la cecina.",
+    "alt": "Tinto joven de tempranillo, o un rosado con cuerpo."
+   },
+   "kcal": 520,
+   "prot": 24,
+   "grupos": [
+    "verdura",
+    "huevo"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "truchas-rosa-mary",
+   "titulo": "Truchas a la Rosa Mary",
+   "categoria": "Pescados",
+   "descripcion": "Truchas enharinadas y doradas, al horno cubiertas de jamón, zanahoria y champiñón, con un majado de ajo, perejil, almendras, piñones y vino blanco.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h",
+   "foto": "fotos/truchas-rosa-mary.jpg",
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "truchas limpias (unos 250 g cada una)"
+    },
+    {
+     "cant": 40,
+     "ud": "g",
+     "nombre": "harina para enharinar"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimienta negra molida"
+    },
+    {
+     "cant": 6,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 120,
+     "ud": "g",
+     "nombre": "jamón serrano en dados (o bacon)"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias en rodajas"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "champiñones laminados"
+    },
+    {
+     "seccion": "Majado"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "perejil fresco picado"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "almendras picadas"
+    },
+    {
+     "cant": 20,
+     "ud": "g",
+     "nombre": "piñones"
+    },
+    {
+     "cant": 50,
+     "ud": "ml",
+     "nombre": "vino blanco"
+    },
+    {
+     "nombre": "pimienta, una pizca"
+    },
+    {
+     "seccion": "Para el horno"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino blanco para regar"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Precalentar",
+     "texto": "Horno a 170 °C, arriba y abajo.",
+     "seg": 600
+    },
+    {
+     "titulo": "Jamón primero",
+     "texto": "En la sartén con el aceite, saltea el jamón (o el bacon) para que suelte sabor a la grasa. Sácalo y resérvalo.",
+     "seg": 120
+    },
+    {
+     "titulo": "Dorar las truchas",
+     "texto": "Salpimienta las truchas por dentro y por fuera, enharínalas y dóralas en la misma sartén por los dos lados. Pásalas a la bandeja de horno.",
+     "seg": 360
+    },
+    {
+     "titulo": "Zanahoria",
+     "texto": "En el mismo aceite, dora las rodajas de zanahoria. Sácalas.",
+     "seg": 300
+    },
+    {
+     "titulo": "Champiñones",
+     "texto": "Igual con los champiñones, hasta que suelten el agua y se doren. Sácalos.",
+     "seg": 240
+    },
+    {
+     "titulo": "Majado",
+     "texto": "En el mortero, maja el ajo, el perejil, las almendras, los piñones y la pimienta. Añade el vino y mezcla bien."
+    },
+    {
+     "titulo": "Montar la bandeja",
+     "texto": "Cubre las truchas con la zanahoria, los champiñones y el jamón. Reparte el majado por encima y riega con el vino blanco."
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Hasta que la carne se separe fácil de la espina.",
+     "seg": 1800
+    }
+   ],
+   "notas": [
+    "Mejor con jamón que con bacon; si usas bacon, dóralo primero y aprovecha su grasa.",
+    "Ojo con la sal: el jamón ya sala, así que no te pases salpimentando las truchas.",
+    "Cantidades de jamón, majado y vino, orientativas: ajústalas a como las haces."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello de Valdeorras o del Bierzo",
+    "porque": "Cuerpo suficiente para el jamón y el majado de frutos secos, y frescura para la trucha.",
+    "alt": "Un tinto joven de mencía, ligeramente fresco."
+   },
+   "kcal": 560,
+   "prot": 48,
+   "grupos": [
+    "pescado",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "judias-catalana",
+   "titulo": "Mac-mongetes",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Judías blancas a la catalana con bacon, cebolla pochada y ajo, vino blanco, pimienta y pimentón, y butifarra frita aparte. Secas, con caldito o pastosas: siempre buenas.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": "fotos/judias-catalana.jpg",
+   "ingredientes": [
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "judías blancas de bote, escurridas (1 bote)"
+    },
+    {
+     "cant": 75,
+     "ud": "g",
+     "nombre": "bacon en tiras o dados"
+    },
+    {
+     "cant": 2,
+     "nombre": "butifarras catalanas frescas (o salchicha fresca similar)"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla grande (o 1 pequeña) en juliana"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo laminados"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 50,
+     "ud": "ml",
+     "nombre": "vino blanco"
+    },
+    {
+     "cant": 0.25,
+     "ud": "cdta",
+     "nombre": "pimienta negra molida"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimentón (a veces)"
+    },
+    {
+     "nombre": "un chorrito de agua (opcional, según la textura)"
+    },
+    {
+     "nombre": "sal, al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Escurrir las judías",
+     "texto": "Enjuágalas bajo el grifo y escúrrelas bien."
+    },
+    {
+     "titulo": "Freír la butifarra aparte",
+     "texto": "En otra sartén con unas gotas de aceite, a fuego medio, dándole vueltas hasta que esté dorada y hecha por dentro. Córtala en rodajas y resérvala.",
+     "seg": 720
+    },
+    {
+     "titulo": "Freír el bacon y apartar",
+     "texto": "Fríe el bacon en la sartén con el aceite hasta que suelte la grasa y se dore. Sácalo y resérvalo.",
+     "seg": 240
+    },
+    {
+     "titulo": "Pochar la cebolla",
+     "texto": "En esa grasa, pocha la cebolla con el ajo a fuego medio hasta que esté bien pochada.",
+     "seg": 720
+    },
+    {
+     "titulo": "Judías y el resto",
+     "texto": "Echa las judías, la pimienta, el bacon de vuelta, el pimentón (si lo usas) y el vino. Saltea con cuidado hasta que se evapore el alcohol.",
+     "seg": 180
+    },
+    {
+     "titulo": "Al punto que te apetezca",
+     "texto": "Muy secas: así mismo. Con caldito o pastosas: un poco de agua y deja que reduzca hasta donde te guste. Mete la butifarra en rodajas en los últimos hervores para que coja sabor. Prueba de sal: el bacon y la butifarra ya salan.",
+     "seg": 240
+    }
+   ],
+   "notas": [
+    "Si no encuentras butifarra, vale una salchicha fresca de cerdo gorda.",
+    "La cantidad de bacon es orientativa."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven del Penedès o de Montsant (garnacha)",
+    "porque": "Fruta y frescura para la grasa del bacon y la butifarra, sin tapar la judía.",
+    "alt": "Un blanco con cuerpo de xarel·lo, o cerveza."
+   },
+   "kcal": 750,
+   "prot": 40,
+   "grupos": [
+    "legumbre",
+    "carne",
+    "cuchara"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "risotto-boletus",
+   "apodo": "Risotto del bosque encantado",
+   "titulo": "Risotto de boletus",
+   "categoria": "Masas y arroces",
+   "descripcion": "Boletus frescos dorados aparte, arroz cazo a cazo con caldo de pollo y una mantecatura de parmesano, mantequilla, perejil y un golpe de limón.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 320,
+     "ud": "g",
+     "nombre": "arroz para risotto (carnaroli, arborio o redondo)"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "boletus frescos en láminas de 7-8 mm"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picada muy fina"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo picado"
+    },
+    {
+     "cant": 110,
+     "ud": "ml",
+     "nombre": "vino blanco (¾ de copa)"
+    },
+    {
+     "cant": 1,
+     "ud": "l",
+     "nombre": "caldo de pollo, de cocido o de pastilla (o vegetal)"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "mantequilla para pochar"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "seccion": "Para mantecar, fuera del fuego"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "parmigiano rallado"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "mantequilla fría"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "perejil fresco picado"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "limón (zumo), el truco"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Dorar los boletus",
+     "texto": "Calienta el aceite y tuesta el ajo a fuego medio. Sube el fuego, echa los boletus, sal y pimienta, y dóralos. Apártalos y resérvalos.",
+     "seg": 600
+    },
+    {
+     "titulo": "Pochar la cebolla",
+     "texto": "En otra sartén o cazuela, la mantequilla con un poco de aceite y la cebolla muy fina, a fuego medio-bajo hasta que esté blanda y transparente.",
+     "seg": 780
+    },
+    {
+     "titulo": "Caldo hirviendo",
+     "texto": "Pon el caldo a hervir en un cazo al lado y mantenlo caliente todo el rato."
+    },
+    {
+     "titulo": "Tostar el arroz",
+     "texto": "Echa el arroz y tuéstalo removiendo hasta que se vea transparente por los bordes.",
+     "seg": 120
+    },
+    {
+     "titulo": "Vino",
+     "texto": "Echa el vino y remueve hasta que se seque."
+    },
+    {
+     "titulo": "Caldo cazo a cazo",
+     "texto": "Cazo y medio de caldo y remueve; cuando se seque, otro cazo, y así. Que quede bastante seco al final, no caldoso.",
+     "seg": 1080
+    },
+    {
+     "titulo": "Boletus de vuelta",
+     "texto": "En los últimos minutos, devuelve los boletus reservados y mezcla para que se calienten."
+    },
+    {
+     "titulo": "Mantecar",
+     "texto": "Fuera del fuego: el parmesano, la mantequilla fría, el perejil y, si quieres, el zumo de medio limón. Remueve con energía hasta que quede cremoso. ¡Buen provecho!"
+    }
+   ],
+   "notas": [
+    "Con boletus secos (unos 40 g hidratados 20 min en agua templada) también sale; añade el agua de remojo colada al caldo.",
+    "El risotto se come recién hecho. Si sobra, al día siguiente aplastado y dorado en sartén con mantequilla."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Mencía del Bierzo o un Pinot noir",
+    "porque": "Tinto ligero con notas terrosas que casa con el boletus, y acidez para la mantequilla y el parmesano.",
+    "alt": "Godello fermentado en barrica."
+   },
+   "kcal": 600,
+   "prot": 16,
+   "grupos": [
+    "cereal",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "paella",
+   "apodo": "La Paella del Tacto y la Prudencia",
+   "titulo": "Paella de pollo, conejo y secreto",
+   "categoria": "Masas y arroces",
+   "descripcion": "Paella de leña o fuego grande: carne muy dorada, judía plana, garrofón, majado de tomate y caldo que hierve con la carne antes del arroz.",
+   "raciones": 8,
+   "unidad": "personas",
+   "tiempo": "1 h 45 min",
+   "foto": "fotos/paella.jpg",
+   "ingredientes": [
+    {
+     "cant": 1000,
+     "ud": "g",
+     "nombre": "pollo troceado pequeño"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "conejo troceado"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "secreto ibérico en trozos (o costillas de cerdo)"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 2,
+     "ud": "cdta",
+     "nombre": "sal para la carne"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "judía verde plana troceada"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "garrofón (cocido o congelado)"
+    },
+    {
+     "seccion": "Majado de tomate"
+    },
+    {
+     "cant": 350,
+     "ud": "g",
+     "nombre": "tomate natural rallado o triturado"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pastilla de caldo de ave"
+    },
+    {
+     "cant": 0.25,
+     "ud": "cdta",
+     "nombre": "pimienta molida"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "coñac o vino blanco"
+    },
+    {
+     "seccion": "Caldo y arroz"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "cant": 3,
+     "ud": "l",
+     "nombre": "caldo de pollo y agua (mitad y mitad), y algo más caliente de reserva"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "colorante alimentario (o azafrán)"
+    },
+    {
+     "cant": 1000,
+     "ud": "g",
+     "nombre": "arroz redondo (bomba o senia)"
+    },
+    {
+     "nombre": "sal, al gusto"
+    },
+    {
+     "cant": 2,
+     "nombre": "ramitas de romero"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar el fuego",
+     "texto": "Paellera bien nivelada, el aceite y fuego medio-alto. Deja batido el majado: tomate, ajo, pastilla, pimienta y coñac o vino."
+    },
+    {
+     "titulo": "Freír la carne",
+     "texto": "Sala la carne y fríela moviéndola hasta que esté muy, muy dorada. Así deja más sabor y encoge, y luego cabe más arroz. Si ves que sobra carne, quítala ya frita y cómetela de aperitivo.",
+     "seg": 1500
+    },
+    {
+     "titulo": "Judía y garrofón",
+     "texto": "Con la carne casi frita, echa la judía troceada y el garrofón y rehoga.",
+     "seg": 600
+    },
+    {
+     "titulo": "Majado de tomate",
+     "texto": "Unos 10 minutos después de la judía, echa el majado y fríelo hasta que pierda el agua y se reduzca.",
+     "seg": 600
+    },
+    {
+     "titulo": "Pimentón",
+     "texto": "Con el tomate casi frito, echa el pimentón y remueve muy poco tiempo, que no amargue. Enseguida, el líquido.",
+     "seg": 20
+    },
+    {
+     "titulo": "Caldo y hervor",
+     "texto": "Echa el caldo y el agua y deja hervir para que la carne suelte su sabor. Añade el colorante y prueba de sal: el caldo tiene que quedar algo salado. Guarda caldo caliente aparte por si falta al final.",
+     "seg": 1200
+    },
+    {
+     "titulo": "El arroz",
+     "texto": "El caldo tiene que llegar casi hasta arriba, pero sin pasarte, que si no no cabe el arroz. Reparte el arroz en surco o en cruz, ajustando la cantidad al caldo que haya. Extiéndelo y ya no se remueve más. Fuego fuerte.",
+     "seg": 540
+    },
+    {
+     "titulo": "Bajar y redondear",
+     "texto": "Baja a fuego medio y ve redondeando sin ponerlo demasiado alto. Si sobra caldo, quítalo con un cucharón; si falta, añade caldo o agua muy caliente.",
+     "seg": 480
+    },
+    {
+     "titulo": "Romero",
+     "texto": "Cuando falten unos 5 minutos, pon unas ramitas de romero por encima.",
+     "seg": 300
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Quita el romero y déjala reposar un momento antes de servir."
+    }
+   ],
+   "notas": [
+    "Tacto y prudencia: ve jugando con todos los ingredientes según lo que veas en la paellera. ¡Saldrá bien!",
+    "Para 15: 2 kg de pollo, 1 kg de conejo, 1 kg de secreto, 600 g de judía, 300 g de garrofón, 600 g de tomate, 6 l de caldo y entre 2 y 2,5 kg de arroz. La app lo calcula si pones 15 personas.",
+    "El arroz manda el caldo: cuenta unas 3 partes de líquido por 1 de arroz y ajusta en el momento.",
+    "Si vas a hacerla fuera, llévate de casa el pimentón, el colorante, los ajos y la pastilla de caldo.",
+    "Variante: con costillas de cerdo (unos 400 g para 8) en lugar de secreto y conejo."
+   ],
+   "maridaje": {
+    "tipo": "Rosado",
+    "vino": "Rosado de bobal de Utiel-Requena",
+    "porque": "Fresco y con fruta, aguanta la carne y no se pelea con el arroz; es de la tierra de la paella.",
+    "alt": "Tinto joven valenciano o cerveza bien fría."
+   },
+   "kcal": 750,
+   "prot": 45,
+   "grupos": [
+    "cereal",
+    "carne",
+    "ave"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "bacalao-miel",
+   "apodo": "Le Bacalao de Monsieur Miel",
+   "titulo": "Bacalao con salsa de nata y miel y puerro crujiente",
+   "categoria": "Pescados",
+   "descripcion": "Del chef francés: bacalao desalado confitado en aceite suave, con reducción de nata y miel y virutas de puerro frito por encima.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 2,
+     "nombre": "lomos de bacalao desalado congelado (unos 200 g cada uno), descongelados"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "aceite de oliva (para confitar)"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro, en tiras finas"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "aceite para freír el puerro"
+    },
+    {
+     "seccion": "Salsa"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "nata para cocinar"
+    },
+    {
+     "cant": 50,
+     "ud": "ml",
+     "nombre": "miel"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Descongelar",
+     "texto": "La noche antes, el bacalao a la nevera. Sécalo bien con papel antes de cocinarlo.",
+     "seg": 43200
+    },
+    {
+     "titulo": "Salsa de nata y miel",
+     "texto": "En un cazo, la nata con la miel a fuego suave, removiendo, hasta que reduzca a la mitad y quede espesa y brillante.",
+     "seg": 600
+    },
+    {
+     "titulo": "Puerro crujiente",
+     "texto": "Fríe las tiras de puerro en aceite caliente hasta que queden marrones y crujientes, sin quemarse. Escúrrelas en papel.",
+     "seg": 240
+    },
+    {
+     "titulo": "Confitar el bacalao",
+     "texto": "Aceite poco caliente (que no burbujee, unos 60-70 °C). Mete el bacalao con la piel hacia arriba y déjalo hasta que empiece a abrirse en lascas.",
+     "seg": 540
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Bacalao escurrido en el plato, la salsa de miel por encima y las virutas de puerro coronando. Listo."
+    }
+   ],
+   "notas": [
+    "El puerro se ablanda con la humedad: ponlo justo al servir.",
+    "Si la salsa espesa de más al enfriarse, un chorrito de nata y unos segundos al fuego.",
+    "El aceite del confitado, colado, vale para otro pescado o para un pil-pil."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello con barrica o un Chardonnay de Borgoña",
+    "porque": "Cuerpo y untuosidad para la nata, con frescura para que la miel no empalague.",
+    "alt": "Riesling semiseco."
+   },
+   "kcal": 650,
+   "prot": 35,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "moje-majao",
+   "titulo": "Moje majao",
+   "categoria": "Fríos y entrantes",
+   "descripcion": "Base batida de tomate, pan mojado y un huevo poco frito con su aceite, con vinagre, y por encima dados de tomate, cebolla, manzana, pimiento y pepino.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "20 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "seccion": "Base batida"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates maduros"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "barra de pan, mojada en agua"
+    },
+    {
+     "cant": 1,
+     "nombre": "huevo"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "aceite de oliva virgen extra (para freír el huevo)"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "sal (rasa)"
+    },
+    {
+     "cant": 3.5,
+     "ud": "cda",
+     "nombre": "vinagre (3-4)"
+    },
+    {
+     "seccion": "En dados, al gusto"
+    },
+    {
+     "cant": 1,
+     "nombre": "tomate"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "manzana"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pimiento rojo y/o verde"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pepino"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Mojar el pan",
+     "texto": "Pon la media barra en agua para que se empape y escúrrela un poco.",
+     "seg": 300
+    },
+    {
+     "titulo": "Huevo poco frito",
+     "texto": "Fríe el huevo en los 200 ml de aceite, poco hecho, con la yema cruda. Deja que el aceite se temple.",
+     "seg": 90
+    },
+    {
+     "titulo": "Batir",
+     "texto": "En el vaso de la batidora: los tomates, el pan, el huevo con todo su aceite, la sal y el vinagre. Bate bien hasta que quede una crema fina."
+    },
+    {
+     "titulo": "Los dados",
+     "texto": "Corta en dados pequeños el tomate, la cebolla, la manzana, el pimiento y el pepino."
+    },
+    {
+     "titulo": "Mezclar y servir",
+     "texto": "Echa los dados por encima o mézclalos con la crema. Prueba de sal y vinagre, y a mojar pan."
+    }
+   ],
+   "notas": [
+    "Bien frío está aún mejor: una hora de nevera.",
+    "Al ir con huevo poco hecho, se toma en el día y siempre en frío."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Blanco de Ribera del Guadiana (pardina o cayetana)",
+    "porque": "Vino de la tierra, fresco y ligero para el vinagre y la verdura cruda.",
+    "alt": "Cerveza bien fría o un fino."
+   },
+   "kcal": 350,
+   "prot": 5,
+   "grupos": [
+    "verdura"
+   ],
+   "tipo": "entrante",
+   "especial": true
+  },
+  {
+   "id": "filetes-parmesana",
+   "apodo": "Filetes con boina de mozzarella",
+   "titulo": "Filetes a la parmesana",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Filetes rebozados de pollo y de ternera, cubiertos de tomate frito casero, mozzarella fresca y parmesano, gratinados al horno.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "45 min",
+   "foto": "fotos/filetes-parmesana.jpg",
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "filetes finos de pechuga de pollo"
+    },
+    {
+     "cant": 4,
+     "nombre": "filetes finos de ternera"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "seccion": "Rebozado"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "harina"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "pan rallado"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "parmesano rallado"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "perejil seco"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "ajo en polvo"
+    },
+    {
+     "nombre": "aceite de oliva para freír"
+    },
+    {
+     "seccion": "Cobertura"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "tomate frito casero (ver «Tomate sin trampa ni cartón»)"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "mozzarella fresca (2 bolas), en rodajas"
+    },
+    {
+     "cant": 40,
+     "ud": "g",
+     "nombre": "parmesano rallado"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "orégano seco"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar los filetes",
+     "texto": "Aplánalos con la mano o un rodillo para que queden finos e iguales. Salpimienta."
+    },
+    {
+     "titulo": "Montar el rebozado",
+     "texto": "Tres platos: harina; huevo batido; pan rallado mezclado con el parmesano, el perejil y el ajo en polvo."
+    },
+    {
+     "titulo": "Empanar",
+     "texto": "Cada filete por harina, huevo y pan rallado, apretando para que se pegue bien."
+    },
+    {
+     "titulo": "Freír",
+     "texto": "Aceite caliente, a dos dedos. Dóralos por tandas y escúrrelos en papel. La ternera, algo menos; el pollo, que quede hecho por dentro.",
+     "seg": 240
+    },
+    {
+     "titulo": "Cubrir",
+     "texto": "Enciende el horno a 200 °C. En una fuente, los filetes; encima, una cucharada generosa de tomate frito, una rodaja de mozzarella, parmesano y orégano."
+    },
+    {
+     "titulo": "Gratinar",
+     "texto": "Al horno con gratinador hasta que la mozzarella se funda y empiece a dorarse.",
+     "seg": 540
+    }
+   ],
+   "notas": [
+    "Seca bien la mozzarella fresca con papel antes de ponerla, o soltará agua en la fuente.",
+    "El tomate tiene que estar espeso; si está líquido, ablanda el rebozado.",
+    "Se pueden dejar fritos de antes y gratinar en el momento."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Chianti o un tinto joven de Mencía",
+    "porque": "Fruta y acidez para el tomate y el queso, sin tapar el rebozado.",
+    "alt": "Una cerveza lager bien fría."
+   },
+   "kcal": 700,
+   "prot": 55,
+   "grupos": [
+    "carne",
+    "ave"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "revuelto-tagarninas",
+   "apodo": "Tagarninas sin pinchos ni rencor",
+   "titulo": "Revuelto de tagarninas",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Tagarninas salteadas con ajos dorados y huevo revuelto jugoso. Si quieres, con setas y gambas.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "25 min",
+   "foto": "fotos/revuelto-tagarninas.jpg",
+   "ingredientes": [
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "tagarninas limpias (solo la penca, sin hojas ni pinchos)"
+    },
+    {
+     "cant": 4,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo enteros, pelados"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "seccion": "Opcional"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "setas o champiñones en trozos"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "gambas peladas"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Limpiar",
+     "texto": "Quita hojas y pinchos y quédate con la penca. Córtala en tiras o trozos de 4-5 cm y lávala bien."
+    },
+    {
+     "titulo": "Escaldar",
+     "texto": "Hiérvelas en agua con sal para quitarles el amargor y que se ablanden. Escurre bien.",
+     "seg": 300
+    },
+    {
+     "titulo": "Dorar los ajos",
+     "texto": "Ajos enteros en el aceite a fuego medio hasta que estén dorados por fuera y tiernos.",
+     "seg": 180
+    },
+    {
+     "titulo": "Saltear",
+     "texto": "Añade las tagarninas (y las setas, si van) y saltea hasta que pierdan el agua. Si llevas gambas, échalas al final, solo hasta que cambien de color.",
+     "seg": 300
+    },
+    {
+     "titulo": "Revolver",
+     "texto": "Baja el fuego, echa los huevos batidos con sal y pimienta y remueve sin parar. Apaga cuando aún esté jugoso: el calor de la sartén lo termina."
+    }
+   ],
+   "notas": [
+    "Fuera de temporada valen las de bote o congeladas: sáltate el escaldado.",
+    "Las setas, mejor salteadas antes a fuego fuerte para que no suelten agua en el revuelto."
+   ],
+   "maridaje": {
+    "tipo": "Generoso",
+    "vino": "Manzanilla o fino",
+    "porque": "Plato de campo andaluz: el generoso seco aguanta el amargor de la tagarnina y el ajo.",
+    "alt": "Blanco joven de verdejo."
+   },
+   "kcal": 350,
+   "prot": 22,
+   "grupos": [
+    "huevo",
+    "verdura",
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "bolonesa-huerta",
+   "apodo": "La boloñesa que se coló en la huerta",
+   "titulo": "Salsa de carne con verduras para espaguetis",
+   "categoria": "Salsas y bases",
+   "descripcion": "Boloñesa de andar por casa: carne picada y panceta con zanahoria, cebolla, puerro y pimiento verde, todo en tomate a fuego lento.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h",
+   "foto": "fotos/bolonesa-huerta.jpg",
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "carne picada mixta (cerdo y ternera)"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "panceta o bacon en dados"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias en dados pequeños"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picada"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro en tiras finas"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde italiano picado"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "tomate triturado"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "orégano, sal y pimienta"
+    },
+    {
+     "nombre": "chorrito de vino tinto (opcional)"
+    },
+    {
+     "seccion": "Para servir"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "espaguetis"
+    },
+    {
+     "nombre": "parmesano rallado"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Panceta",
+     "texto": "Dora la panceta en el aceite a fuego medio para que suelte la grasa.",
+     "seg": 180
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "Añade cebolla, puerro, zanahoria, pimiento y ajo. Pocha hasta que la cebolla esté blanda y la zanahoria empiece a ceder.",
+     "seg": 600
+    },
+    {
+     "titulo": "Carne",
+     "texto": "Sube el fuego, echa la carne y deshazla con la cuchara hasta que pierda el rosa. Si usas vino, mójalo ahora y deja que se evapore.",
+     "seg": 360
+    },
+    {
+     "titulo": "Tomate",
+     "texto": "Tomate triturado, orégano, sal y pimienta. Fuego bajo, removiendo de vez en cuando, hasta que espese y la zanahoria esté tierna. Si se seca, un poco de agua.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Pasta",
+     "texto": "Cuece los espaguetis en agua con sal, escurre guardando un cacillo de agua y mézclalos con la salsa en la sartén. Parmesano por encima.",
+     "seg": 600
+    }
+   ],
+   "notas": [
+    "Cuanto más tiempo a fuego bajo, más rica: aguanta 1 h sin problema.",
+    "Si el tomate está ácido, una pizca de azúcar.",
+    "Congela de maravilla en raciones."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de Rioja o un Chianti",
+    "porque": "Fruta y acidez para el tomate y la carne, sin taninos que peleen.",
+    "alt": "Cerveza lager bien fría."
+   },
+   "kcal": 450,
+   "prot": 26,
+   "grupos": [
+    "carne",
+    "verdura"
+   ],
+   "tipo": "salsa",
+   "especial": true
+  },
+  {
+   "id": "lasana-berenjena",
+   "apodo": "Lasaña con berenjena infiltrada",
+   "titulo": "Lasaña de carne al comino con capas de berenjena",
+   "categoria": "Masas y arroces",
+   "descripcion": "La boloñesa de huerta con un toque de comino, alternando placas de pasta y láminas de berenjena, bechamel y gratinado en cazuela de barro.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "1 h 45 min",
+   "foto": "fotos/lasana-berenjena.jpg",
+   "ingredientes": [
+    {
+     "seccion": "Relleno"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "carne picada mixta"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "panceta en dados"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias en dados"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picada"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro en tiras"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde italiano picado"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "tomate triturado"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "comino molido"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "orégano, sal y pimienta"
+    },
+    {
+     "seccion": "Capas"
+    },
+    {
+     "cant": 2,
+     "nombre": "berenjenas en láminas de 0,5 cm"
+    },
+    {
+     "cant": 9,
+     "nombre": "placas de lasaña (precocidas o de horno directo)"
+    },
+    {
+     "seccion": "Bechamel y gratinado"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "harina"
+    },
+    {
+     "cant": 750,
+     "ud": "ml",
+     "nombre": "leche"
+    },
+    {
+     "nombre": "nuez moscada, sal"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "queso rallado para gratinar (mozzarella, emmental o parmesano)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Berenjena",
+     "texto": "Sala las láminas 15 min para que suelten agua, sécalas y márcalas a la plancha o al horno con un hilo de aceite hasta que estén tiernas.",
+     "seg": 900
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Haz la boloñesa de huerta: panceta, sofrito de verduras, carne y tomate. Añade el comino con la carne para que se tueste un poco. Fuego bajo hasta que espese.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Bechamel",
+     "texto": "Mantequilla y harina 2 min, leche poco a poco sin dejar de remover hasta que napé. Sal y nuez moscada.",
+     "seg": 600
+    },
+    {
+     "titulo": "Montar",
+     "texto": "En la cazuela: fondo de bechamel, placas, carne, berenjena, bechamel. Repite y termina con placas, bechamel generosa y el queso."
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Horno a 190 °C hasta que burbujee y se dore. Si quieres más tostado, 2-3 min de gratinador al final.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Déjala reposar antes de cortar para que las capas no se desmonten.",
+     "seg": 600
+    }
+   ],
+   "notas": [
+    "Si la salsa es del día anterior, mejor: corta más limpio.",
+    "Para versión sin pasta, sustituye todas las placas por berenjena.",
+    "Ver también: Salsa de carne con verduras y Bechamel para lasaña."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto con algo de crianza: Ribera del Duero roble o Montepulciano d'Abruzzo",
+    "porque": "Tiene cuerpo para la carne y la bechamel, y la fruta le va bien al comino y a la berenjena.",
+    "alt": "Garnacha joven."
+   },
+   "kcal": 620,
+   "prot": 35,
+   "grupos": [
+    "carne",
+    "verdura",
+    "cereal"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "guiso-ternera",
+   "apodo": "La ternera que se echó la siesta en la olla",
+   "titulo": "Guiso de ternera con verduras y setas secas",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Ternera en tacos a fuego lento con sofrito de verduras, tomate, laurel y setas deshidratadas que le dan fondo al caldo.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "2 h",
+   "foto": "fotos/guiso-ternera.jpg",
+   "ingredientes": [
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "ternera para guisar en tacos (morcillo, aguja o babilla)"
+    },
+    {
+     "cant": 20,
+     "ud": "g",
+     "nombre": "setas secas (boletus, colmenillas o shiitake)"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias en dados"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picada"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro en rodajas"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pimiento rojo en dados"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde italiano en dados"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates maduros rallados"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "vino tinto o blanco"
+    },
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "caldo de carne o agua"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "harina"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "tomillo, sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Hidratar setas",
+     "texto": "Pon las setas en agua tibia. Guarda el agua colada: va al guiso.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Sellar",
+     "texto": "Salpimienta y enharina la carne. Dórala por tandas a fuego fuerte y resérvala.",
+     "seg": 480
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "En el mismo aceite, cebolla, puerro, zanahoria, pimientos y ajo hasta que estén blandos. Añade el tomate y deja que se reduzca.",
+     "seg": 900
+    },
+    {
+     "titulo": "Vino",
+     "texto": "Vuelve la carne, moja con el vino y deja que se evapore el alcohol.",
+     "seg": 180
+    },
+    {
+     "titulo": "Guisar",
+     "texto": "Setas, su agua, caldo hasta casi cubrir, laurel y tomillo. Tapa a fuego bajo hasta que la carne se deshaga al apretarla. En olla exprés, unos 30 min.",
+     "seg": 5400
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Rectifica de sal. Si el caldo está claro, destapa unos minutos para que espese. Mejor dejarlo reposar.",
+     "seg": 600
+    }
+   ],
+   "notas": [
+    "Al día siguiente está todavía mejor.",
+    "Le van patatas fritas en dados al final, o arroz blanco."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Rioja crianza o Bierzo mencía",
+    "porque": "Tiene taninos suaves para la ternera y notas terrosas que casan con las setas.",
+    "alt": "Tempranillo joven."
+   },
+   "kcal": 480,
+   "prot": 45,
+   "grupos": [
+    "carne",
+    "cuchara",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "paella-marisco",
+   "apodo": "La paella que se trajo el mar al patio",
+   "titulo": "Paella de marisco",
+   "categoria": "Masas y arroces",
+   "descripcion": "Paella grande al paellero con gambas, mejillones, almejas, rape, guisantes y tiras de pimiento rojo, con un toque de pimentón picante.",
+   "raciones": 10,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": "fotos/paella-marisco.jpg",
+   "ingredientes": [
+    {
+     "seccion": "Arroz y sofrito"
+    },
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "arroz bomba o redondo"
+    },
+    {
+     "cant": 3,
+     "ud": "l",
+     "nombre": "fumet de pescado (aprox. 3 veces el arroz)"
+    },
+    {
+     "cant": 2,
+     "nombre": "pimientos rojos en tiras"
+    },
+    {
+     "cant": 3,
+     "nombre": "tomates maduros rallados"
+    },
+    {
+     "cant": 6,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "guisantes"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimentón picante"
+    },
+    {
+     "nombre": "azafrán o colorante alimentario"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "seccion": "Marisco"
+    },
+    {
+     "cant": 600,
+     "ud": "g",
+     "nombre": "gambas o langostinos"
+    },
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "mejillones limpios"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "almejas o chirlas, purgadas"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "rape o sepia en tacos"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Mejillones",
+     "texto": "Ábrelos al vapor con un poco de agua, guarda el caldo colado para el fumet y quita media concha.",
+     "seg": 240
+    },
+    {
+     "titulo": "Marcar",
+     "texto": "Aceite en la paella. Marca las gambas vuelta y vuelta y resérvalas. Fríe las tiras de pimiento hasta que se tuesten y resérvalas.",
+     "seg": 300
+    },
+    {
+     "titulo": "Rape",
+     "texto": "Dora un poco el rape o la sepia en el mismo aceite.",
+     "seg": 180
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "Ajo, luego tomate rallado hasta que esté oscuro y sin agua. Fuera del fuego fuerte, los pimentones para que no se quemen.",
+     "seg": 600
+    },
+    {
+     "titulo": "Arroz",
+     "texto": "Echa el arroz y nácaralo un minuto en el sofrito. Añade el fumet caliente, el azafrán, los guisantes y la sal. Reparte bien y ya no lo toques.",
+     "seg": 60
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Fuego fuerte 10 min, luego medio. A mitad de cocción coloca las almejas, los mejillones, las gambas y el pimiento por encima.",
+     "seg": 1080
+    },
+    {
+     "titulo": "Socarrat y reposo",
+     "texto": "Si quieres socarrat, sube el fuego al final hasta que cruja. Apaga, tapa con un paño y deja reposar.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Para un paellero de 60 cm. Para menos gente, calcula unos 100 g de arroz por persona.",
+    "Las cabezas de las gambas, aplastadas en el sofrito o en el fumet, le dan mucho sabor."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño o un blanco de Valencia (merseguera)",
+    "porque": "Su frescura y su punto salino van bien con el marisco y la grasa del arroz.",
+    "alt": "Cava brut nature."
+   },
+   "kcal": 600,
+   "prot": 30,
+   "grupos": [
+    "cereal",
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "patatas-riojana",
+   "apodo": "La riojana sin trampa",
+   "titulo": "Patatas a la riojana",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "La de toda la vida: patata chascada, chorizo, ajo y pimiento choricero en un caldo rojo y espesito. Sin carne de más.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "55 min",
+   "foto": "fotos/patatas-riojana.jpg",
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "patatas (mejor viejas, de guisar)"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "chorizo riojano fresco o semicurado en rodajas gruesas"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picada"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde italiano picado"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 2,
+     "nombre": "pimientos choriceros secos (o 2 cda de carne de choricero)"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce de la Vera"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 1.2,
+     "ud": "l",
+     "nombre": "agua"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal y una guindilla (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Hidratar choriceros",
+     "texto": "Quita rabo y pepitas a los choriceros y ponlos en agua caliente. Luego rasca la carne con una cuchara. Si usas carne de bote, sáltate esto.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "En el aceite, cebolla, pimiento verde y ajo a fuego medio hasta que estén blandos, sin dorar demasiado.",
+     "seg": 600
+    },
+    {
+     "titulo": "Chorizo",
+     "texto": "Añade el chorizo y rehoga hasta que suelte la grasa roja.",
+     "seg": 180
+    },
+    {
+     "titulo": "Pimentón y choricero",
+     "texto": "Baja el fuego, echa el pimentón y la carne de choricero y remueve unos segundos para que no se queme.",
+     "seg": 20
+    },
+    {
+     "titulo": "Rehogar patatas",
+     "texto": "Chasca las patatas (corta un poco y tira para que se rompan, así sueltan almidón). Échalas y remueve para que se impregnen.",
+     "seg": 120
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Cubre justo con el agua, añade laurel, guindilla y sal. Cuece a fuego suave, moviendo la olla de vez en cuando en vez de remover.",
+     "seg": 1500
+    },
+    {
+     "titulo": "Espesar y reposar",
+     "texto": "Aplasta un par de trozos de patata contra la olla para ligar el caldo. Rectifica de sal y deja reposar tapado.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Versión típica: solo chorizo. Nada de costilla ni pimiento rojo.",
+    "El caldo debe quedar caldoso pero ligado, no espeso como un puré.",
+    "Al día siguiente está mejor."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Rioja joven (cosechero, maceración carbónica)",
+    "porque": "Si el plato es riojano, el vino también: frutal y fresco, limpia la grasa del chorizo.",
+    "alt": "Garnacha joven."
+   },
+   "kcal": 650,
+   "prot": 25,
+   "grupos": [
+    "cuchara",
+    "carne"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "cocido",
+   "apodo": "Cocido de tres vuelcos y siesta obligada",
+   "titulo": "Cocido con pelotas",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Versión básica, pendiente de afinar. Cocido en olla exprés: carnes, garbanzos, verduras, repollo con patata y pelotas, servido por vuelcos.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "1 h 30 min (olla exprés)",
+   "foto": "fotos/cocido.jpg",
+   "ingredientes": [
+    {
+     "seccion": "Olla"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "garbanzos, en remojo desde la noche anterior"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "gallina o 2 cuartos traseros de pollo"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "morcillo o falda de ternera"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "tocino"
+    },
+    {
+     "cant": 1,
+     "nombre": "punta de jamón"
+    },
+    {
+     "cant": 2,
+     "nombre": "huesos de caña (con tuétano)"
+    },
+    {
+     "cant": 1,
+     "nombre": "hueso de jamón o de espinazo"
+    },
+    {
+     "cant": 2,
+     "nombre": "chorizos"
+    },
+    {
+     "cant": 1,
+     "nombre": "morcilla"
+    },
+    {
+     "seccion": "Verduras"
+    },
+    {
+     "cant": 3,
+     "nombre": "zanahorias"
+    },
+    {
+     "cant": 2,
+     "nombre": "nabos"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "judías verdes planas"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro"
+    },
+    {
+     "cant": 1,
+     "nombre": "repollo"
+    },
+    {
+     "cant": 6,
+     "nombre": "patatas medianas"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "seccion": "Pelotas"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "carne picada de cerdo"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "pan rallado o miga de pan"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "nombre": "perejil picado, sal y un poco de caldo del cocido"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Espumar",
+     "texto": "Carnes, tocino, jamón y huesos en agua fría en la olla exprés, sin tapar. Al hervir, espuma bien.",
+     "seg": 600
+    },
+    {
+     "titulo": "Garbanzos y carnes",
+     "texto": "Echa los garbanzos (en malla si quieres) con el agua hirviendo. Cierra la olla y cuece a presión desde que sube la válvula.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Verduras",
+     "texto": "Abre cuando haya bajado la presión. Añade zanahoria, nabo, puerro y judías planas y cuece a presión un poco más. Chorizo y morcilla, aparte, para que no tiñan el caldo.",
+     "seg": 480
+    },
+    {
+     "titulo": "Pelotas",
+     "texto": "Mezcla la carne, el pan, el huevo, el ajo, el perejil y la sal, con caldo hasta que se puedan formar bolas firmes. Cuécelas en el caldo sin tapar hasta que estén hechas.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Repollo y patata",
+     "texto": "En otra olla, cuece el repollo y las patatas con agua o caldo. Escurre y rehógalos con ajo frito y pimentón.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Vuelcos",
+     "texto": "Sopa con fideos en el caldo colado, luego garbanzos con verduras, y por último las carnes y las pelotas."
+    }
+   ],
+   "notas": [
+    "Versión básica: pendiente de ajustar con la receta de casa."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven o roble de Madrid o Jumilla",
+    "porque": "Plato de mucha grasa y sabor: pide un tinto franco con fruta y frescura.",
+    "alt": "Clarete."
+   },
+   "kcal": 950,
+   "prot": 60,
+   "grupos": [
+    "legumbre",
+    "carne",
+    "cuchara"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "sarmale",
+   "apodo": "Los tamales rumanos",
+   "titulo": "Sarmale (rollitos rumanos de col rellenos)",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Hojas de col rellenas de cerdo, arroz y cebolla, guisadas despacio sobre una cama de col con tomate, eneldo y laurel. Plato de fiesta en Rumanía.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "3 h 30 min",
+   "foto": "fotos/sarmale.jpg",
+   "ingredientes": [
+    {
+     "seccion": "Col"
+    },
+    {
+     "cant": 1,
+     "nombre": "repollo grande (o col agria fermentada, si la encuentras)"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vinagre de vino (solo si usas col fresca)"
+    },
+    {
+     "seccion": "Relleno"
+    },
+    {
+     "cant": 700,
+     "ud": "g",
+     "nombre": "carne picada de cerdo (o mitad cerdo, mitad ternera)"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "panceta ahumada picada"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "arroz redondo"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas picadas"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "tomate frito"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "nombre": "eneldo y perejil picados, tomillo, sal y pimienta"
+    },
+    {
+     "seccion": "Guiso"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "tomate triturado"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "panceta ahumada o costilla ahumada en trozos"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "granos de pimienta"
+    },
+    {
+     "nombre": "eneldo (ramitas o semillas)"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "agua o caldo hasta cubrir"
+    },
+    {
+     "seccion": "Para servir"
+    },
+    {
+     "nombre": "nata agria o yogur griego, y polenta (mămăligă) o pan"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar la col",
+     "texto": "Quita el troncho y escalda el repollo entero en agua con sal y el vinagre. Ve sacando las hojas según se ablanden. Recórtales el nervio grueso. Con col agria, solo desala las hojas en agua.",
+     "seg": 300
+    },
+    {
+     "titulo": "Relleno",
+     "texto": "Pocha la cebolla en aceite. Añade el arroz lavado, el tomate frito y el pimentón un minuto y deja templar. Mezcla con la carne, la panceta, las hierbas, sal y pimienta.",
+     "seg": 600
+    },
+    {
+     "titulo": "Enrollar",
+     "texto": "Una cucharada de relleno en la base de cada hoja: dobla los lados y enrolla apretado. Que no quede muy lleno, porque el arroz crece."
+    },
+    {
+     "titulo": "Montar la olla",
+     "texto": "Fondo de col picada con laurel, pimienta, eneldo y la panceta. Encima, los rollos apretados en capas, con col picada entre capa y capa. Cubre con el tomate triturado y agua o caldo."
+    },
+    {
+     "titulo": "Guisar",
+     "texto": "Tapado, a fuego muy bajo o en el horno a 160 °C, hasta que la col esté melosa y el arroz hecho. Rellena de líquido si baja de los rollos.",
+     "seg": 9000
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Déjalos reposar en su caldo. Sírvelos con nata agria y polenta.",
+     "seg": 900
+    }
+   ],
+   "notas": [
+    "Al día siguiente están mejor: los rumanos los hacen en cantidad y los recalientan.",
+    "En olla exprés, unos 40 min.",
+    "La col agria es la clásica; con col fresca y vinagre se acerca bastante."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Fetească neagră rumana, o un tinto joven de mencía",
+    "porque": "Fruta roja y buena acidez para el ahumado y la col agria.",
+    "alt": "Cerveza lager fría, como se toma allí."
+   },
+   "kcal": 520,
+   "prot": 28,
+   "grupos": [
+    "carne",
+    "cereal"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "mici",
+   "apodo": "Los Michi",
+   "titulo": "Mici o mititei (salchichas rumanas a la brasa)",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Rollitos de carne picada sin tripa, con ajo, tomillo y bicarbonato, que quedan esponjosos y jugosos. Se hacen a la brasa y van con mostaza y cerveza.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "30 min + reposo de una noche",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "carne picada de ternera con algo de grasa"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "carne picada de cordero o de cerdo"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo machacados"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "bicarbonato sódico"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "caldo de carne frío (o agua con gas)"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "tomillo o ajedrea seca"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "cilantro molido"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimienta negra molida"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "nombre": "aceite para untar"
+    },
+    {
+     "seccion": "Para servir"
+    },
+    {
+     "nombre": "mostaza, pan, patatas fritas y pepinillos"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Amasar",
+     "texto": "Mezcla las carnes con el ajo, las especias y la sal. Disuelve el bicarbonato en el caldo y échalo poco a poco mientras amasas con la mano hasta que quede una pasta pegajosa y fina.",
+     "seg": 600
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Tapa la masa y déjala toda la noche en la nevera: el bicarbonato hace su efecto y los sabores se asientan."
+    },
+    {
+     "titulo": "Formar",
+     "texto": "Con las manos mojadas, haz cilindros de 8-10 cm, del grosor de dos dedos. Úntalos con aceite."
+    },
+    {
+     "titulo": "A la brasa",
+     "texto": "Brasa o plancha fuerte, girándolos por los cuatro lados, unos 90 s por lado. Píntalos con caldo y aceite mientras se hacen. Tienen que quedar jugosos por dentro.",
+     "seg": 360
+    }
+   ],
+   "notas": [
+    "Que la carne tenga grasa (un 20 % o más): si es magra, quedan secos.",
+    "El comino y la alcaravea no son de los mici clásicos.",
+    "Si no tienes toda la noche, por lo menos 2 h de reposo."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Lager rubia bien fría",
+    "porque": "En Rumanía los mici van siempre con cerveza y mostaza.",
+    "alt": "Tinto joven y ligero."
+   },
+   "kcal": 480,
+   "prot": 35,
+   "grupos": [
+    "carne"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "bacalao-pilpil",
+   "apodo": "Bacalao al meneo",
+   "titulo": "Bacalao al pil-pil",
+   "categoria": "Pescados",
+   "descripcion": "Lomos de bacalao confitados en aceite con ajo y guindilla, ligados con su gelatina hasta que sale una salsa espesa. Versión base, pendiente de ajustar a la de Óscar.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "40 min + desalado",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "lomos de bacalao desalado con piel (unos 200 g cada uno)"
+    },
+    {
+     "cant": 300,
+     "ud": "ml",
+     "nombre": "aceite de oliva suave"
+    },
+    {
+     "cant": 6,
+     "nombre": "dientes de ajo laminados"
+    },
+    {
+     "cant": 1,
+     "nombre": "guindilla"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Ajos",
+     "texto": "Fuego suave: dora los ajos laminados y la guindilla en el aceite. Sácalos y resérvalos, y deja templar el aceite.",
+     "seg": 300
+    },
+    {
+     "titulo": "Confitar",
+     "texto": "Bacalao con la piel hacia arriba en el aceite templado (unos 60-70 °C, que solo haga chup-chup muy flojo). Dale la vuelta a mitad de tiempo. Tiene que soltar la gelatina blanca.",
+     "seg": 600
+    },
+    {
+     "titulo": "Ligar",
+     "texto": "Saca el bacalao. Ve echando el aceite templado poco a poco sobre la gelatina del fondo, moviendo la cazuela en círculos o con un colador como varilla, hasta que espese como una mayonesa ligera.",
+     "seg": 300
+    },
+    {
+     "titulo": "Juntar",
+     "texto": "Vuelve el bacalao a la salsa y menea un par de minutos a fuego mínimo. Sirve con los ajos y la guindilla por encima.",
+     "seg": 120
+    }
+   ],
+   "notas": [
+    "Si no liga, el aceite está demasiado caliente: déjalo templar y sigue meneando.",
+    "Con un poco del agua de desalar se liga más fácil.",
+    "Base para el Club Ranero."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Txakoli de Getaria",
+    "porque": "Su acidez y el punto de aguja cortan la untuosidad del pil-pil.",
+    "alt": "Albariño."
+   },
+   "kcal": 500,
+   "prot": 40,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "bacalao-club-ranero",
+   "apodo": "El bacalao con socios",
+   "titulo": "Bacalao al Club Ranero",
+   "categoria": "Pescados",
+   "descripcion": "Bacalao al pil-pil con pimientos rojos y verdes fritos y una salsa de la mitad de esos pimientos batidos con zanahoria y cebolla fritas. Se hace por fases y se puede montar en capas.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h + desalado",
+   "foto": null,
+   "ingredientes": [
+    {
+     "seccion": "Pil-pil"
+    },
+    {
+     "cant": 4,
+     "nombre": "lomos de bacalao desalado con piel (unos 200 g cada uno)"
+    },
+    {
+     "cant": 300,
+     "ud": "ml",
+     "nombre": "aceite de oliva suave"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo laminados"
+    },
+    {
+     "cant": 1,
+     "nombre": "guindilla"
+    },
+    {
+     "seccion": "Pimientos y salsa"
+    },
+    {
+     "cant": 2,
+     "nombre": "pimientos rojos en tiras"
+    },
+    {
+     "cant": 2,
+     "nombre": "pimientos verdes italianos en tiras"
+    },
+    {
+     "cant": 1,
+     "nombre": "zanahoria en rodajas"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla en juliana"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates maduros pelados y picados (opcional)"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "carne de pimiento choricero (opcional)"
+    },
+    {
+     "nombre": "aceite de oliva para freír"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Freír los pimientos",
+     "texto": "Fríe los pimientos rojos y verdes a fuego medio-bajo hasta que estén tiernos y algo dorados. Sala y resérvalos.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Zanahoria y cebolla",
+     "texto": "En el mismo aceite, fríe la zanahoria y la cebolla hasta que estén blandas. Si lo haces con tomate y choricero, añádelos aquí y deja que se confiten.",
+     "seg": 900
+    },
+    {
+     "titulo": "Batir la salsa",
+     "texto": "Bate la mitad de los pimientos con la zanahoria y la cebolla (y el tomate y el choricero, si van) hasta que quede una salsa fina. Si está espesa, aclárala con un poco de agua o del aceite. Prueba de sal. La otra mitad de los pimientos se queda entera."
+    },
+    {
+     "titulo": "Pil-pil",
+     "texto": "Dora ajos y guindilla en el aceite a fuego suave y sácalos. Confita el bacalao en el aceite templado, con la piel arriba, dándole la vuelta a mitad. Sácalo y liga el aceite con la gelatina meneando hasta que espese.",
+     "seg": 900
+    },
+    {
+     "titulo": "Montar",
+     "texto": "En capas: la salsa de pimientos de base, el bacalao con su pil-pil encima y los pimientos fritos coronando, con los ajos y la guindilla. O todo junto en la cazuela, un par de minutos a fuego mínimo meneando.",
+     "seg": 120
+    }
+   ],
+   "notas": [
+    "El tomate y el choricero son opcionales: con ellos la salsa sale más roja y más clásica.",
+    "Todo se puede dejar hecho por fases: pimientos y salsa antes, y el pil-pil al final.",
+    "Si el pil-pil no liga, el aceite está demasiado caliente: déjalo templar y sigue meneando."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Txakoli o godello",
+    "porque": "Acidez para el pil-pil y algo de cuerpo para la fritada.",
+    "alt": "Rosado de Navarra."
+   },
+   "kcal": 560,
+   "prot": 42,
+   "grupos": [
+    "pescado",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "brocoli-ostras-huevo",
+   "apodo": "El brócoli que se cree chino",
+   "titulo": "Brócoli salteado con salsa de ostras y huevo frito",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Brócoli crujiente salteado con ajo y salsa de ostras, con un huevo frito de yema líquida encima. Cena rápida en 15 minutos.",
+   "raciones": 1,
+   "unidad": "raciones",
+   "tiempo": "15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "brócoli en ramilletes"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo laminados"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cda",
+     "nombre": "salsa de ostras"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "agua"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 1,
+     "nombre": "huevo"
+    },
+    {
+     "nombre": "guindilla o copos de chile (opcional)"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "semillas de sésamo (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Escaldar el brócoli",
+     "texto": "Cuece el brócoli en agua hirviendo con sal hasta que esté verde intenso pero todavía firme. Escúrrelo bien.",
+     "seg": 120
+    },
+    {
+     "titulo": "Dorar el ajo",
+     "texto": "Sartén o wok a fuego fuerte con 1 cda de aceite, el ajo y la guindilla, hasta que el ajo empiece a dorarse.",
+     "seg": 45
+    },
+    {
+     "titulo": "Saltear",
+     "texto": "Echa el brócoli y saltéalo a fuego fuerte, sin removerlo mucho, para que se tueste un poco por los bordes.",
+     "seg": 180
+    },
+    {
+     "titulo": "Glasear con salsa de ostras",
+     "texto": "Mezcla la salsa de ostras con el agua, échala por encima y saltea hasta que el brócoli quede brillante y glaseado. Sírvelo.",
+     "seg": 60
+    },
+    {
+     "titulo": "Freír el huevo",
+     "texto": "En la misma sartén, con el resto del aceite bien caliente, fríe el huevo con la clara crujiente y la yema líquida. Ponlo encima y termina con el sésamo.",
+     "seg": 90
+    }
+   ],
+   "notas": [
+    "No le pongas sal al salteado, que la salsa de ostras ya sala.",
+    "Rompe la yema por encima del brócoli: la yema se mezcla con la salsa y está buenísima."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Lager bien fría",
+    "porque": "Limpia el umami y el salado de la salsa de ostras.",
+    "alt": "Un verdejo joven."
+   },
+   "kcal": 320,
+   "prot": 18,
+   "grupos": [
+    "verdura",
+    "huevo"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "carrillada-salsa-ostras",
+   "apodo": "La carrillada con perlas",
+   "titulo": "Carrillada de cerdo con salsa de ostras",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Carrillada en salsa de toda la vida, con salsa de ostras para darle más fondo y sabor.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "3 h (45 min en exprés)",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "carrilleras de cerdo"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 250,
+     "ud": "ml",
+     "nombre": "vino tinto"
+    },
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "caldo de carne o agua"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "salsa de ostras"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "harina"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "nombre": "sal y pimienta negra"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Limpiar y sazonar",
+     "texto": "Quita a las carrilleras la grasa y las telillas más gordas. Salpimienta y pásalas por la harina."
+    },
+    {
+     "titulo": "Sellar la carne",
+     "texto": "Calienta el aceite en una olla y dora las carrilleras a fuego fuerte por los dos lados. Sácalas y resérvalas.",
+     "seg": 360
+    },
+    {
+     "titulo": "Pochar la verdura",
+     "texto": "En el mismo aceite, pocha a fuego medio la cebolla, la zanahoria, el puerro y el ajo, todo picado, hasta que esté blando y algo dorado.",
+     "seg": 900
+    },
+    {
+     "titulo": "Salsa de ostras y vino",
+     "texto": "Echa la salsa de ostras, remueve 1 minuto y añade el vino. Deja que reduzca para que se vaya el alcohol.",
+     "seg": 300
+    },
+    {
+     "titulo": "Guisar",
+     "texto": "Vuelve a meter las carrilleras, añade el caldo y el laurel, tapa y deja a fuego suave hasta que se deshagan con el tenedor (en olla exprés, 40-45 min). Mira de vez en cuando por si hay que añadir un poco de agua.",
+     "seg": 9000
+    },
+    {
+     "titulo": "Triturar la salsa",
+     "texto": "Saca la carne y el laurel. Tritura la salsa, ponla a punto de sal (sala poco, que la salsa de ostras ya lleva) y redúcela si está muy líquida. Vuelve a meter las carrilleras 5 minutos.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Mejor de un día para otro.",
+    "Va de lujo con puré de patata o patatas fritas."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Ribera del Duero roble",
+    "porque": "Fruta y algo de madera para una salsa con mucho fondo.",
+    "alt": "Un Rioja crianza."
+   },
+   "kcal": 520,
+   "prot": 40,
+   "grupos": [
+    "carne",
+    "cuchara"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "pollo-ostras-miel-limon",
+   "apodo": "El pollo lacado de andar por casa",
+   "titulo": "Pollo al horno con salsa de ostras, miel y limón",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Contramuslos de pollo al horno caramelizados, con la piel crujiente y un toque dulce y salado.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 8,
+     "nombre": "contramuslos de pollo con piel"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "salsa de ostras"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "miel"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón (zumo)"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "pimienta negra"
+    },
+    {
+     "cant": 4,
+     "nombre": "patatas medianas (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar la marinada",
+     "texto": "Mezcla en un bol la salsa de ostras, la miel, el zumo de limón, el ajo, el aceite y la pimienta."
+    },
+    {
+     "titulo": "Marinar",
+     "texto": "Unta bien el pollo con la marinada y déjalo en la nevera. Si tienes tiempo, mejor un par de horas.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Precalentar el horno",
+     "texto": "Horno a 200 ºC. Si pones patatas, córtalas en rodajas de 1 cm y ponlas en la base de la bandeja con un poco de aceite y sal.",
+     "seg": 600
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Pon el pollo con la piel hacia arriba sobre las patatas y echa por encima la marinada que haya sobrado. Hornea a 200 ºC.",
+     "seg": 1500
+    },
+    {
+     "titulo": "Barnizar y dorar",
+     "texto": "Riega el pollo con los jugos de la bandeja y hornea hasta que la piel quede oscura y caramelizada. Si se dora demasiado rápido, tápalo con papel de aluminio.",
+     "seg": 1200
+    }
+   ],
+   "notas": [
+    "No le eches sal al pollo, con la salsa de ostras ya va bien.",
+    "La miel se quema rápido: vigila los últimos minutos."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño",
+    "porque": "Su acidez y su punto cítrico equilibran el dulce de la miel y lo salado de la salsa.",
+    "alt": "Una cerveza tostada."
+   },
+   "kcal": 600,
+   "prot": 40,
+   "grupos": [
+    "ave"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "lentejas-verduras",
+   "apodo": "Las lentejas de toda la vida (sin chorizo)",
+   "titulo": "Lentejas con verduras",
+   "categoria": "Legumbres",
+   "descripcion": "Lentejas pardinas con zanahoria, pimiento y patata. Sin chorizo y con el mismo gusto de siempre.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "lentejas pardinas",
+     "cant": 160,
+     "ud": "g"
+    },
+    {
+     "nombre": "cebolla picada",
+     "cant": 1
+    },
+    {
+     "nombre": "zanahoria en dados",
+     "cant": 1
+    },
+    {
+     "nombre": "pimiento verde picado",
+     "cant": 0.5
+    },
+    {
+     "nombre": "dientes de ajo",
+     "cant": 2
+    },
+    {
+     "nombre": "patata mediana en trozos",
+     "cant": 1
+    },
+    {
+     "nombre": "pimentón dulce",
+     "cant": 1,
+     "ud": "cdta"
+    },
+    {
+     "nombre": "hoja de laurel",
+     "cant": 1
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "agua o caldo de verduras",
+     "cant": 800,
+     "ud": "ml"
+    },
+    {
+     "nombre": "sal, al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofrito",
+     "texto": "Aceite, cebolla, pimiento, zanahoria y ajo a fuego medio hasta que ablanden.",
+     "seg": 480
+    },
+    {
+     "titulo": "Pimentón",
+     "texto": "Fuera del fuego, el pimentón; remueve 10 segundos para que no se queme."
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Lentejas lavadas, laurel y agua. Hierve y baja a fuego suave.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Patata",
+     "texto": "Añade la patata chascada y sigue hasta que esté tierna.",
+     "seg": 900
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Sal, apaga y deja 5 minutos tapadas.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Para más proteína: un huevo duro picado por ración o una lata de atún en ensalada al lado.",
+    "Aguantan 4 días en la nevera y se congelan bien."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 430,
+   "prot": 22,
+   "grupos": [
+    "legumbre",
+    "cuchara",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "garbanzos-espinacas",
+   "apodo": "Garbanzos con superpoderes",
+   "titulo": "Garbanzos con espinacas y huevo",
+   "categoria": "Legumbres",
+   "descripcion": "Garbanzos de bote salteados con espinacas, comino y huevo duro. Diez minutos y comida completa.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "20 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "garbanzos cocidos de bote, escurridos",
+     "cant": 400,
+     "ud": "g"
+    },
+    {
+     "nombre": "espinacas frescas",
+     "cant": 200,
+     "ud": "g"
+    },
+    {
+     "nombre": "dientes de ajo laminados",
+     "cant": 2
+    },
+    {
+     "nombre": "comino molido",
+     "cant": 1,
+     "ud": "cdta"
+    },
+    {
+     "nombre": "pimentón dulce",
+     "cant": 1,
+     "ud": "cdta"
+    },
+    {
+     "nombre": "huevos",
+     "cant": 2
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "agua o caldo",
+     "cant": 100,
+     "ud": "ml"
+    },
+    {
+     "nombre": "sal, al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Huevos",
+     "texto": "Cuece los huevos 10 minutos desde que hierva el agua.",
+     "seg": 600
+    },
+    {
+     "titulo": "Ajo",
+     "texto": "Dora el ajo en el aceite sin que se queme.",
+     "seg": 60
+    },
+    {
+     "titulo": "Especias y espinacas",
+     "texto": "Comino, pimentón y espinacas hasta que bajen.",
+     "seg": 180
+    },
+    {
+     "titulo": "Garbanzos",
+     "texto": "Garbanzos y caldo; 5 minutos a fuego medio.",
+     "seg": 300
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Con el huevo duro en cuartos por encima."
+    }
+   ],
+   "notas": [
+    "Enjuaga los garbanzos de bote: quitas sal."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 450,
+   "prot": 24,
+   "grupos": [
+    "legumbre",
+    "verdura",
+    "huevo"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "judias-blancas-verduras",
+   "apodo": "Las alubias de la abuela",
+   "titulo": "Judías blancas estofadas con verduras",
+   "categoria": "Legumbres",
+   "descripcion": "Alubias blancas con verduras, patata y pimentón. Plato de cuchara de los que reconcilian.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "judías blancas cocidas (o 160 g secas en remojo)",
+     "cant": 400,
+     "ud": "g"
+    },
+    {
+     "nombre": "cebolla picada",
+     "cant": 1
+    },
+    {
+     "nombre": "zanahoria en rodajas",
+     "cant": 1
+    },
+    {
+     "nombre": "pimiento rojo",
+     "cant": 0.5
+    },
+    {
+     "nombre": "patata mediana",
+     "cant": 1
+    },
+    {
+     "nombre": "dientes de ajo",
+     "cant": 2
+    },
+    {
+     "nombre": "pimentón dulce",
+     "cant": 1,
+     "ud": "cdta"
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "caldo de verduras o agua",
+     "cant": 500,
+     "ud": "ml"
+    },
+    {
+     "nombre": "sal, al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofrito",
+     "texto": "Cebolla, zanahoria, pimiento y ajo con el aceite hasta que estén blandos.",
+     "seg": 480
+    },
+    {
+     "titulo": "Pimentón y patata",
+     "texto": "Pimentón fuera del fuego, la patata chascada y el caldo.",
+     "seg": 60
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Fuego suave hasta que la patata esté tierna.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Alubias",
+     "texto": "Añade las alubias y 5 minutos más para que cojan sabor.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Si usas secas: remojo la noche anterior y 1 h de cocción antes de seguir."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 460,
+   "prot": 22,
+   "grupos": [
+    "legumbre",
+    "cuchara",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "ensalada-garbanzos-atun",
+   "apodo": "La ensalada que llena",
+   "titulo": "Ensalada de garbanzos con atún y huevo",
+   "categoria": "Legumbres",
+   "descripcion": "Garbanzos, atún, huevo, tomate, pimiento y cebolla. Fría, rápida y con muchísima proteína.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "garbanzos cocidos, escurridos",
+     "cant": 400,
+     "ud": "g"
+    },
+    {
+     "nombre": "latas de atún al natural",
+     "cant": 2
+    },
+    {
+     "nombre": "huevos duros",
+     "cant": 2
+    },
+    {
+     "nombre": "tomates",
+     "cant": 2
+    },
+    {
+     "nombre": "pimiento verde",
+     "cant": 0.5
+    },
+    {
+     "nombre": "cebolla morada",
+     "cant": 0.5
+    },
+    {
+     "nombre": "aceite de oliva virgen extra",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "vinagre",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "sal y orégano"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Picar",
+     "texto": "Tomate, pimiento y cebolla en dados pequeños."
+    },
+    {
+     "titulo": "Mezclar",
+     "texto": "Garbanzos, verdura, atún escurrido y huevo en cuartos."
+    },
+    {
+     "titulo": "Aliñar",
+     "texto": "Aceite, vinagre, sal y orégano justo antes de servir."
+    }
+   ],
+   "notas": [
+    "Aguanta un día en la nevera sin aliñar: perfecta para el táper."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 520,
+   "prot": 42,
+   "grupos": [
+    "legumbre",
+    "pescado",
+    "huevo",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "merluza-horno",
+   "apodo": "La merluza que no falla",
+   "titulo": "Merluza al horno con patata y cebolla",
+   "categoria": "Pescados",
+   "descripcion": "Lomos de merluza sobre cama fina de patata y cebolla, con ajo y perejil.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "35 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "lomos de merluza (~180 g cada uno)",
+     "cant": 2
+    },
+    {
+     "nombre": "patatas medianas en rodajas finas",
+     "cant": 2
+    },
+    {
+     "nombre": "cebolla en juliana",
+     "cant": 1
+    },
+    {
+     "nombre": "dientes de ajo",
+     "cant": 2
+    },
+    {
+     "nombre": "perejil picado",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1.5,
+     "ud": "cda"
+    },
+    {
+     "nombre": "vino blanco o agua",
+     "cant": 50,
+     "ud": "ml"
+    },
+    {
+     "nombre": "sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cama",
+     "texto": "Patata y cebolla con sal y 1 cda de aceite en la bandeja. Horno a 200 °C.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Merluza",
+     "texto": "Merluza encima, salpimentada, con el vino."
+    },
+    {
+     "titulo": "Majado",
+     "texto": "Ajo y perejil picados con el resto del aceite por encima del pescado."
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Hasta que la merluza se separe en lascas.",
+     "seg": 720
+    }
+   ],
+   "notas": [
+    "Vale igual con bacalao fresco o pescadilla."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 420,
+   "prot": 38,
+   "grupos": [
+    "pescado",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "salmon-plancha-verduras",
+   "apodo": "Salmón y a correr",
+   "titulo": "Salmón a la plancha con verduras salteadas",
+   "categoria": "Pescados",
+   "descripcion": "Salmón a la plancha con calabacín, pimiento y champiñón salteados. Quince minutos.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "20 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "lomos de salmón (~150 g)",
+     "cant": 2
+    },
+    {
+     "nombre": "calabacín",
+     "cant": 1
+    },
+    {
+     "nombre": "pimiento rojo",
+     "cant": 1
+    },
+    {
+     "nombre": "champiñones",
+     "cant": 150,
+     "ud": "g"
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "limón",
+     "cant": 1
+    },
+    {
+     "nombre": "sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Verduras",
+     "texto": "Saltea las verduras en tiras con media cucharada de aceite a fuego fuerte.",
+     "seg": 420
+    },
+    {
+     "titulo": "Salmón",
+     "texto": "Plancha muy caliente, por la piel primero.",
+     "seg": 240
+    },
+    {
+     "titulo": "Vuelta",
+     "texto": "Dale la vuelta y termina.",
+     "seg": 120
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Con limón y las verduras."
+    }
+   ],
+   "notas": [
+    "El salmón ya es graso: no necesita más aceite."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 480,
+   "prot": 34,
+   "grupos": [
+    "pescado",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "bacalao-tomate",
+   "apodo": "Bacalao con tomate de domingo… cualquier día",
+   "titulo": "Bacalao con tomate",
+   "categoria": "Pescados",
+   "descripcion": "Bacalao desalado en salsa de tomate casera con pimiento. Clásico y ligero.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "lomos de bacalao desalado",
+     "cant": 2
+    },
+    {
+     "nombre": "tomate triturado",
+     "cant": 400,
+     "ud": "g"
+    },
+    {
+     "nombre": "cebolla",
+     "cant": 1
+    },
+    {
+     "nombre": "pimiento verde",
+     "cant": 1
+    },
+    {
+     "nombre": "dientes de ajo",
+     "cant": 2
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "azúcar (si el tomate es ácido)",
+     "cant": 1,
+     "ud": "cdta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Salsa",
+     "texto": "Cebolla, pimiento y ajo pochados, el tomate y 15 minutos a fuego suave.",
+     "seg": 900
+    },
+    {
+     "titulo": "Bacalao",
+     "texto": "Pon el bacalao en la salsa, piel arriba."
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Tapa y cuece a fuego suave.",
+     "seg": 480
+    }
+   ],
+   "notas": [
+    "Si el bacalao no está bien desalado, no eches sal a la salsa."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 380,
+   "prot": 40,
+   "grupos": [
+    "pescado",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "caballa-horno",
+   "apodo": "Caballa: barata y buenísima",
+   "titulo": "Caballa al horno con tomate y cebolla",
+   "categoria": "Pescados",
+   "descripcion": "Caballa fresca al horno sobre tomate y cebolla. Pescado azul de los buenos.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "caballas limpias (o 4 filetes)",
+     "cant": 2
+    },
+    {
+     "nombre": "tomates en rodajas",
+     "cant": 2
+    },
+    {
+     "nombre": "cebolla en aros",
+     "cant": 1
+    },
+    {
+     "nombre": "dientes de ajo",
+     "cant": 2
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "sal, pimienta y orégano"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Base",
+     "texto": "Tomate y cebolla en la bandeja con sal. Horno a 200 °C.",
+     "seg": 600
+    },
+    {
+     "titulo": "Caballa",
+     "texto": "Caballa encima con ajo, orégano y el aceite."
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Hasta que la carne se despegue de la espina.",
+     "seg": 900
+    }
+   ],
+   "notas": [
+    "Pide en la pescadería que te la abran en filetes."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 450,
+   "prot": 36,
+   "grupos": [
+    "pescado",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "trucha-almendra-horno",
+   "apodo": "La trucha de casa",
+   "titulo": "Trucha al horno con almendra, zanahoria y champiñón",
+   "categoria": "Pescados",
+   "descripcion": "La de casa: trucha al horno con costra de almendra y ajo, zanahoria, champiñón y taquitos de bacon.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "truchas medianas limpias",
+     "cant": 2
+    },
+    {
+     "nombre": "almendra picada",
+     "cant": 30,
+     "ud": "g"
+    },
+    {
+     "nombre": "dientes de ajo",
+     "cant": 2
+    },
+    {
+     "nombre": "perejil",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "zanahorias en rodajas",
+     "cant": 2
+    },
+    {
+     "nombre": "champiñones",
+     "cant": 200,
+     "ud": "g"
+    },
+    {
+     "nombre": "bacon en taquitos",
+     "cant": 40,
+     "ud": "g"
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 2,
+     "ud": "cda"
+    },
+    {
+     "nombre": "vino blanco",
+     "cant": 50,
+     "ud": "ml"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Guarnición",
+     "texto": "Saltea zanahoria, champiñón y bacon con 1 cda de aceite.",
+     "seg": 480
+    },
+    {
+     "titulo": "Al horno",
+     "texto": "Truchas en la fuente sobre la guarnición, sal y el vino. Horno a 190 °C."
+    },
+    {
+     "titulo": "Costra",
+     "texto": "Almendra, ajo y perejil picados con el resto del aceite, por encima."
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Hasta que la carne se separe de la espina.",
+     "seg": 1200
+    }
+   ],
+   "notas": [
+    "Sírvela con la espumadera y deja el jugo en la fuente: te ahorras 100 kcal."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 600,
+   "prot": 45,
+   "grupos": [
+    "pescado",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "pollo-plancha-pimientos",
+   "apodo": "Pechuga sin aburrir",
+   "titulo": "Pechuga de pollo a la plancha con pimientos asados",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Pechuga marinada en limón, ajo y pimentón, con pimientos asados. Mucha proteína y nada de lío.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "25 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "pechugas de pollo (~180 g)",
+     "cant": 2
+    },
+    {
+     "nombre": "limón",
+     "cant": 1
+    },
+    {
+     "nombre": "diente de ajo rallado",
+     "cant": 1
+    },
+    {
+     "nombre": "pimentón de la Vera",
+     "cant": 1,
+     "ud": "cdta"
+    },
+    {
+     "nombre": "pimientos rojos",
+     "cant": 2
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "sal y orégano"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Marinar",
+     "texto": "Pollo con limón, ajo, pimentón, sal y media cucharada de aceite.",
+     "seg": 600
+    },
+    {
+     "titulo": "Pimientos",
+     "texto": "Asa los pimientos (horno a 220 °C o microondas tapados 8 min) y pélalos.",
+     "seg": 1500
+    },
+    {
+     "titulo": "Plancha",
+     "texto": "Pechuga a fuego fuerte, 4-5 minutos por lado.",
+     "seg": 540
+    }
+   ],
+   "notas": [
+    "Abre la pechuga en libro: se hace antes y queda jugosa."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 380,
+   "prot": 48,
+   "grupos": [
+    "ave",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "muslos-horno-verduras",
+   "apodo": "Bandeja y a vivir",
+   "titulo": "Contramuslos de pollo al horno con verduras",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Contramuslos sin piel al horno con patata, cebolla, pimiento y romero. Todo en una bandeja.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "contramuslos de pollo sin piel",
+     "cant": 4
+    },
+    {
+     "nombre": "patatas medianas",
+     "cant": 2
+    },
+    {
+     "nombre": "cebolla",
+     "cant": 1
+    },
+    {
+     "nombre": "pimiento",
+     "cant": 1
+    },
+    {
+     "nombre": "calabacín",
+     "cant": 1
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1.5,
+     "ud": "cda"
+    },
+    {
+     "nombre": "romero",
+     "cant": 1,
+     "ud": "cdta"
+    },
+    {
+     "nombre": "sal, pimienta y ajo en polvo"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cortar",
+     "texto": "Verdura en trozos grandes; patata más pequeña para que se haga a la vez."
+    },
+    {
+     "titulo": "Aliñar",
+     "texto": "Todo a la bandeja con aceite, romero, sal y especias."
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Horno a 200 °C; a mitad, dales la vuelta.",
+     "seg": 2700
+    }
+   ],
+   "notas": [
+    "Sin piel te ahorras unas 100 kcal por ración."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 560,
+   "prot": 42,
+   "grupos": [
+    "ave",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "higaditos-encebollados",
+   "apodo": "Los higaditos de casa",
+   "titulo": "Higaditos de pollo encebollados",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Higaditos con mucha cebolla y un toque de vino. Baratos y con muchísima proteína y hierro.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "25 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "higaditos de pollo limpios",
+     "cant": 300,
+     "ud": "g"
+    },
+    {
+     "nombre": "cebollas en juliana",
+     "cant": 2
+    },
+    {
+     "nombre": "dientes de ajo",
+     "cant": 2
+    },
+    {
+     "nombre": "vino blanco o fino",
+     "cant": 80,
+     "ud": "ml"
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "hoja de laurel",
+     "cant": 1
+    },
+    {
+     "nombre": "sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cebolla",
+     "texto": "Cebolla y laurel a fuego suave hasta que esté dorada.",
+     "seg": 900
+    },
+    {
+     "titulo": "Higaditos",
+     "texto": "Sube el fuego, ajo e higaditos, que se doren por fuera.",
+     "seg": 240
+    },
+    {
+     "titulo": "Vino",
+     "texto": "Vino y deja reducir; que queden rosados por dentro.",
+     "seg": 180
+    }
+   ],
+   "notas": [
+    "Con arroz blanco o ensalada. Con pan, cuidado: llama a mojar."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 330,
+   "prot": 34,
+   "grupos": [
+    "carne",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "albondigas-pavo",
+   "apodo": "Albóndigas que no pesan",
+   "titulo": "Albóndigas de pavo en salsa de tomate",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Albóndigas de pavo picado con salsa de tomate y verduras. Para toda la familia.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "pavo picado",
+     "cant": 400,
+     "ud": "g"
+    },
+    {
+     "nombre": "huevo",
+     "cant": 1
+    },
+    {
+     "nombre": "pan rallado",
+     "cant": 2,
+     "ud": "cda"
+    },
+    {
+     "nombre": "diente de ajo",
+     "cant": 1
+    },
+    {
+     "nombre": "perejil",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "tomate triturado",
+     "cant": 400,
+     "ud": "g"
+    },
+    {
+     "nombre": "cebolla",
+     "cant": 1
+    },
+    {
+     "nombre": "zanahoria",
+     "cant": 1
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Masa",
+     "texto": "Pavo, huevo, pan rallado, ajo, perejil y sal. Forma bolas del tamaño de una nuez."
+    },
+    {
+     "titulo": "Dorar",
+     "texto": "Dóralas en el aceite y retíralas.",
+     "seg": 360
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "En la misma sartén, cebolla y zanahoria, luego el tomate.",
+     "seg": 600
+    },
+    {
+     "titulo": "Juntar",
+     "texto": "Albóndigas a la salsa, tapa y fuego suave.",
+     "seg": 900
+    }
+   ],
+   "notas": [
+    "Con pasta integral o arroz, o solas con ensalada para cena."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 420,
+   "prot": 44,
+   "grupos": [
+    "ave",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "lomo-champinones",
+   "apodo": "Lomo exprés",
+   "titulo": "Lomo de cerdo a la plancha con champiñones al ajillo",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Filetes de lomo a la plancha con champiñones al ajillo. Diez minutos de reloj.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "lomo de cerdo en filetes",
+     "cant": 300,
+     "ud": "g"
+    },
+    {
+     "nombre": "champiñones laminados",
+     "cant": 300,
+     "ud": "g"
+    },
+    {
+     "nombre": "dientes de ajo",
+     "cant": 3
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "perejil",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "sal y guindilla al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Champiñones",
+     "texto": "Ajo laminado en el aceite, champiñones a fuego fuerte hasta que se doren.",
+     "seg": 420
+    },
+    {
+     "titulo": "Lomo",
+     "texto": "Plancha muy caliente, 2 minutos por lado.",
+     "seg": 240
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Lomo con los champiñones y perejil."
+    }
+   ],
+   "notas": [
+    "Pide lomo de cinta, sin grasa visible."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 380,
+   "prot": 42,
+   "grupos": [
+    "carne",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "ternera-brocoli",
+   "apodo": "Ternera wok",
+   "titulo": "Ternera salteada con brócoli",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Tiras de ternera salteadas con brócoli, pimiento y salsa de soja. Estilo wok, sin wok.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "20 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "ternera en tiras",
+     "cant": 300,
+     "ud": "g"
+    },
+    {
+     "nombre": "brócoli en ramilletes",
+     "cant": 300,
+     "ud": "g"
+    },
+    {
+     "nombre": "pimiento rojo",
+     "cant": 1
+    },
+    {
+     "nombre": "cebolla",
+     "cant": 1
+    },
+    {
+     "nombre": "salsa de soja baja en sal",
+     "cant": 2,
+     "ud": "cda"
+    },
+    {
+     "nombre": "jengibre",
+     "cant": 1,
+     "ud": "cdta"
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Brócoli",
+     "texto": "Escalda el brócoli 2 minutos o al microondas tapado.",
+     "seg": 120
+    },
+    {
+     "titulo": "Ternera",
+     "texto": "Sartén muy caliente, la ternera en dos tandas, solo dorar.",
+     "seg": 180
+    },
+    {
+     "titulo": "Verduras",
+     "texto": "Cebolla y pimiento, luego el brócoli.",
+     "seg": 240
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Ternera de vuelta, soja y jengibre, un minuto.",
+     "seg": 60
+    }
+   ],
+   "notas": [
+    "Con arroz basmati para comida; sola para cena."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 400,
+   "prot": 40,
+   "grupos": [
+    "carne",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "tortilla-atun-pimiento",
+   "apodo": "Tortilla de rescate",
+   "titulo": "Tortilla francesa de atún y pimiento",
+   "categoria": "Huevos y tortillas",
+   "descripcion": "Tortilla de dos huevos con atún y pimiento. Cena de rescate con mucha proteína.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "10 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "huevos",
+     "cant": 4
+    },
+    {
+     "nombre": "latas de atún al natural",
+     "cant": 2
+    },
+    {
+     "nombre": "pimiento rojo picado",
+     "cant": 0.5
+    },
+    {
+     "nombre": "cebolla picada",
+     "cant": 0.5
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cdta"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Pochar",
+     "texto": "Pimiento y cebolla con la cucharadita de aceite.",
+     "seg": 300
+    },
+    {
+     "titulo": "Batir",
+     "texto": "Huevos con sal, atún escurrido y la verdura."
+    },
+    {
+     "titulo": "Cuajar",
+     "texto": "Sartén a fuego medio, dobla cuando esté cuajada por abajo.",
+     "seg": 180
+    }
+   ],
+   "notas": [
+    "Para más volumen y menos calorías: cambia 1 huevo por 2 claras."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 330,
+   "prot": 38,
+   "grupos": [
+    "huevo",
+    "pescado"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "revuelto-setas-gambas",
+   "apodo": "El revuelto bueno",
+   "titulo": "Revuelto de setas y gambas",
+   "categoria": "Huevos y tortillas",
+   "descripcion": "Huevo cremoso con setas y gambas, ajo y perejil. Cena ligera de las que gustan.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "huevos",
+     "cant": 4
+    },
+    {
+     "nombre": "setas o champiñones",
+     "cant": 200,
+     "ud": "g"
+    },
+    {
+     "nombre": "gambas peladas",
+     "cant": 150,
+     "ud": "g"
+    },
+    {
+     "nombre": "dientes de ajo",
+     "cant": 2
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "perejil",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Setas",
+     "texto": "Ajo y setas a fuego fuerte hasta que se doren.",
+     "seg": 300
+    },
+    {
+     "titulo": "Gambas",
+     "texto": "Gambas un minuto, solo hasta que cambien de color.",
+     "seg": 60
+    },
+    {
+     "titulo": "Huevo",
+     "texto": "Baja el fuego, huevos batidos y remueve hasta que cuajen jugosos.",
+     "seg": 90
+    }
+   ],
+   "notas": [
+    "Ensalada de tomate al lado y cena hecha."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 350,
+   "prot": 34,
+   "grupos": [
+    "huevo",
+    "pescado",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "huevos-flamenca-ligeros",
+   "apodo": "Flamenca light",
+   "titulo": "Huevos a la flamenca ligeros",
+   "categoria": "Huevos y tortillas",
+   "descripcion": "Huevos al horno sobre pisto de tomate, pimiento y guisantes, con taquitos de jamón.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "huevos",
+     "cant": 4
+    },
+    {
+     "nombre": "tomate triturado",
+     "cant": 300,
+     "ud": "g"
+    },
+    {
+     "nombre": "pimiento rojo",
+     "cant": 1
+    },
+    {
+     "nombre": "cebolla",
+     "cant": 1
+    },
+    {
+     "nombre": "guisantes",
+     "cant": 100,
+     "ud": "g"
+    },
+    {
+     "nombre": "jamón serrano en taquitos",
+     "cant": 50,
+     "ud": "g"
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "sal y pimentón"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Pisto",
+     "texto": "Cebolla y pimiento pochados, tomate y guisantes.",
+     "seg": 900
+    },
+    {
+     "titulo": "Huevos",
+     "texto": "Reparte en cazuelitas, casca los huevos encima, jamón por encima."
+    },
+    {
+     "titulo": "Horno",
+     "texto": "Horno a 200 °C hasta que la clara cuaje.",
+     "seg": 600
+    }
+   ],
+   "notas": [
+    "Sin chorizo ni patatas fritas: igual de rico y la mitad de calorías."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 400,
+   "prot": 28,
+   "grupos": [
+    "huevo",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "crema-calabaza",
+   "apodo": "Crema naranja",
+   "titulo": "Crema de calabaza y zanahoria",
+   "categoria": "Cremas y ensaladas",
+   "descripcion": "Crema suave de calabaza, zanahoria y puerro. Para cenas ligeras o primer plato.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "35 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "calabaza en dados",
+     "cant": 500,
+     "ud": "g"
+    },
+    {
+     "nombre": "zanahorias",
+     "cant": 2
+    },
+    {
+     "nombre": "puerro",
+     "cant": 1
+    },
+    {
+     "nombre": "patata pequeña",
+     "cant": 1
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "caldo de verduras o agua",
+     "cant": 500,
+     "ud": "ml"
+    },
+    {
+     "nombre": "sal, pimienta y nuez moscada"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Pochar",
+     "texto": "Puerro con el aceite a fuego suave.",
+     "seg": 300
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Calabaza, zanahoria, patata y caldo.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Triturar",
+     "texto": "Tritura y ajusta de sal. Si queda espesa, un poco de agua."
+    }
+   ],
+   "notas": [
+    "Con un huevo poché o queso fresco por encima tienes cena completa."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 180,
+   "prot": 4,
+   "grupos": [
+    "verdura",
+    "cuchara"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "crema-calabacin",
+   "apodo": "Crema verde",
+   "titulo": "Crema de calabacín con queso fresco",
+   "categoria": "Cremas y ensaladas",
+   "descripcion": "Crema de calabacín y puerro con queso fresco batido. Ligera y cremosa sin nata.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "calabacines",
+     "cant": 3
+    },
+    {
+     "nombre": "puerro",
+     "cant": 1
+    },
+    {
+     "nombre": "patata pequeña",
+     "cant": 1
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "caldo de verduras",
+     "cant": 400,
+     "ud": "ml"
+    },
+    {
+     "nombre": "queso fresco batido 0%",
+     "cant": 150,
+     "ud": "g"
+    },
+    {
+     "nombre": "sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Pochar",
+     "texto": "Puerro con el aceite.",
+     "seg": 300
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Calabacín con piel, patata y caldo.",
+     "seg": 900
+    },
+    {
+     "titulo": "Triturar",
+     "texto": "Tritura con el queso batido hasta que quede fina."
+    }
+   ],
+   "notas": [
+    "El queso batido da cremosidad y proteína: ni nata ni quesitos."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 190,
+   "prot": 11,
+   "grupos": [
+    "verdura",
+    "cuchara"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "ensalada-pollo-completa",
+   "apodo": "La ensalada que es cena",
+   "titulo": "Ensalada completa de pollo",
+   "categoria": "Cremas y ensaladas",
+   "descripcion": "Ensalada grande con pollo a la plancha, huevo, tomate, maíz y nueces.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "20 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "pechuga de pollo",
+     "cant": 250,
+     "ud": "g"
+    },
+    {
+     "nombre": "bolsa de ensalada variada",
+     "cant": 1
+    },
+    {
+     "nombre": "tomates",
+     "cant": 2
+    },
+    {
+     "nombre": "huevos duros",
+     "cant": 2
+    },
+    {
+     "nombre": "maíz dulce",
+     "cant": 60,
+     "ud": "g"
+    },
+    {
+     "nombre": "nueces",
+     "cant": 20,
+     "ud": "g"
+    },
+    {
+     "nombre": "aceite de oliva virgen extra",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "vinagre de módena",
+     "cant": 1,
+     "ud": "cda"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Pollo",
+     "texto": "Pollo a la plancha con sal; córtalo en tiras.",
+     "seg": 600
+    },
+    {
+     "titulo": "Montar",
+     "texto": "Lechuga, tomate, huevo, maíz y pollo."
+    },
+    {
+     "titulo": "Aliñar",
+     "texto": "Aceite, vinagre y nueces por encima."
+    }
+   ],
+   "notas": [
+    "Cambia el pollo por atún o salmón según lo que haya."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 450,
+   "prot": 45,
+   "grupos": [
+    "ave",
+    "huevo",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "pisto-huevo",
+   "apodo": "Pisto con su huevo",
+   "titulo": "Pisto manchego con huevo",
+   "categoria": "Cremas y ensaladas",
+   "descripcion": "Pisto de calabacín, pimiento, cebolla y tomate, con un huevo a la plancha encima.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "calabacín",
+     "cant": 1
+    },
+    {
+     "nombre": "pimiento rojo",
+     "cant": 1
+    },
+    {
+     "nombre": "pimiento verde",
+     "cant": 1
+    },
+    {
+     "nombre": "cebolla",
+     "cant": 1
+    },
+    {
+     "nombre": "tomate triturado",
+     "cant": 400,
+     "ud": "g"
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1.5,
+     "ud": "cda"
+    },
+    {
+     "nombre": "huevos",
+     "cant": 2
+    },
+    {
+     "nombre": "sal y una pizca de azúcar"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Verduras",
+     "texto": "Cebolla y pimientos a fuego medio.",
+     "seg": 600
+    },
+    {
+     "titulo": "Calabacín",
+     "texto": "Añade el calabacín en dados.",
+     "seg": 480
+    },
+    {
+     "titulo": "Tomate",
+     "texto": "Tomate y sal; a fuego suave hasta que espese.",
+     "seg": 900
+    },
+    {
+     "titulo": "Huevo",
+     "texto": "Huevo a la plancha encima de cada ración.",
+     "seg": 180
+    }
+   ],
+   "notas": [
+    "Haz el doble: congela de maravilla."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 330,
+   "prot": 14,
+   "grupos": [
+    "verdura",
+    "huevo"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "pasta-atun-tomate",
+   "apodo": "Pasta de batalla",
+   "titulo": "Pasta integral con atún y tomate",
+   "categoria": "Masas y arroces",
+   "descripcion": "Pasta integral con tomate, atún, aceitunas y orégano. Comida de diario con buena proteína.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "20 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "pasta integral (en crudo)",
+     "cant": 160,
+     "ud": "g"
+    },
+    {
+     "nombre": "latas de atún al natural",
+     "cant": 2
+    },
+    {
+     "nombre": "tomate triturado",
+     "cant": 300,
+     "ud": "g"
+    },
+    {
+     "nombre": "cebolla picada",
+     "cant": 1
+    },
+    {
+     "nombre": "diente de ajo",
+     "cant": 1
+    },
+    {
+     "nombre": "aceitunas negras",
+     "cant": 8
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "sal y orégano"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Pasta",
+     "texto": "Cuece la pasta en agua con sal.",
+     "seg": 600
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Cebolla y ajo pochados, tomate y orégano.",
+     "seg": 600
+    },
+    {
+     "titulo": "Juntar",
+     "texto": "Atún, aceitunas y la pasta escurrida a la salsa."
+    }
+   ],
+   "notas": [
+    "80 g de pasta en crudo por persona: es lo que pesa un buen plato."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 560,
+   "prot": 36,
+   "grupos": [
+    "cereal",
+    "pescado"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "arroz-pollo-verduras",
+   "apodo": "Arroz del día",
+   "titulo": "Arroz con pollo y verduras",
+   "categoria": "Masas y arroces",
+   "descripcion": "Arroz caldoso de pollo con judía verde, pimiento y alcachofa.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "arroz redondo",
+     "cant": 140,
+     "ud": "g"
+    },
+    {
+     "nombre": "pollo troceado sin piel",
+     "cant": 300,
+     "ud": "g"
+    },
+    {
+     "nombre": "judía verde",
+     "cant": 100,
+     "ud": "g"
+    },
+    {
+     "nombre": "pimiento rojo",
+     "cant": 0.5
+    },
+    {
+     "nombre": "corazones de alcachofa",
+     "cant": 4
+    },
+    {
+     "nombre": "tomate rallado",
+     "cant": 1
+    },
+    {
+     "nombre": "pimentón dulce",
+     "cant": 1,
+     "ud": "cdta"
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "caldo de pollo",
+     "cant": 700,
+     "ud": "ml"
+    },
+    {
+     "nombre": "azafrán o colorante y sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofreír",
+     "texto": "Dora el pollo, luego verduras y tomate.",
+     "seg": 600
+    },
+    {
+     "titulo": "Caldo",
+     "texto": "Pimentón, caldo caliente y azafrán; 10 minutos.",
+     "seg": 600
+    },
+    {
+     "titulo": "Arroz",
+     "texto": "Arroz y a fuego medio.",
+     "seg": 1080
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Reposo tapado.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Más caldoso llena más con menos arroz."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 520,
+   "prot": 34,
+   "grupos": [
+    "cereal",
+    "ave",
+    "verdura"
+   ],
+   "tipo": "plato"
+  },
+  {
+   "id": "sopa-cebolla",
+   "apodo": "Sopa que entona",
+   "titulo": "Sopa de cebolla gratinada",
+   "categoria": "Cremas y ensaladas",
+   "descripcion": "Caldo con cebolla pochada y una tostada con queso gratinado.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "nombre": "cebollas en juliana",
+     "cant": 3
+    },
+    {
+     "nombre": "aceite de oliva",
+     "cant": 1,
+     "ud": "cda"
+    },
+    {
+     "nombre": "caldo de cocido o de carne",
+     "cant": 700,
+     "ud": "ml"
+    },
+    {
+     "nombre": "rebanadas de pan",
+     "cant": 2
+    },
+    {
+     "nombre": "queso para gratinar",
+     "cant": 40,
+     "ud": "g"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Pochar",
+     "texto": "Cebolla a fuego suave hasta que esté dorada.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Caldo",
+     "texto": "Añade el caldo y deja hervir suave.",
+     "seg": 600
+    },
+    {
+     "titulo": "Gratinar",
+     "texto": "Sopa en cazuelita, la tostada con queso encima y al grill.",
+     "seg": 240
+    }
+   ],
+   "notas": [
+    "Pon menos aceite al pochar y tapa la cebolla: se hace igual."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Día de diario: lo que mejor acompaña.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 350,
+   "prot": 12,
+   "grupos": [
+    "verdura",
+    "cuchara"
+   ],
+   "tipo": "plato"
+  }
+ ]
+}
