@@ -275,47 +275,94 @@ function todayPlan() {
 }
 const planable = r => r.tipo === "plato";
 
+// Complementos para cuadrar el día (proteína, verdura y fruta)
+const EXTRAS = {
+  ens: { t: "Ensalada verde con tomate", kcal: 60, prot: 2 },
+  fru: { t: "Fruta de postre", kcal: 70, prot: 1 },
+  sky: { t: "Postre: skyr o queso batido 0% (250 g)", kcal: 150, prot: 25 },
+  atu: { t: "+ lata de atún al natural", kcal: 100, prot: 22 },
+  pol: { t: "+ 100 g de pechuga a la plancha", kcal: 120, prot: 24 },
+  hue: { t: "+ 1 huevo duro", kcal: 75, prot: 6 },
+  pan: { t: "1 rebanada de pan integral", kcal: 80, prot: 3 }
+};
+const OBJ = { kcal: 1350, prot: 100 };
+const dayTot = (w, i) => {
+  const xs = (w[i + "x"] || []).map(k => EXTRAS[k]).filter(Boolean);
+  const rs = [byId[w[i + "c"]], byId[w[i + "n"]]].filter(Boolean);
+  return { kcal: [...rs, ...xs].reduce((a, r) => a + r.kcal, 0), prot: [...rs, ...xs].reduce((a, r) => a + r.prot, 0), n: rs.length };
+};
+// Recalcula los complementos de un día para acercarlo a ~1.350 kcal y ≥100 g de proteína
+function fitExtras(w, i) {
+  const rs = [byId[w[i + "c"]], byId[w[i + "n"]]].filter(Boolean);
+  delete w[i + "x"];
+  if (!rs.length) return;
+  const x = [];
+  let kcal = rs.reduce((a, r) => a + r.kcal, 0), prot = rs.reduce((a, r) => a + r.prot, 0);
+  const add = k => { x.push(k); kcal += EXTRAS[k].kcal; prot += EXTRAS[k].prot; };
+  if (!rs.some(r => (r.grupos || []).includes("verdura"))) add("ens");
+  for (const k of ["atu", "pol", "hue", "sky"]) { if (prot >= OBJ.prot - 3) break; if (kcal + EXTRAS[k].kcal <= OBJ.kcal + 120) add(k); }
+  if (kcal < OBJ.kcal - 80) add("fru");
+  if (kcal < OBJ.kcal - 80) add("pan");
+  if (x.length) w[i + "x"] = x;
+}
+
 function weekStats(w) {
-  const ids = Object.values(w).filter(v => byId[v]);
+  const ids = Object.entries(w).filter(([k, v]) => !k.endsWith("x") && byId[v]).map(([, v]) => v);
   const cnt = g => ids.filter(id => (byId[id].grupos || []).includes(g)).length;
   const reps = Object.entries(ids.reduce((a, id) => (a[id] = (a[id] || 0) + 1, a), {})).filter(([, n]) => n > 1).map(([id]) => nm(byId[id]));
   const dias = [...Array(7).keys()].filter(i => byId[w[i + "c"]] || byId[w[i + "n"]]);
-  const kc = dias.length ? Math.round(dias.reduce((a, i) => a + (byId[w[i + "c"]]?.kcal || 0) + (byId[w[i + "n"]]?.kcal || 0), 0) / dias.length) : 0;
-  const pr = dias.length ? Math.round(dias.reduce((a, i) => a + (byId[w[i + "c"]]?.prot || 0) + (byId[w[i + "n"]]?.prot || 0), 0) / dias.length) : 0;
+  const kc = dias.length ? Math.round(dias.reduce((a, i) => a + dayTot(w, i).kcal, 0) / dias.length) : 0;
+  const pr = dias.length ? Math.round(dias.reduce((a, i) => a + dayTot(w, i).prot, 0) / dias.length) : 0;
   return { n: ids.length, pescado: cnt("pescado"), legumbre: cnt("legumbre"), carne: cnt("carne"), ave: cnt("ave"), huevo: cnt("huevo"), verdura: cnt("verdura"), reps, kc, pr };
 }
 
-// Propone platos para los huecos libres buscando variedad: 3 pescados, 2-3 legumbres, cenas ligeras, poca carne roja y sin repetir
+// Propone la semana: cada día una comida y una cena que, con sus complementos, sumen ~1.350 kcal y ≥100 g de proteína,
+// con variedad (3 pescados, 2-3 legumbres, poca carne roja, cenas ligeras, verdura a diario) y sin repetir
+function slotScore(r, w, i, cena) {
+  const s = weekStats(w), g = r.grupos || [];
+  const used = Object.entries(w).filter(([k, v]) => !k.endsWith("x") && v === r.id).length;
+  let sc = 0;
+  if (used) sc -= 8;
+  if (r.especial) sc -= (i >= 5 && !cena) ? 0.5 : 3;
+  if (g.includes("pescado")) sc += s.pescado < 3 ? 2 : -2.5;
+  if (g.includes("legumbre")) sc += cena ? -3 : s.legumbre < 3 ? 2.5 : -1;
+  if (g.includes("carne")) sc += s.carne >= 2 ? -3 : 0;
+  if (g.includes("ave")) sc += s.ave >= 3 ? -2 : 0.3;
+  if (g.includes("huevo")) sc += s.huevo >= 2 ? -3 : cena ? 0.8 : 0;
+  if (g.includes("verdura")) sc += 0.8;
+  if (cena) { if (r.kcal > 480) sc -= 4; } else { if (r.kcal < 330) sc -= 2; if (r.kcal > 850) sc -= 3; }
+  if (r.prot < 15) sc -= 1.5; else if (r.prot >= 30) sc += 0.6;
+  return sc;
+}
 function autoPlan(w) {
   const pool = DB.recetas.filter(planable);
-  const used = id => Object.values(w).filter(v => v === id).length;
-  const st = () => weekStats(w);
-  for (let i = 0; i < 7; i++) for (const [k] of SLOTS) {
-    const key = i + k; if (w[key]) continue;
-    const s = st(), cena = k === "n";
-    const best = pool.map(r => {
-      const g = r.grupos || [];
-      let sc = Math.random() * 2;
-      if (used(r.id)) sc -= 6;
-      if (r.especial) sc -= (i >= 5 && !cena) ? 0.5 : 2.5;          // especiales, mejor el finde
-      if (g.includes("pescado")) sc += s.pescado < 3 ? 2.5 : s.pescado >= 4 ? -3 : -0.5;
-      if (g.includes("legumbre") && s.legumbre < 3 && !cena) sc += 2.5;
-      if (g.includes("legumbre") && cena) sc -= 2;
-      if (g.includes("carne") && s.carne >= 2) sc -= 3;
-      if (g.includes("huevo")) sc += s.huevo < 2 && cena ? 1.5 : s.huevo >= 3 ? -1.5 : 0;
-      if ((g.includes("ave")) && s.ave >= 3) sc -= 2;
-      if (g.includes("verdura")) sc += 0.8;
-      if (cena) { if (r.kcal > 480) sc -= 3; if (r.kcal <= 420) sc += 1.2; }
-      else { if (r.kcal < 330) sc -= 2; if (r.kcal > 850) sc -= 2; }
-      if (r.prot < 15) sc -= 1.2; else if (r.prot >= 30) sc += 0.8;
-      return [sc, r.id];
-    }).sort((a, b) => b[0] - a[0])[0];
-    if (best) w[key] = best[1];
+  const comidas = pool.filter(r => r.kcal >= 330), cenas = pool.filter(r => r.kcal <= 480);
+  const pick = a => a[Math.floor(Math.random() * a.length)];
+  for (let i = 0; i < 7; i++) {
+    const hasC = !!w[i + "c"], hasN = !!w[i + "n"];
+    if (hasC && hasN) { fitExtras(w, i); continue; }
+    let best = null;
+    for (let t = 0; t < 260; t++) {
+      const c = hasC ? null : pick(comidas), n = hasN ? null : pick(cenas);
+      if (c && n && c.id === n.id) continue;
+      const tmp = { ...w }; if (c) tmp[i + "c"] = c.id; if (n) tmp[i + "n"] = n.id;
+      fitExtras(tmp, i);
+      const tot = dayTot(tmp, i);
+      let sc = (c ? slotScore(c, w, i, false) : 0) + (n ? slotScore(n, w, i, true) : 0) + Math.random() * 1.5;
+      sc -= Math.abs(tot.kcal - OBJ.kcal) / 35 + Math.max(0, OBJ.prot - tot.prot) / 3 + (tmp[i + "x"] || []).length * 0.9;
+      if (!best || sc > best.sc) best = { sc, c, n };
+    }
+    if (best?.c) w[i + "c"] = best.c.id;
+    if (best?.n) w[i + "n"] = best.n.id;
+    fitExtras(w, i);
   }
 }
 
 function renderSemana() {
-  const mon = weekKey(wkOff), w = (S.sem[mon] ||= {}), st = weekStats(w);
+  const mon = weekKey(wkOff), w = (S.sem[mon] ||= {});
+  S.auto ??= {};
+  if (wkOff >= 0 && !Object.keys(w).length && !S.auto[mon]) { autoPlan(w); S.auto[mon] = true; save(); setTimeout(() => toast("Semana propuesta: cámbiala a tu gusto"), 300); }
+  const st = weekStats(w);
   const ok = (v, t) => `<span class="${v >= t ? "ok" : "low"}">${v}/${t}</span>`;
   const t = today();
   $("#view").innerHTML = `<header class="phead"><div class="wrap"><h1>La semana</h1><p>Elige comida y cena; la compra sale sola.</p></div></header>
@@ -325,7 +372,7 @@ function renderSemana() {
       <button class="circ" id="wnext" aria-label="Semana siguiente" style="transform:scaleX(-1)">${I.back}</button></div>
     <div class="sumcard">
       <div class="sumrow"><span>🐟 Pescado ${ok(st.pescado, 3)}</span><span>🫘 Legumbre ${ok(st.legumbre, 2)}</span><span>🥚 Huevo ${st.huevo}</span><span>🥩 Carne ${st.carne > 2 ? `<span class="low">${st.carne}</span>` : st.carne}</span></div>
-      ${st.n ? `<div class="sumnut">Comida + cena: <b>~${st.kc} kcal</b> y <b>${st.pr} g de proteína</b> al día de media</div>` : ""}
+      <div class="sumnut">Objetivo comida + cena: <b>~1.350 kcal</b> y <b>100 g de proteína</b>${st.n ? ` · Media: <b>${st.kc} kcal</b> y <b>${st.pr} g</b>` : ""}</div>
       ${st.reps.length ? `<div class="warn">Se repite: ${st.reps.map(esc).join(", ")}</div>` : ""}
       <div class="sumbtns"><span class="chip stepper">${I.people}<button id="cdn" aria-label="Menos">−</button><output>${S.com}</output><button id="cup" aria-label="Más">+</button><span>en casa</span></span>
         <button class="btn" id="auto">${I.spark} Proponer</button></div>
@@ -335,7 +382,10 @@ function renderSemana() {
       ${SLOTS.map(([k, l]) => { const v = w[i + k], r = byId[v]; return `
         <button class="slot ${v ? "full" : ""}" data-slot="${i + k}"><small>${l}</small>
           ${v ? `<b>${esc(slotName(v))}</b>${r ? `<span class="nut">${r.apodo ? `<span class="rt">${esc(r.titulo)}</span>` : ""}${nut(r)}</span>` : `<span class="nut">Plato libre</span>`}` : `<span class="add">${I.plus} Elegir</span>`}
-        </button>`; }).join("")}</section>`; }).join("")}</div>
+        </button>`; }).join("")}
+      ${(w[i + "x"] || []).length ? `<div class="extras">${w[i + "x"].map(k => `<span>➕ ${esc(EXTRAS[k].t)}</span>`).join("")}</div>` : ""}
+      ${(() => { const t = dayTot(w, i); if (!t.n) return ""; const okd = t.kcal >= 1200 && t.kcal <= 1500 && t.prot >= 95; return `<div class="dtot ${okd ? "ok" : "low"}">Total: ${t.kcal} kcal · ${t.prot} g proteína</div>`; })()}
+      </section>`; }).join("")}</div>
     <div class="cta"><button class="btn gold" id="tocart">${I.cart} A la compra</button><button class="btn gold green" id="tofit">${I.share} A Oscar Fit</button></div>
     <div class="tools" style="margin:4px 0 10px"><button class="btn" id="wclear">Vaciar semana</button></div>
   </div>`;
@@ -344,14 +394,20 @@ function renderSemana() {
   $("#wnext").onclick = () => { wkOff++; renderSemana(); };
   $("#cdn").onclick = () => { S.com = Math.max(1, S.com - 1); re(); };
   $("#cup").onclick = () => { S.com++; re(); };
-  $("#auto").onclick = () => { autoPlan(w); re(); toast("Semana propuesta: cambia lo que no te apetezca"); };
-  $("#wclear").onclick = () => { S.sem[mon] = {}; re(); };
+  $("#auto").onclick = () => { autoPlan(w); re(); toast("Huecos rellenos y días cuadrados"); };
+  $("#wclear").onclick = () => { S.sem[mon] = {}; S.auto[mon] = true; re(); };
   $$("[data-slot]").forEach(b => b.onclick = () => openPicker(mon, b.dataset.slot));
   $("#tofit").onclick = async () => {
     const d = {};
     for (const [k, v] of Object.entries(w)) {
+      if (k.endsWith("x")) continue;
       if (isTxt(v)) d[k] = { t: v.slice(4) };
       else if (byId[v]) { const r = byId[v]; d[k] = { t: r.titulo, a: r.apodo || "", kcal: r.kcal, prot: r.prot, id: r.id }; }
+    }
+    for (let i = 0; i < 7; i++) {
+      const xs = (w[i + "x"] || []).map(k => EXTRAS[k]).filter(Boolean); if (!xs.length) continue;
+      const k = d[i + "n"]?.kcal != null ? i + "n" : d[i + "c"]?.kcal != null ? i + "c" : null; if (!k) continue;
+      d[k] = { ...d[k], t: d[k].t + " + " + xs.map(x => x.t.replace(/^\+ |^Postre: /, "")).join(" + "), kcal: d[k].kcal + xs.reduce((a, x) => a + x.kcal, 0), prot: d[k].prot + xs.reduce((a, x) => a + x.prot, 0) };
     }
     if (!Object.keys(d).length) { toast("La semana está vacía"); return; }
     const code = "MACCIBO-MENU:" + btoa(unescape(encodeURIComponent(JSON.stringify({ v: 1, mon, d }))));
@@ -381,12 +437,12 @@ function openPicker(mon, key) {
       (!t || norm([r.apodo || "", r.titulo, ...r.ingredientes.map(x => x.nombre || "")].join(" ")).includes(t)))
       .sort((a, b) => (a.especial - b.especial) || nm(a).localeCompare(nm(b), "es"));
     $("#pl", sh.el).innerHTML = list.map(r => `<li><button class="row" data-pick="${r.id}" aria-pressed="${w[key] === r.id}"><div class="th">${art(r)}</div><div><b>${esc(nm(r))}</b><span class="nut">${nut(r)}${r.especial ? ` · <i class="star">★</i>` : ""}</span></div></button></li>`).join("") || `<li class="empty">Nada por aquí.</li>`;
-    $$("[data-pick]", sh.el).forEach(b => b.onclick = () => { w[key] = b.dataset.pick; save(); sh.close(); renderSemana(); });
+    $$("[data-pick]", sh.el).forEach(b => b.onclick = () => { w[key] = b.dataset.pick; fitExtras(w, +key[0]); save(); sh.close(); renderSemana(); });
   };
   $("#pq", sh.el).oninput = e => { q = e.target.value; paint(); };
   $$("[data-pg]", sh.el).forEach(b => b.onclick = () => { g = b.dataset.pg; $$("[data-pg]", sh.el).forEach(x => x.setAttribute("aria-pressed", x === b)); paint(); });
-  $("#ptxt", sh.el).onclick = () => { const v = prompt("¿Qué hay? (sobras, comida fuera…)", isTxt(w[key]) ? w[key].slice(4) : ""); if (v && v.trim()) { w[key] = "txt:" + v.trim(); save(); sh.close(); renderSemana(); } };
-  $("#pdel", sh.el) && ($("#pdel", sh.el).onclick = () => { delete w[key]; save(); sh.close(); renderSemana(); });
+  $("#ptxt", sh.el).onclick = () => { const v = prompt("¿Qué hay? (sobras, comida fuera…)", isTxt(w[key]) ? w[key].slice(4) : ""); if (v && v.trim()) { w[key] = "txt:" + v.trim(); fitExtras(w, +key[0]); save(); sh.close(); renderSemana(); } };
+  $("#pdel", sh.el) && ($("#pdel", sh.el).onclick = () => { delete w[key]; fitExtras(w, +key[0]); save(); sh.close(); renderSemana(); });
   paint();
 }
 
@@ -396,7 +452,7 @@ function pickDay(id) {
   const wk = off => { const mon = weekKey(off), w = S.sem[mon] || {};
     return `<p class="sub">${off ? "La semana que viene" : "Esta semana"}</p><div class="dgrid">${DIAS.map((d, i) => SLOTS.map(([k, l]) => `<button class="dbtn ${w[i + k] ? "busy" : ""}" data-dk="${off}|${i}${k}"><b>${d.slice(0, 3)}</b><small>${l}${w[i + k] ? " ·" : ""}</small></button>`).join("")).join("")}</div>`; };
   const sh = sheet(`<h3>${esc(nm(r))} al menú</h3><p class="mut">Los días con punto ya tienen plato: se cambiaría.</p>${wk(0)}${wk(1)}`);
-  $$("[data-dk]", sh.el).forEach(b => b.onclick = () => { const [off, key] = b.dataset.dk.split("|"); const mon = weekKey(+off); (S.sem[mon] ||= {})[key] = id; save(); sh.close(); toast(`Al menú: ${DIAS[+key[0]]}, ${key.endsWith("c") ? "comida" : "cena"}`, "Ver", () => { wkOff = +off; go("semana"); }); });
+  $$("[data-dk]", sh.el).forEach(b => b.onclick = () => { const [off, key] = b.dataset.dk.split("|"); const mon = weekKey(+off); (S.sem[mon] ||= {})[key] = id; fitExtras(S.sem[mon], +key[0]); save(); sh.close(); toast(`Al menú: ${DIAS[+key[0]]}, ${key.endsWith("c") ? "comida" : "cena"}`, "Ver", () => { wkOff = +off; go("semana"); }); });
 }
 
 /* ---------- Despensa ---------- */
@@ -562,7 +618,7 @@ async function load() {
   for (const id of Object.keys(S.compra)) if (!byId[id]) delete S.compra[id];
   for (const id of Object.keys(S.compraSel)) if (!S.compra[id]) delete S.compraSel[id];
   for (const id of Object.keys(S.vinos)) if (!byId[id]?.maridaje) delete S.vinos[id];
-  for (const w of Object.values(S.sem)) for (const k of Object.keys(w)) if (!isTxt(w[k]) && !byId[w[k]]) delete w[k];
+  for (const w of Object.values(S.sem)) for (const k of Object.keys(w)) if (!k.endsWith("x") && !isTxt(w[k]) && !byId[w[k]]) delete w[k];
   updBadge(); route();
 }
 load();

@@ -282,3 +282,7 @@ body.detail #view{padding-bottom:0}
 .slot .rt{display:block;color:var(--mut);font-weight:600}
 .dhero .ph small{display:none}
 .btn.gold.green{background:var(--bas);border-color:var(--bas)}
+.extras{display:flex;flex-direction:column;gap:2px;margin-top:8px;padding:8px 12px;border-radius:12px;background:#f1f7f1;font-size:13px;font-weight:700;color:var(--bas)}
+.dtot{margin-top:8px;font-size:13px;font-weight:800;text-align:right}
+.dtot.ok{color:var(--bas)}
+.dtot.low{color:var(--tom)}

@@ -1,5 +1,5 @@
 /* Sube VERSION en cada cambio de index.html, app.css o app.js para que el iPhone coja la nueva versión */
-const VERSION = "mcb-v2";
+const VERSION = "mcb-v3";
 const SHELL = ["./", "index.html", "app.css", "app.js", "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
