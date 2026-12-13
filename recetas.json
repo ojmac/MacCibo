@@ -9481,6 +9481,212 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "bacalao-con-leche",
+   "apodo": "El bacalao que se bebió la leche",
+   "titulo": "Bacalao con leche",
+   "categoria": "Pescados",
+   "descripcion": "Del cuaderno: bacalao desalado, rebozado y frito, cocido en leche con laurel y ligado con un majado de ajos fritos y almendras. Con yema de huevo duro y perejil por encima.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "45 min + 48 h de desalado",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "bacalao (no excesivamente gordo)"
+    },
+    {
+     "nombre": "harina y huevo para rebozar"
+    },
+    {
+     "nombre": "aceite de oliva para freír"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 750,
+     "ud": "ml",
+     "nombre": "leche"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 14,
+     "nombre": "almendras tostadas"
+    },
+    {
+     "cant": 1,
+     "nombre": "yema de huevo duro"
+    },
+    {
+     "nombre": "perejil picado"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Desalar",
+     "texto": "Pon el bacalao en agua durante 48 horas, cambiándola tres veces."
+    },
+    {
+     "titulo": "Rebozar y freír",
+     "texto": "Pasa los trozos por harina y huevo y fríelos hasta que estén dorados. Colócalos en una cazuela de barro.",
+     "seg": 240
+    },
+    {
+     "titulo": "Cocer en leche",
+     "texto": "Cubre con la leche hervida y una hoja de laurel, y cuece a fuego lento unos 20 minutos.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Majado",
+     "texto": "Fríe los ajos y tritúralos con las almendras y dos cucharadas del aceite en que has frito el bacalao, ayudándote de algo de leche, hasta que se convierta en una pasta finísima."
+    },
+    {
+     "titulo": "Ligar",
+     "texto": "Añade un poquito más de aceite y viértelo sobre el bacalao. Agita la cazuela en vaivén sobre el fuego para que se unan todos los componentes y engorde la salsa."
+    },
+    {
+     "titulo": "Terminar",
+     "texto": "Retira el laurel, rectifica el punto de sal y deja cocer unos minutos más. Espolvorea con yema de huevo duro y perejil picado.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Del cuaderno.",
+    "Prueba el bacalao antes de salar: aunque esté desalado, suele quedar en su punto sin añadir sal."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello (Valdeorras)",
+    "porque": "Con cuerpo para la salsa de leche y almendra, y frescura para el frito.",
+    "alt": "Blanco con crianza de Rioja"
+   },
+   "kcal": 460,
+   "prot": 32,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "sopa-navidad-galets",
+   "apodo": "Sopa de galets, que es Navidad",
+   "titulo": "Sopa de Navidad con galets",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Del cuaderno: caldo blanco de gallina, pollo, mano de cerdo, rótula de ternera y hueso de jamón con verduras, desgrasado, con galets gigantes al dente y queso parmesano.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "2 h 30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 0.5,
+     "nombre": "gallina"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pollo"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "mano de cerdo"
+    },
+    {
+     "cant": 4,
+     "nombre": "huesos de rótula de ternera"
+    },
+    {
+     "cant": 1,
+     "nombre": "hueso de jamón"
+    },
+    {
+     "cant": 4,
+     "nombre": "zanahorias"
+    },
+    {
+     "cant": 2,
+     "nombre": "puerros"
+    },
+    {
+     "cant": 2,
+     "nombre": "nabos"
+    },
+    {
+     "cant": 2,
+     "nombre": "ramas de apio blanco"
+    },
+    {
+     "cant": 2,
+     "nombre": "chirivías"
+    },
+    {
+     "cant": 3,
+     "ud": "l",
+     "nombre": "agua (no venía la cantidad)"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "queso parmesano rallado"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "galets (caracolillos) de pasta gigantes"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Caldo",
+     "texto": "Pon a hervir a fuego vivo durante dos horas todos los ingredientes, excepto el queso y la pasta.",
+     "seg": 7200
+    },
+    {
+     "titulo": "Colar y desgrasar",
+     "texto": "Cuela el caldo y desgrásalo perfectamente (mejor si lo dejas enfriar: la grasa se queda arriba y se quita fácil)."
+    },
+    {
+     "titulo": "Galets",
+     "texto": "Haz la sopa dejando cocer los galets al dente (el tiempo que diga el paquete, suelen ser 12-15 minutos).",
+     "seg": 780
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Añade el queso al servir."
+    }
+   ],
+   "notas": [
+    "Del cuaderno. La cantidad de agua no venía.",
+    "Con las carnes y verduras del caldo puedes hacer un segundo plato (carn d'olla) o croquetas."
+   ],
+   "maridaje": {
+    "tipo": "Espumoso",
+    "vino": "Cava brut nature",
+    "porque": "Es Navidad, y las burbujas limpian el caldo y el parmesano.",
+    "alt": "Blanco joven del Penedès"
+   },
+   "kcal": 330,
+   "prot": 20,
+   "grupos": [
+    "cuchara",
+    "cereal"
+   ],
+   "tipo": "entrante",
+   "especial": true
   }
  ]
 }
