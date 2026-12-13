@@ -11622,6 +11622,438 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "patatas-caldillo-abuela",
+   "apodo": "Patatas que piden pan",
+   "titulo": "Patatas con caldillo de la abuela Emiliana",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Receta de la abuela Emiliana: patatas fritas con un poco de cebolla, pasadas por pimentón y hervidas un momento en agua con ajo y comino machacados.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "35 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "patatas"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla picada (una poquita)"
+    },
+    {
+     "nombre": "aceite de oliva para freír"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón (un poquito)"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "cominos (unos pocos)"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "nombre": "agua, la que las cubra"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Freír",
+     "texto": "Fríe las patatas y échales sal y una poquita cebolla picada.",
+     "seg": 900
+    },
+    {
+     "titulo": "Pimentón",
+     "texto": "Cuando estén fritas, ponles un poquito de pimentón y dales una vuelta para que se fría un poquito el pimentón, sin que se queme.",
+     "seg": 20
+    },
+    {
+     "titulo": "Caldillo",
+     "texto": "Enseguida échales el agua que las cubra, machaca un ajo y unos cominos y añádelos. Pon a hervir un poquito y retira.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Escurre bien el aceite de freír antes de echar el agua."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven",
+    "porque": "Sencillo para un plato humilde.",
+    "alt": "Caña"
+   },
+   "kcal": 375,
+   "prot": 5,
+   "grupos": [
+    "cuchara"
+   ],
+   "tipo": "entrante",
+   "especial": true
+  },
+  {
+   "id": "arroz-olla-abuela",
+   "apodo": "Arroz de lo que haya",
+   "titulo": "Arroz en la olla de la abuela Emiliana",
+   "categoria": "Masas y arroces",
+   "descripcion": "Receta de la abuela Emiliana: arroz caldoso-meloso en olla con sofrito de cebolla y tomate, magro o gambas, judías verdes, majado de ajo y perejil y colorante.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 320,
+     "ud": "g",
+     "nombre": "arroz"
+    },
+    {
+     "cant": 640,
+     "ud": "ml",
+     "nombre": "agua (el doble que de arroz)"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picadita"
+    },
+    {
+     "cant": 1,
+     "nombre": "tomate"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "magro o gambas (o lo que se le vaya a echar)"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "judías verdes"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "nombre": "perejil"
+    },
+    {
+     "nombre": "colorante (un poquito)"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofrito",
+     "texto": "Pon aceite en la olla y, cuando esté caliente, echa la cebolla picadita y el tomate.",
+     "seg": 420
+    },
+    {
+     "titulo": "Tropezones",
+     "texto": "Cuando esté sofrito, pon el magro o las gambas (o lo que se le vaya a echar) y las judías verdes. Dale una vuelta para que se fría todo.",
+     "seg": 300
+    },
+    {
+     "titulo": "Arroz y agua",
+     "texto": "Echa el arroz y el agua, en cantidad doble que de arroz. Machaca ajos y perejil y añádelos con la sal y un poquito de colorante."
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Tapa y deja unos 15 minutos a partir de cuando rompa a hervir (tiempo que se lee a medias).",
+     "seg": 900
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Apaga y déjalo reposar un rato antes de servir, para que no se pase.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "La parte final de la página está borrosa: tiempos según lo que se lee y lo normal para arroz."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de Valencia o Utiel-Requena",
+    "porque": "Arroz de casa, vino de casa.",
+    "alt": "Rosado"
+   },
+   "kcal": 520,
+   "prot": 22,
+   "grupos": [
+    "cereal",
+    "carne",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "pollo-cebolla-abuela",
+   "apodo": "El pollo que llora de gusto",
+   "titulo": "Pollo con cebolla de la abuela Emiliana",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Receta de la abuela Emiliana: pollo troceado sobre un kilo de cebolla en rodajas, a fuego muy lento y tapado unas dos horas, con la cebolla pasada por el pasapurés como salsa.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "2 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "pollo troceado (mejor de corral)"
+    },
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "cebollas"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva (un chorreoncito, no mucho)"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cebolla",
+     "texto": "Parte las cebollas a rodajas y ponlas en una cacerola."
+    },
+    {
+     "titulo": "Pollo",
+     "texto": "Encima pon el pollo troceado, la sal y un chorreoncito de aceite, no mucho para que no salga pringoso."
+    },
+    {
+     "titulo": "Fuego lento",
+     "texto": "Pon a fuego muy lento, tapado, hasta que se dore la cebolla, con cuidado de que no se pegue. Estará al fuego unas dos horas; no hace falta caldo, se cuece con su vapor.",
+     "seg": 7200
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Cuando esté, saca la cebolla, pásala por el pasapurés y échala encima del pollo: queda una salsita muy rica."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Si el pollo es de granja, con 1 hora suele bastar."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Blanco con crianza de Rioja",
+    "porque": "Cuerpo para el pollo y la cebolla dulce.",
+    "alt": "Tinto joven"
+   },
+   "kcal": 620,
+   "prot": 52,
+   "grupos": [
+    "ave",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "pescadilla-salsa-patata-abuela",
+   "apodo": "Pescadilla con mayonesa de mentira",
+   "titulo": "Pescadilla con salsa de patata de la abuela Emiliana",
+   "categoria": "Pescados",
+   "descripcion": "Receta de la abuela Emiliana: pescadilla cocida con patatas, con una salsa de cebolla frita, patata y aceite triturados, por encima como si fuera mayonesa.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "pescadilla en rajas"
+    },
+    {
+     "cant": 600,
+     "ud": "g",
+     "nombre": "patatas en rajas"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla (un trozo)"
+    },
+    {
+     "cant": 6,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cocer",
+     "texto": "Pon a hervir las patatas hechas rajas. Cuando hiervan, pon la pescadilla ya en rajas.",
+     "seg": 600
+    },
+    {
+     "titulo": "Fuente",
+     "texto": "Cuando esté cocida, sácala y ponla en una fuente con las patatas (reserva un trozo de patata)."
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Fríe un trozo de cebolla. Luego pásala por la túrmix con un trozo de patata cocida y el aceite, hasta que quede como una mayonesa. Prueba de sal.",
+     "seg": 120
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Ponla por encima de la pescadilla como si fuera mayonesa."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Parte de la página está borrosa; la salsa es lo que se lee: cebolla frita, patata cocida y aceite a la túrmix."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño",
+    "porque": "Fresco para el pescado blanco.",
+    "alt": "Verdejo"
+   },
+   "kcal": 375,
+   "prot": 28,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "albondigas-abuela",
+   "apodo": "Las almóndigas de la abuela",
+   "titulo": "Albóndigas en salsa de la abuela Emiliana",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Receta de la abuela Emiliana: albóndigas de carne picada con huevo, jamón, perejil y ajo, enharinadas y fritas, en salsa de cebolla con laurel pasada por el colador.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "carne picada"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "jamón picado (un poquito)"
+    },
+    {
+     "nombre": "perejil y ajo picados"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "nombre": "harina para enharinar"
+    },
+    {
+     "nombre": "aceite de oliva para freír"
+    },
+    {
+     "seccion": "Salsa"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla muy picada"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "harina (una poquita)"
+    },
+    {
+     "cant": 400,
+     "ud": "ml",
+     "nombre": "agua"
+    },
+    {
+     "nombre": "pimienta y perejil"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 1,
+     "nombre": "yema de huevo cocido (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Masa",
+     "texto": "Bate los huevos y mézclalos con la carne picada, un poquito de jamón, perejil, ajo picado y sal."
+    },
+    {
+     "titulo": "Formar",
+     "texto": "Haz las bolas, pásalas por harina y fríelas.",
+     "seg": 360
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Fríe la cebolla muy picada y los ajos, añade una poquita de harina y sal, y echa el agua. Machaca pimienta y perejil, añádelo y echa una hoja de laurel.",
+     "seg": 600
+    },
+    {
+     "titulo": "Juntar",
+     "texto": "Cuando hierva, échala a las albóndigas pasada por el colador. También se le puede machacar una yema de huevo cocido.",
+     "seg": 900
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Parte de la salsa se lee a medias; es la salsa clásica de cebolla."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de Ribera",
+    "porque": "Frutal para la carne en salsa.",
+    "alt": "Rioja joven"
+   },
+   "kcal": 590,
+   "prot": 30,
+   "grupos": [
+    "carne",
+    "huevo"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
