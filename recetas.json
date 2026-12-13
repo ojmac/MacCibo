@@ -12,7 +12,8 @@
   "Fríos y entrantes",
   "Salsas y bases",
   "Curados",
-  "Postres"
+  "Postres",
+  "Cocina paraguaya"
  ],
  "recetas": [
   {
@@ -16226,6 +16227,704 @@
    "grupos": [
     "verdura",
     "cuchara"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "sopa-paraguaya",
+   "apodo": "La sopa que se corta",
+   "titulo": "Sopa paraguaya",
+   "categoria": "Cocina paraguaya",
+   "descripcion": "No es una sopa: es un pastel salado de harina de maíz, cebolla, queso y huevo, esponjoso, al horno.",
+   "raciones": 12,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "harina de maíz"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas (1 o 2 según tamaño)"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "manteca (o mantequilla)"
+    },
+    {
+     "cant": 5,
+     "nombre": "huevos (4 a 6)"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "queso fresco o semicurado"
+    },
+    {
+     "cant": 1,
+     "ud": "l",
+     "nombre": "leche (según textura)"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofrito",
+     "texto": "Sofríe la cebolla picada con la manteca.",
+     "seg": 600
+    },
+    {
+     "titulo": "Leche",
+     "texto": "Añade la leche y la sal y deja hervir hasta que tome un aspecto como de cortado.",
+     "seg": 300
+    },
+    {
+     "titulo": "Queso y maíz",
+     "texto": "Agrega el queso desmenuzado y la harina de maíz. La masa tiene que quedar blanda: si está muy dura, la sopa quedará muy dura."
+    },
+    {
+     "titulo": "Huevos",
+     "texto": "Añade las claras a punto de nieve y, por último, las yemas, mezclando con cuidado."
+    },
+    {
+     "titulo": "Horno",
+     "texto": "Vierte en un molde enharinado y hornea (180 °C, añadido) hasta que esté dorada. Comprueba con un cuchillo.",
+     "seg": 2700
+    }
+   ],
+   "notas": [
+    "Del archivador: me las pasó alguien que vivió en Paraguay. Las cantidades que no venían son mías.",
+    "Se corta en cuadrados y se come templada, sola o con carne."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Cerveza rubia bien fría",
+    "porque": "Como allí.",
+    "alt": "Tinto joven"
+   },
+   "kcal": 480,
+   "prot": 14,
+   "grupos": [
+    "cereal",
+    "huevo"
+   ],
+   "tipo": "guarnicion",
+   "especial": true
+  },
+  {
+   "id": "chipa-guazu",
+   "apodo": "El pastel de choclo",
+   "titulo": "Chipa guazú",
+   "categoria": "Cocina paraguaya",
+   "descripcion": "Pastel de maíz tierno (choclo) triturado con leche, cebolla rehogada en manteca, queso y huevos con las claras montadas.",
+   "raciones": 8,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "granos de maíz tierno (mazorca desgranada)"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "manteca o margarina"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "queso fresco desmenuzado"
+    },
+    {
+     "cant": 4,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "leche, un chorro"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cebolla",
+     "texto": "Fríe la cebolla picada con la manteca, solo rehogada o dorada, no más.",
+     "seg": 480
+    },
+    {
+     "titulo": "Queso y yemas",
+     "texto": "Agrega el queso desmenuzado y las yemas batidas (las claras, aparte)."
+    },
+    {
+     "titulo": "Choclo",
+     "texto": "Lava el maíz, ponlo en la batidora con un chorro de leche y tritúralo. Añade una pizca de sal y júntalo con lo anterior."
+    },
+    {
+     "titulo": "Claras",
+     "texto": "Añade las claras a punto de nieve, mezclando suave."
+    },
+    {
+     "titulo": "Horno",
+     "texto": "Pon la mezcla en un molde engrasado y hornea (180 °C, añadido). Está cuando el cuchillo sale limpio.",
+     "seg": 2700
+    }
+   ],
+   "notas": [
+    "Del archivador: me las pasó alguien que vivió en Paraguay. Las cantidades que no venían son mías.",
+    "Con maíz congelado o de lata (bien escurrido) sale igual."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Cerveza rubia bien fría",
+    "porque": "Como allí.",
+    "alt": "Tinto joven"
+   },
+   "kcal": 360,
+   "prot": 14,
+   "grupos": [
+    "cereal",
+    "huevo"
+   ],
+   "tipo": "guarnicion",
+   "especial": true
+  },
+  {
+   "id": "tortilla-paraguaya",
+   "apodo": "Tortitas de sartén",
+   "titulo": "Tortilla paraguaya",
+   "categoria": "Cocina paraguaya",
+   "descripcion": "Tortitas fritas de harina, huevo, leche y queso, con cebolleta, acelga o patata si se quiere.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "harina de trigo"
+    },
+    {
+     "cant": 4,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "queso rallado o en daditos"
+    },
+    {
+     "cant": 400,
+     "ud": "ml",
+     "nombre": "leche (la que admita)"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "nombre": "aceite para freír"
+    },
+    {
+     "seccion": "Opcional"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolleta picada"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "lechuga o acelga bien picada"
+    },
+    {
+     "cant": 1,
+     "nombre": "patata muy fina o precocida"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Batir",
+     "texto": "Bate los huevos (mejor con batidora). Añade la harina intercalando con la leche hasta conseguir una masa no demasiado espesa."
+    },
+    {
+     "titulo": "Añadidos",
+     "texto": "Agrega la sal, el queso y lo que hayas escogido (cebolleta, acelga, patata). Que la masa no quede espesa."
+    },
+    {
+     "titulo": "Freír",
+     "texto": "Calienta aceite abundante en una sartén. Con un cazo, vierte la medida que quieras dar a cada tortilla y fríe por los dos lados.",
+     "seg": 360
+    }
+   ],
+   "notas": [
+    "Del archivador: me las pasó alguien que vivió en Paraguay. Las cantidades que no venían son mías."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Cerveza rubia bien fría",
+    "porque": "Como allí.",
+    "alt": "Tinto joven"
+   },
+   "kcal": 520,
+   "prot": 18,
+   "grupos": [
+    "cereal",
+    "huevo"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "payagua-mascada",
+   "apodo": "Bolitas de yuca",
+   "titulo": "Payaguá mascada",
+   "categoria": "Cocina paraguaya",
+   "descripcion": "Bolitas o «pancitos» de puré de mandioca (yuca) y carne picada condimentada, rebozados en huevo y galleta y fritos. Quedan blanditos.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 600,
+     "ud": "g",
+     "nombre": "mandioca (yuca)"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "carne picada"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "locote (pimiento) picado"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "nombre": "perejil picado"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "cant": 1,
+     "nombre": "huevo batido"
+    },
+    {
+     "cant": 80,
+     "ud": "g",
+     "nombre": "galleta rallada (o pan rallado)"
+    },
+    {
+     "nombre": "aceite para freír"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Mandioca",
+     "texto": "Hierve la mandioca pelada hasta que esté tierna y haz un puré.",
+     "seg": 1500
+    },
+    {
+     "titulo": "Carne",
+     "texto": "Condimenta la carne picada con el locote, el ajo, el perejil y sal."
+    },
+    {
+     "titulo": "Masa",
+     "texto": "Mezcla la mandioca y la carne hasta hacer una masa. Forma bolas o pancitos."
+    },
+    {
+     "titulo": "Rebozar y freír",
+     "texto": "Pásalos por huevo batido y galleta molida y fríelos en aceite caliente.",
+     "seg": 360
+    }
+   ],
+   "notas": [
+    "Del archivador: me las pasó alguien que vivió en Paraguay. Las cantidades que no venían son mías.",
+    "Se puede hacer con patata en vez de mandioca."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Cerveza rubia bien fría",
+    "porque": "Como allí.",
+    "alt": "Tinto joven"
+   },
+   "kcal": 560,
+   "prot": 26,
+   "grupos": [
+    "carne"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "croquetas-paraguayas",
+   "apodo": "Croquetas sin bechamel",
+   "titulo": "Croquetas paraguayas",
+   "categoria": "Cocina paraguaya",
+   "descripcion": "Bolas de carne picada con ajo, perejil, morrón y huevo, rebozadas en huevo y harina de galleta y fritas.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "35 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "carne picada"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "nombre": "perejil picado"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pimiento morrón picado"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos (1 para la masa + 1 para rebozar)"
+    },
+    {
+     "cant": 80,
+     "ud": "g",
+     "nombre": "harina de galleta (o pan rallado)"
+    },
+    {
+     "nombre": "comino y pimienta (opcional)"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "nombre": "aceite para freír"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Masa",
+     "texto": "Condimenta la carne con el ajo, el perejil, el morrón y sal. Añade un huevo (y comino y pimienta si quieres)."
+    },
+    {
+     "titulo": "Formar",
+     "texto": "Forma las bolas y pásalas por huevo batido y harina de galleta."
+    },
+    {
+     "titulo": "Freír",
+     "texto": "Fríelas en aceite bien caliente.",
+     "seg": 360
+    }
+   ],
+   "notas": [
+    "Del archivador: me las pasó alguien que vivió en Paraguay. Las cantidades que no venían son mías.",
+    "Se puede añadir a la masa mandioca guisada o puré de patata."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Cerveza rubia bien fría",
+    "porque": "Como allí.",
+    "alt": "Tinto joven"
+   },
+   "kcal": 480,
+   "prot": 30,
+   "grupos": [
+    "carne"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "empanadas-carne-paraguayas",
+   "apodo": "Empanadas fritas",
+   "titulo": "Empanadas de carne (y chilenas)",
+   "categoria": "Cocina paraguaya",
+   "descripcion": "Empanadas fritas rellenas de carne picada con pimiento, cebolla, cebolleta, perejil y huevo duro. Con pasas, son chilenas.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 350,
+     "ud": "g",
+     "nombre": "carne picada"
+    },
+    {
+     "cant": 2,
+     "nombre": "ajo al gusto"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pimiento rojo"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "huevo duro picado"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolleta (cebolla de verdeo)"
+    },
+    {
+     "nombre": "perejil al gusto"
+    },
+    {
+     "nombre": "comino y pimienta (opcionales)"
+    },
+    {
+     "cant": 12,
+     "nombre": "discos para empanadas"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "nombre": "aceite para freír"
+    },
+    {
+     "seccion": "Chilenas"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "pasas sin hueso"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Carne",
+     "texto": "Fríe la carne con un poco de aceite, sin que se haga demasiado.",
+     "seg": 300
+    },
+    {
+     "titulo": "Verduras",
+     "texto": "Añade las verduras bien picadas (y las pasas si las haces chilenas).",
+     "seg": 480
+    },
+    {
+     "titulo": "Condimentos",
+     "texto": "Al apagar el fuego, añade los condimentos y especias. Deja enfriar y añade el huevo duro."
+    },
+    {
+     "titulo": "Rellenar",
+     "texto": "Rellena los discos, moja un poquito el borde y ciérralos con el tenedor."
+    },
+    {
+     "titulo": "Freír",
+     "texto": "Fríelas en aceite bien caliente.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Del archivador: me las pasó alguien que vivió en Paraguay. Las cantidades que no venían son mías."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Cerveza rubia bien fría",
+    "porque": "Como allí.",
+    "alt": "Tinto joven"
+   },
+   "kcal": 620,
+   "prot": 26,
+   "grupos": [
+    "carne",
+    "huevo",
+    "cereal"
+   ],
+   "tipo": "plato",
+   "porcion": "3 empanadas",
+   "especial": true
+  },
+  {
+   "id": "estofado-pollo-paraguayo",
+   "apodo": "Pollo en salsa licuada",
+   "titulo": "Estofado de pollo",
+   "categoria": "Cocina paraguaya",
+   "descripcion": "Muslos de pollo fritos y cocidos a fuego lento en una salsa de ajo, pimiento rojo, cebolla y tomate licuados, terminada con nata y orégano.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "piernas de pollo"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento rojo"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 3,
+     "nombre": "tomates"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "nata (crema de leche)"
+    },
+    {
+     "nombre": "orégano"
+    },
+    {
+     "nombre": "aceite"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Salsa",
+     "texto": "Licúa el ajo y el pimiento rojo y sofríelos; luego añade la cebolla licuada y, por último, el tomate licuado, con el laurel. Deja hervir para que se cocinen las verduras.",
+     "seg": 900
+    },
+    {
+     "titulo": "Pollo",
+     "texto": "Fríe el pollo en aceite caliente.",
+     "seg": 600
+    },
+    {
+     "titulo": "Estofar",
+     "texto": "Añade el pollo a la salsa y deja que hierva lento dentro de ella.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Final",
+     "texto": "Por último, añade la nata y orégano a gusto.",
+     "seg": 120
+    }
+   ],
+   "notas": [
+    "Del archivador: me las pasó alguien que vivió en Paraguay. Las cantidades que no venían son mías."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven",
+    "porque": "Pollo en salsa de tomate.",
+    "alt": "Cerveza"
+   },
+   "kcal": 480,
+   "prot": 36,
+   "grupos": [
+    "ave",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "estofado-carne-paraguayo",
+   "apodo": "Carne en salsa licuada",
+   "titulo": "Estofado de carne",
+   "categoria": "Cocina paraguaya",
+   "descripcion": "Carne en trozos frita y cocida con pimiento, ajo, zanahoria, cebolla y tomate licuados hasta que espese.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "carne de ternera para guisar"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento rojo"
+    },
+    {
+     "cant": 1,
+     "nombre": "zanahoria"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 3,
+     "nombre": "tomates"
+    },
+    {
+     "nombre": "aceite"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Freír",
+     "texto": "Pica la carne en trozos y fríela. Añade el pimiento y el ajo.",
+     "seg": 600
+    },
+    {
+     "titulo": "Licuado",
+     "texto": "Añade la zanahoria y la cebolla licuadas y, después, el tomate licuado.",
+     "seg": 300
+    },
+    {
+     "titulo": "Hervir",
+     "texto": "Deja hervir hasta que quede espesa. Según te vendan la carne, dura o tierna, tardará más.",
+     "seg": 4500
+    }
+   ],
+   "notas": [
+    "Del archivador: me las pasó alguien que vivió en Paraguay. Las cantidades que no venían son mías."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto con crianza",
+    "porque": "Guiso de carne.",
+    "alt": "Cerveza tostada"
+   },
+   "kcal": 450,
+   "prot": 44,
+   "grupos": [
+    "carne",
+    "verdura"
    ],
    "tipo": "plato",
    "especial": true
