@@ -9944,6 +9944,78 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "crema-catalana",
+   "apodo": "La crema que se quema",
+   "titulo": "Crema catalana",
+   "categoria": "Postres",
+   "descripcion": "Del cuaderno: crema de leche, yemas, maicena y piel de limón, en cazuelitas y con una capa fina de azúcar quemado.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "25 min + enfriar",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "leche"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "azúcar (incluye el de quemar; ver notas)"
+    },
+    {
+     "cant": 2,
+     "nombre": "yemas de huevo"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "harina de maíz (maicena)"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "limón (su raspadura)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Mezclar",
+     "texto": "Mezcla todos los ingredientes con una batidora eléctrica (reserva unas cucharadas de azúcar para quemar)."
+    },
+    {
+     "titulo": "Espesar",
+     "texto": "Ponlo a fuego lento, removiendo, hasta que la crema adquiera consistencia. Que no llegue a hervir fuerte.",
+     "seg": 600
+    },
+    {
+     "titulo": "Cazuelitas",
+     "texto": "Una vez retirada del fuego, viértela en cazuelitas individuales y déjala enfriar (mejor en la nevera).",
+     "seg": 7200
+    },
+    {
+     "titulo": "Quemar",
+     "texto": "Espolvoréala con azúcar y quémala con una plancha especial (o un soplete) hasta conseguir una capa fina y dorada de caramelo."
+    }
+   ],
+   "notas": [
+    "Del cuaderno.",
+    "Si la quieres menos dulce y más cremosa: 150 g de azúcar en la crema, 4 yemas, y el azúcar de quemar aparte (1 cucharadita por cazuelita).",
+    "Quémala justo antes de servir, para que el caramelo cruja."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Moscatel de Empordà",
+    "porque": "Dulce y cítrico como la crema; de la misma tierra.",
+    "alt": "Cava semiseco"
+   },
+   "kcal": 285,
+   "prot": 4,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
   }
  ]
 }
