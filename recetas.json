@@ -12054,6 +12054,578 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "sardinas-escabeche-abuela",
+   "apodo": "Sardinas en conserva de casa",
+   "titulo": "Sardinas en escabeche de la abuela Emiliana",
+   "categoria": "Pescados",
+   "descripcion": "Receta de la abuela Emiliana: sardinas fritas cubiertas con un escabeche de aceite, cebolla, ajo, laurel, pimienta y vinagre, con piel de naranja si se quiere. Se comen frías.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "40 min + reposo",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "sardinas limpias"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "aceite de oliva para freír y para el escabeche"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picada"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "cant": 8,
+     "nombre": "granos de pimienta"
+    },
+    {
+     "cant": 80,
+     "ud": "ml",
+     "nombre": "vinagre (un poco)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "agua, la que las cubra"
+    },
+    {
+     "cant": 1,
+     "nombre": "cáscara de naranja (opcional)"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Freír",
+     "texto": "Fríe las sardinas y colócalas en tandas en una cacerola.",
+     "seg": 360
+    },
+    {
+     "titulo": "Escabeche",
+     "texto": "En aceite, fríe una cebolla picada y ajos; añade dos hojas de laurel, unas pimientas, un poco de vinagre y el agua que comprendas que las puede cubrir. Si se quiere, fríe también cáscara de naranja.",
+     "seg": 300
+    },
+    {
+     "titulo": "Hervor",
+     "texto": "Cuando dé un hervor, apártalo y déjalo enfriar.",
+     "seg": 120
+    },
+    {
+     "titulo": "Cubrir",
+     "texto": "Ya frío, échaselo a las sardinas, que queden cubiertas."
+    },
+    {
+     "titulo": "Reposo",
+     "texto": "Mejor de un día para otro, en la nevera (añadido).",
+     "seg": 43200
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Las cantidades no venían: son mías.",
+    "Aguantan 4-5 días en la nevera, siempre cubiertas."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Fino",
+    "porque": "Seco y salino, aguanta el vinagre.",
+    "alt": "Verdejo"
+   },
+   "kcal": 400,
+   "prot": 30,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "filetes-empanados-abuela",
+   "apodo": "Filetes de domingo",
+   "titulo": "Filetes empanados de la abuela Emiliana",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Receta de la abuela Emiliana: filetes con ajo muy menudito, perejil y sal, empanados en huevo y pan rallado y fritos.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "25 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "filetes de ternera"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "perejil picado"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos batidos"
+    },
+    {
+     "nombre": "pan rallado"
+    },
+    {
+     "nombre": "aceite de oliva para freír"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Adobar",
+     "texto": "Pon los filetes en un plato y pícales encima ajos muy menuditos, perejil y sal. Déjalos un rato (añadido: 30 minutos).",
+     "seg": 1800
+    },
+    {
+     "titulo": "Empanar y freír",
+     "texto": "Al tiempo de freírlos, mójalos en huevo batido y pan rallado y fríelos en aceite bien caliente.",
+     "seg": 240
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Las cantidades no venían: son mías."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de Ribera",
+    "porque": "Frutal para el empanado.",
+    "alt": "Rioja joven"
+   },
+   "kcal": 430,
+   "prot": 38,
+   "grupos": [
+    "carne",
+    "huevo"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "esparragos-tomate-abuela",
+   "apodo": "Espárragos con su salsita",
+   "titulo": "Espárragos con tomate de la abuela Emiliana",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Receta de la abuela Emiliana: espárragos cocidos en un sofrito de ajo, cebolla y tomate con un poco de harina y pimentón.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "espárragos trigueros"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla picada"
+    },
+    {
+     "cant": 1,
+     "nombre": "tomate natural (o de bote) picado"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "harina"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimentón (un poco)"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "agua, un poco"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofrito",
+     "texto": "Pon aceite, 2 ajos picados y cebolla picada. Todo sofrito, añade el tomate natural o de bote picado para sofreír.",
+     "seg": 600
+    },
+    {
+     "titulo": "Harina y pimentón",
+     "texto": "Añade media cucharadita de harina, un poco de pimentón y un poco de sal, y un poco de agua.",
+     "seg": 60
+    },
+    {
+     "titulo": "Espárragos",
+     "texto": "Al hervir, echa los espárragos y déjalos hasta que estén blandos.",
+     "seg": 600
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Las cantidades no venían: son mías."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Verdejo",
+    "porque": "Herbáceo como el espárrago.",
+    "alt": "Rosado"
+   },
+   "kcal": 110,
+   "prot": 3,
+   "grupos": [
+    "verdura"
+   ],
+   "tipo": "guarnicion",
+   "especial": true
+  },
+  {
+   "id": "huevos-chinos-abuela",
+   "apodo": "Los chinitos de la abuela",
+   "titulo": "Huevos chinos de la abuela Emiliana",
+   "categoria": "Fríos y entrantes",
+   "descripcion": "Receta de la abuela Emiliana: huevos duros de pie vestidos de chinito: tira de pimiento morrón, anchoa, aceituna pinchada con un palillo y la puntita del huevo de sombrero, sobre tomate frito o mayonesa.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "25 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 8,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento morrón de bote"
+    },
+    {
+     "cant": 8,
+     "nombre": "anchoas de lata"
+    },
+    {
+     "cant": 8,
+     "nombre": "aceitunas"
+    },
+    {
+     "cant": 8,
+     "nombre": "palillos mondadientes"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "tomate frito o mayonesa"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cocer",
+     "texto": "Cuece los huevos y pélalos.",
+     "seg": 600
+    },
+    {
+     "titulo": "Cortar",
+     "texto": "Quítales la puntita y ponlos de pie, con lo cortado para abajo."
+    },
+    {
+     "titulo": "Vestirlos",
+     "texto": "Ponles una tira de pimiento morrón atravesada, una anchoa y, con un palillo, pincha una aceituna y la puntita del huevo de sombrero."
+    },
+    {
+     "titulo": "Fuente",
+     "texto": "Colócalos en una fuente echándoles tomate frito o mayonesa."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "La página se lee a medias en algún punto; así es como se montan los «chinitos».",
+    "Corta un poco la base para que se sostengan de pie."
+   ],
+   "maridaje": {
+    "tipo": "Espumoso",
+    "vino": "Cava brut",
+    "porque": "Aperitivo de fiesta.",
+    "alt": "Vermut"
+   },
+   "kcal": 345,
+   "prot": 14,
+   "grupos": [
+    "huevo"
+   ],
+   "tipo": "entrante",
+   "porcion": "2 huevos",
+   "especial": true
+  },
+  {
+   "id": "col-rehogada-abuela",
+   "apodo": "Col con su refrito",
+   "titulo": "Col rehogada de la abuela Emiliana",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Receta de la abuela Emiliana: col picada y cocida, rehogada con ajos fritos, un poquito de vinagre, sal y pimentón.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "35 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "col"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "vinagre (un poquito)"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cocer",
+     "texto": "Pica la col y cuécela en agua con sal.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Escurrir",
+     "texto": "Una vez cocida, escúrrela bien."
+    },
+    {
+     "titulo": "Rehogar",
+     "texto": "Fríe unos ajos y sofríe con ellos la col. Añade un poquito de vinagre, la sal y el pimentón (fuera del fuego para que no se queme).",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Las cantidades no venían: son mías."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Blanco joven",
+    "porque": "Ligero para la verdura.",
+    "alt": "Sidra"
+   },
+   "kcal": 150,
+   "prot": 3,
+   "grupos": [
+    "verdura"
+   ],
+   "tipo": "guarnicion",
+   "especial": true
+  },
+  {
+   "id": "bacalao-tomate-abuela",
+   "apodo": "El bacalao colorado",
+   "titulo": "Bacalao con tomate y piñones de la abuela Emiliana",
+   "categoria": "Pescados",
+   "descripcion": "Receta de la abuela Emiliana: bacalao rebozado y frito en cazuela de barro, con salsa de cebolla, tomate y pimiento morrón ligada con un majado de ajo y pan frito, y piñones por encima. En el cuaderno se llama «al pil pil».",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "45 min + desalado",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "bacalao desalado en cuadritos (un cuarto de kilo)"
+    },
+    {
+     "nombre": "harina para rebozar"
+    },
+    {
+     "nombre": "aceite de oliva para freír"
+    },
+    {
+     "cant": 1,
+     "nombre": "rebanada de pan"
+    },
+    {
+     "cant": 20,
+     "ud": "g",
+     "nombre": "piñones (un puñado)"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla muy menudita"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "tomates"
+    },
+    {
+     "cant": 2,
+     "nombre": "pimientos morrones de bote"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "agua (un poco)"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "aceite crudo (un poquito)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Freír el bacalao",
+     "texto": "Pasa el bacalao en cuadritos, ya desalado, por harina y fríelo. Colócalo en una cazuela de barro.",
+     "seg": 300
+    },
+    {
+     "titulo": "Pan y piñones",
+     "texto": "En el mismo aceite fríe una rebanada de pan y unos piñones, que se ponen encima del bacalao (reserva el pan).",
+     "seg": 120
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "Fríe una cebolla muy menudita; cuando esté dorada, añade el medio kilo de tomates y, cuando esté frito, mezcla dos pimientos morrones de bote en trozos.",
+     "seg": 900
+    },
+    {
+     "titulo": "Majado",
+     "texto": "Saca del fuego y machaca dos ajos y la rebanada de pan frito. Añade un poco de agua y un poquito de aceite crudo."
+    },
+    {
+     "titulo": "Juntar",
+     "texto": "Échalo todo encima del bacalao y ponlo a fuego muy lento 3 o 4 minutos.",
+     "seg": 240
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Aunque el cuaderno lo llama «al pil pil», es un bacalao con tomate, no el pil pil vasco.",
+    "Un cuarto de kilo da para 2; para 4, dobla todo."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven",
+    "porque": "El tomate y el pimiento lo aguantan bien.",
+    "alt": "Rosado de Navarra"
+   },
+   "kcal": 555,
+   "prot": 30,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "pisto-calabacin-abuela",
+   "apodo": "Pisto sin complicaciones",
+   "titulo": "Pisto de calabacín de la abuela Emiliana",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Receta de la abuela Emiliana: cebolla y calabacín muy picados y sofritos, luego tomate y sal.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 2,
+     "nombre": "calabacines"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "tomates (o tomate triturado)"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofreír",
+     "texto": "Pica mucho y sofríe la cebolla y el calabacín.",
+     "seg": 900
+    },
+    {
+     "titulo": "Tomate",
+     "texto": "Luego añade el tomate y la sal, y deja hasta que esté todo bien hecho.",
+     "seg": 1200
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Las cantidades no venían: son mías.",
+    "Con un huevo frito o escalfado encima es una cena completa."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de La Mancha",
+    "porque": "Pisto manchego, vino manchego.",
+    "alt": "Rosado"
+   },
+   "kcal": 140,
+   "prot": 3,
+   "grupos": [
+    "verdura"
+   ],
+   "tipo": "guarnicion",
+   "especial": true
   }
  ]
 }
