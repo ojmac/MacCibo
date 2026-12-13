@@ -8078,6 +8078,125 @@
     "verdura"
    ],
    "tipo": "plato"
+  },
+  {
+   "id": "lentejas-chorizo",
+   "apodo": "Si quieres las comes",
+   "titulo": "Lentejas con chorizo y morcilla",
+   "categoria": "Legumbres",
+   "descripcion": "Las del cuaderno: todo en crudo a la olla, con chorizo, morcilla de cebolla, beicón y un toque de curry. Salsa espesita.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "lentejas secas (o 2 botes de cocidas)"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 1,
+     "nombre": "pastilla de Avecrem"
+    },
+    {
+     "cant": 1,
+     "nombre": "morcilla de cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "chorizo"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "beicón (no venía la cantidad)"
+    },
+    {
+     "cant": 1,
+     "nombre": "zanahoria"
+    },
+    {
+     "cant": 1,
+     "nombre": "patata"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "curry"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "colorante"
+    },
+    {
+     "nombre": "pimienta y sal"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Remojo",
+     "texto": "Si son secas, pon las lentejas en agua la noche de antes. Las de bote van directamente."
+    },
+    {
+     "titulo": "A la olla",
+     "texto": "En una olla, las lentejas con el pimiento, la cebolla, el ajo, el laurel, la pastilla de Avecrem, el colorante, la pimienta, la morcilla, el chorizo, el beicón y la zanahoria. Todo en crudo, con agua que lo cubra un dedo por encima."
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Cuando hierva, media hora más o menos a fuego lento.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Patata, aceite y curry",
+     "texto": "Añade la patata, el aceite y el curry. Rectifica de sal y deja cocer hasta que la patata esté tierna.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Apagar",
+     "texto": "Retira del fuego. La salsa tiene que quedar espesita."
+    }
+   ],
+   "notas": [
+    "Con lentejas de bote, el primer hervor basta con 10-15 minutos (solo para que el chorizo y la verdura suelten sabor).",
+    "Si espesa demasiado, un chorrito de agua caliente. Si queda clara, aplasta un par de trozos de patata con el caldo."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de Bierzo (mencía)",
+    "porque": "Fresco y frutal; aguanta el chorizo sin cansar.",
+    "alt": "Rioja joven o una caña bien fría"
+   },
+   "kcal": 740,
+   "prot": 38,
+   "grupos": [
+    "legumbre",
+    "cuchara",
+    "carne"
+   ],
+   "tipo": "plato"
   }
  ]
 }
