@@ -9345,6 +9345,142 @@
    "grupos": [],
    "tipo": "postre",
    "especial": true
+  },
+  {
+   "id": "perdices-estragon",
+   "apodo": "Perdices con abrigo",
+   "titulo": "Perdices estofadas al vinagre de estragón",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Del cuaderno: perdices bridadas y estofadas con verduras, vino y vinagre de estragón, servidas envueltas en hoja de repollo con la salsa pasada por el chino y guarnición de patata, guisante y zanahoria.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "2 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 2,
+     "nombre": "perdices"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas"
+    },
+    {
+     "cant": 1,
+     "nombre": "zanahoria"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "nombre": "una pizca de tomillo y de romero"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "vinagre al estragón"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino blanco (1 decilitro)"
+    },
+    {
+     "cant": 50,
+     "ud": "ml",
+     "nombre": "aceite de oliva (medio decilitro)"
+    },
+    {
+     "nombre": "sal y pimienta en grano"
+    },
+    {
+     "cant": 6,
+     "nombre": "hojas grandes de repollo"
+    },
+    {
+     "nombre": "caldo, unas cucharadas si hace falta"
+    },
+    {
+     "seccion": "Guarnición (cantidades puestas por mí)"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "patatas pequeñas"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "guisantes"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias"
+    },
+    {
+     "cant": 20,
+     "ud": "g",
+     "nombre": "mantequilla"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar y bridar",
+     "texto": "Limpia bien las perdices, chamuscalas, lávalas y sécalas. Bridalas: pasa una aguja larga enhebrada con bramante de ala a ala atravesando las pechugas y ata; haz lo mismo de muslo a muslo. Sazónalas."
+    },
+    {
+     "titulo": "Dorar",
+     "texto": "Dóralas en el aceite caliente y resérvalas.",
+     "seg": 480
+    },
+    {
+     "titulo": "Verduras",
+     "texto": "En el aceite sobrante rehoga las cebollas cortadas en cascos finos, la zanahoria limpia y troceada, el puerro bien limpio y en trozos, el laurel, una pizca de tomillo, romero y sal.",
+     "seg": 300
+    },
+    {
+     "titulo": "Estofar",
+     "texto": "Antes de que las verduras tomen color, riega con el vinagre y el vino y añade la pimienta. Incorpora las perdices, tapa la cacerola, baja el fuego y deja que se hagan lentamente hasta que estén tiernas (1 h - 1 h 15 min; tiempo añadido). Si hace falta, unas cucharadas de caldo: nunca se sabe la dureza exacta de la carne de caza.",
+     "seg": 4500
+    },
+    {
+     "titulo": "Repollo",
+     "texto": "Blanquea unos minutos las hojas de repollo y escúrrelas. Elige las más enteras y envuelve individualmente cada media perdiz.",
+     "seg": 180
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Añade las hojas sobrantes a la salsa, dale un hervor, rectifica el punto y pásala por el chino.",
+     "seg": 300
+    },
+    {
+     "titulo": "Guarnición y servir",
+     "texto": "Cuece las patatas, los guisantes y las zanahorias y saltéalos con mantequilla. En la fuente, las medias perdices envueltas en repollo, regadas con la salsa y con la guarnición alrededor."
+    }
+   ],
+   "notas": [
+    "Del cuaderno. El tiempo de estofado y las cantidades de la guarnición no venían.",
+    "Si no tienes vinagre al estragón: vinagre de vino blanco con una ramita de estragón seco."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto con crianza de Ribera del Duero",
+    "porque": "Cuerpo y fruta madura para la caza; aguanta el toque de vinagre.",
+    "alt": "Rioja reserva"
+   },
+   "kcal": 520,
+   "prot": 35,
+   "grupos": [
+    "ave",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
