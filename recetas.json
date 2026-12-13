@@ -7858,6 +7858,97 @@
    ],
    "tipo": "entrante",
    "especial": true
+  },
+  {
+   "id": "crema-canonigos-cabra",
+   "apodo": "El Canónigo y la Cabra",
+   "titulo": "Crema de canónigos con queso de cabra",
+   "categoria": "Cremas y ensaladas",
+   "descripcion": "La del cuaderno: crema verde de canónigos, puerro y patata con caldo de ave y rulo de cabra fundido.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "canónigos"
+    },
+    {
+     "cant": 2,
+     "nombre": "puerros"
+    },
+    {
+     "cant": 2,
+     "nombre": "patatas grandes"
+    },
+    {
+     "cant": 50,
+     "ud": "ml",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "caldo de ave"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "queso de cabra en rulo"
+    },
+    {
+     "nombre": "sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar",
+     "texto": "Quita los tallos de los canónigos y las hojas estropeadas, lávalos y escúrrelos. Lava los puerros y córtalos en rodajas finas. Pela las patatas y córtalas en dados."
+    },
+    {
+     "titulo": "Pochar el puerro (completado)",
+     "texto": "En una olla con el aceite, el puerro a fuego medio con una pizca de sal hasta que esté blando, sin que coja color.",
+     "seg": 480
+    },
+    {
+     "titulo": "Cocer la patata (completado)",
+     "texto": "Añade las patatas, rehoga un par de minutos y echa el caldo, que casi las cubra. Tapa y cuece a fuego medio hasta que la patata se deshaga al pincharla.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Canónigos (completado)",
+     "texto": "Echa los canónigos y, en cuanto se arruguen, apaga el fuego. Si los cueces más, la crema pierde el verde.",
+     "seg": 90
+    },
+    {
+     "titulo": "Queso y triturar (completado)",
+     "texto": "Añade el queso de cabra en trozos (reserva un poco para decorar) y tritura hasta que quede fina. Si queda espesa, un poco más de caldo. Salpimienta."
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Con unos trocitos de queso por encima y un hilo de aceite."
+    }
+   ],
+   "notas": [
+    "Receta del cuaderno. No venía cómo se cocina: a partir de pochar el puerro lo he completado yo.",
+    "Para cena completa, acompáñala con tortilla francesa, pescado a la plancha o pollo: sola tiene poca proteína.",
+    "Con 30 ml de aceite en vez de 50 queda igual de rica y ahorras unas 45 kcal por ración."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Verdejo (Rueda)",
+    "porque": "Su punto herbáceo va con los canónigos y su acidez con la cabra.",
+    "alt": "Sauvignon blanc"
+   },
+   "kcal": 320,
+   "prot": 10,
+   "grupos": [
+    "verdura",
+    "cuchara"
+   ],
+   "tipo": "entrante"
   }
  ]
 }
