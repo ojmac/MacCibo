@@ -8522,6 +8522,191 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "lenguas-cordero",
+   "apodo": "Las malas lenguas",
+   "titulo": "Lenguas de cordero en salsa de la abuela Emiliana",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Receta de la abuela Emiliana: lenguas de cordero peladas, rehogadas en manteca y guisadas a fuego lento con cebolla, ajo, vino blanco, tomate y zanahoria.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "2 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 8,
+     "nombre": "lenguas de cordero (unos 800 g; cantidades puestas por mí)"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "manteca de cerdo"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picadita"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "vino blanco (1 vaso)"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates picados"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias en rodajas"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "nombre": "perejil"
+    },
+    {
+     "nombre": "sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Escaldar y pelar",
+     "texto": "Pasa las lenguas por agua hirviendo durante dos o tres minutos y luego ráspalas bien para quitarles la piel.",
+     "seg": 180
+    },
+    {
+     "titulo": "Rehogar",
+     "texto": "En una cacerola pon la manteca y rehoga las lenguas limpias, con sal y pimienta.",
+     "seg": 300
+    },
+    {
+     "titulo": "Cebolla, ajo y vino",
+     "texto": "Añade la cebolla picadita y el par de ajos picados. Por último, el vaso de vino blanco."
+    },
+    {
+     "titulo": "Primera cocción",
+     "texto": "Tapa y deja cocer a fuego lento.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Tomate y zanahoria",
+     "texto": "Añade los dos tomates picados, el par de zanahorias en rodajas, laurel y perejil. Tapa y deja cocer lentamente, añadiendo algo más de sal (y un poco de agua si se queda seco)."
+    },
+    {
+     "titulo": "Hasta tiernas (añadido)",
+     "texto": "Las lenguas están cuando se pinchan sin resistencia: suele ser 1 hora más.",
+     "seg": 3600
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno. Las cantidades y el tiempo final no venían.",
+    "Si escaldarlas no basta para pelarlas, cuécelas 10 minutos y pélalas en caliente."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de Toro o Ribera",
+    "porque": "Con fruta y algo de cuerpo para la salsa de tomate y la manteca.",
+    "alt": "Garnacha de Campo de Borja"
+   },
+   "kcal": 510,
+   "prot": 33,
+   "grupos": [
+    "carne",
+    "cuchara"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "besugo-horno-abuela",
+   "apodo": "Diálogo de besugos",
+   "titulo": "Besugo al horno de la abuela Emiliana",
+   "categoria": "Pescados",
+   "descripcion": "Receta de la abuela Emiliana: besugo con rodajas de limón en los cortes, sobre cama de cebolla con laurel y perejil, al horno.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "besugo grande (1,2-1,5 kg), limpio"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón en rodajas"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas en rodajas finas"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "perejil picado"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 60,
+     "ud": "ml",
+     "nombre": "vino blanco (opcional; en el cuaderno no se lee bien)"
+    },
+    {
+     "nombre": "sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Precalentar (añadido)",
+     "texto": "Horno a 180 °C, arriba y abajo.",
+     "seg": 600
+    },
+    {
+     "titulo": "Cortes con limón",
+     "texto": "Con el besugo limpio, hazle unos cortes transversales y mete en ellos rodajas de limón."
+    },
+    {
+     "titulo": "A la besuguera",
+     "texto": "Colócalo en una besuguera echando alrededor la cebolla en rodajas finas, laurel, perejil picado y pimienta (y sal). Rocía con aceite."
+    },
+    {
+     "titulo": "Al horno",
+     "texto": "Mételo en el horno hasta que esté hecho: la carne se separa de la espina junto a la cabeza. Para un besugo de 1,2-1,5 kg, unos 25-30 minutos (añadido). La cebolla del fondo hace que no se agarre.",
+     "seg": 1680
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno. El nombre original parece «Besugo estilo del ...» y no se lee bien; dime cómo lo llamaba ella y lo cambio.",
+    "Tampoco se lee bien lo que se rocía junto al aceite: lo lógico es un chorrito de vino blanco."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño (Rías Baixas)",
+    "porque": "Fresco y cítrico, como el limón del besugo.",
+    "alt": "Txakoli"
+   },
+   "kcal": 300,
+   "prot": 35,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
