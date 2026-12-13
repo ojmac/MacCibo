@@ -15309,62 +15309,505 @@
   {
    "id": "solomillo-capullin",
    "apodo": "Solomillo Capullín",
-   "titulo": "Solomillo al horno con champiñones, ajo y almendras",
+   "titulo": "Solomillo relleno de foie con sus salsas",
    "categoria": "Carnes y salteados",
-   "descripcion": "El solomillo de las cenas grandes (10-12 personas): al horno fuerte con vapor, cubierto de champiñón, ajo laminado y almendra, pincelado con mantequilla. Con patata y cebolla al vapor.",
-   "raciones": 10,
+   "descripcion": "El solomillo de las cenas grandes: abierto en libro, relleno de cebolla y foie, untado de manteca y al horno sobre verduras con un caldo hecho con su propia grasa. Con manzanas asadas y cuatro salsas.",
+   "raciones": 4,
    "unidad": "raciones",
-   "tiempo": "1 h 15 min",
+   "tiempo": "1 h 30 min",
    "foto": null,
    "ingredientes": [
     {
-     "seccion": "Carne"
+     "seccion": "Caldo"
+    },
+    {
+     "nombre": "grasa y recortes del solomillo"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla pequeña"
     },
     {
      "cant": 2,
-     "nombre": "solomillos de ternera enteros, limpios (unos 1,2 kg cada uno)"
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 0.33,
+     "nombre": "pimiento verde"
+    },
+    {
+     "nombre": "pizca de sal"
+    },
+    {
+     "cant": 750,
+     "ud": "ml",
+     "nombre": "agua"
+    },
+    {
+     "seccion": "Solomillo"
+    },
+    {
+     "cant": 1,
+     "nombre": "solomillo de ternera entero, limpio"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "foie (mejor frío, para cortarlo fino)"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla en láminas muy finas"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "manteca de cerdo"
     },
     {
      "nombre": "sal y pimienta"
     },
     {
-     "cant": 60,
-     "ud": "g",
-     "nombre": "mantequilla para pincelar"
-    },
-    {
-     "seccion": "Por encima"
-    },
-    {
-     "cant": 200,
-     "ud": "g",
-     "nombre": "champiñones laminados"
+     "seccion": "Fuente"
     },
     {
      "cant": 4,
-     "nombre": "dientes de ajo laminados"
+     "nombre": "patatas"
     },
     {
-     "cant": 80,
-     "ud": "g",
-     "nombre": "almendras picadas (un puñado)"
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "nombre": "zanahoria, tomate, pimiento y ajos enteros rotos, al gusto"
     },
     {
      "cant": 3,
+     "nombre": "manzanas amarillas (golden o reineta, mejor para asar)"
+    },
+    {
+     "seccion": "Salsa al queso (al cazo)"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "mantequilla (2 nueces)"
+    },
+    {
+     "cant": 0.25,
+     "nombre": "cebolla muy, muy picada"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "roquefort o cabrales"
+    },
+    {
+     "nombre": "nata líquida, al gusto"
+    },
+    {
+     "nombre": "pimienta"
+    },
+    {
+     "seccion": "Salsa de yogur"
+    },
+    {
+     "cant": 1,
+     "nombre": "yogur natural"
+    },
+    {
+     "nombre": "aceite, un chorrito"
+    },
+    {
+     "nombre": "salsa de soja, unas gotas"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "cebollino o perejil picado"
+    },
+    {
+     "nombre": "tabasco (4 gotas)"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "seccion": "Mahonesa al café"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "mayonesa"
+    },
+    {
+     "nombre": "Nescafé (una punta de cucharilla)"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "mostaza"
+    },
+    {
+     "seccion": "Salsa española"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas muy picadas"
+    },
+    {
+     "cant": 1,
+     "nombre": "ajo"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "champiñones muy picados"
+    },
+    {
+     "cant": 50,
+     "ud": "ml",
+     "nombre": "coñac (media copa)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "caldo (un vaso)"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "maicena disuelta en un poco de agua"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Caldo",
+     "texto": "Hierve la grasa y los recortes que le quitas al solomillo con el laurel, la media cebolla, los ajos, el tercio de pimiento y una pizca de sal. Cuélalo, desechando la grasa y guardando algo de verdura.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Abrir",
+     "texto": "Corta el solomillo por la mitad a lo largo sin separarlo y vuelve a cortar cada lado, dejándolo de una pieza (en libro). Salpimienta por dentro."
+    },
+    {
+     "titulo": "Rellenar",
+     "texto": "Pon capas de cebolla y foie cortados muy finos, cierra el solomillo hasta dejarlo de una pieza y átalo o ponle malla. Salpimienta por fuera."
+    },
+    {
+     "titulo": "Manteca",
+     "texto": "Úntalo bien con manteca de cerdo, como si fuera mantequilla."
+    },
+    {
+     "titulo": "Dorar",
+     "texto": "Dora aparte, primero la cebolla y las patatas (y el tomate, la zanahoria, el pimiento y los ajos si los pones); lo último, el solomillo, sellándolo por todos lados.",
+     "seg": 900
+    },
+    {
+     "titulo": "Horno",
+     "texto": "En una fuente, las verduras y las patatas, el caldo colado y el solomillo encima, con las manzanas. Al horno a 220 °C unos 15 minutos (que quede rosado por dentro).",
+     "seg": 900
+    },
+    {
+     "titulo": "Salsa al queso",
+     "texto": "En un cazo, la mantequilla con la cebolla muy, muy picada y pimienta; añade el roquefort o cabrales. Fuego muy lento y remover mucho. La nata, a gusto de cada uno.",
+     "seg": 600
+    },
+    {
+     "titulo": "Salsa de yogur",
+     "texto": "Mezcla el yogur con pimienta, sal, un chorrito de aceite, unas gotas de soja, el cebollino o perejil y 4 gotas de tabasco."
+    },
+    {
+     "titulo": "Mahonesa al café",
+     "texto": "Mezcla la mayonesa con la punta de cucharilla de Nescafé y la media cucharadita de mostaza."
+    },
+    {
+     "titulo": "Salsa española",
+     "texto": "Dora primero la cebolla, luego el ajo y por último el champiñón muy picado. Añade el coñac, el caldo y la maicena desleída en agua, y deja que espese.",
+     "seg": 900
+    }
+   ],
+   "notas": [
+    "Mi receta, juntando mis tres papeles: la nota de la cena de 10-12 personas, la hoja detallada con el foie y la de las salsas.",
+    "Para 10-12 personas: dos solomillos, 30-40 minutos a 220 °C con una bandeja de agua debajo para el vapor, regando de vez en cuando; se puede cubrir con champiñón, ajo laminado y almendra picada y pincelar con mantequilla a media cocción.",
+    "Algunas palabras de la hoja de las salsas se leen a medias (la de yogur y la española): están completadas con lo más lógico."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Ribera del Duero reserva",
+    "porque": "Solomillo con foie: pide estructura.",
+    "alt": "Rioja reserva"
+   },
+   "kcal": 680,
+   "prot": 48,
+   "grupos": [
+    "carne",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "callos",
+   "apodo": "Callos de los de casa",
+   "titulo": "Callos",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Callos con morro, oreja, rabo y manitas, chorizo y morcilla asturianos y jamón; salsa de sofrito con pimentón picante y las verduras de la cocción trituradas.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "2 h 30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "seccion": "Cocción"
+    },
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "callos limpios"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vinagre (para el blanqueo)"
+    },
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "morro, oreja, rabo y manitas de cerdo o ternera"
+    },
+    {
+     "cant": 2,
+     "nombre": "huesos de jamón"
+    },
+    {
+     "cant": 1,
+     "nombre": "chorizo asturiano"
+    },
+    {
+     "cant": 1,
+     "nombre": "morcilla asturiana"
+    },
+    {
+     "cant": 1,
+     "nombre": "cabeza de ajos"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro"
+    },
+    {
+     "cant": 1,
+     "nombre": "zanahoria"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "seccion": "Sofrito"
+    },
+    {
+     "cant": 4,
      "ud": "cda",
      "nombre": "aceite de oliva"
     },
     {
-     "seccion": "Guarnición"
-    },
-    {
-     "cant": 1.5,
-     "ud": "kg",
-     "nombre": "patatas"
+     "cant": 1,
+     "nombre": "cebolla picadita"
     },
     {
      "cant": 4,
-     "nombre": "cebollas"
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 3,
+     "nombre": "tomates"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "taquitos de jamón"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "pimentón picante (o mitad dulce)"
+    },
+    {
+     "nombre": "guindilla, al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Lavar y blanquear",
+     "texto": "Lava bien los callos y ponlos a hervir con agua, sal y un buen chorro de vinagre, espumando. Tira el agua y enjuágalos.",
+     "seg": 900
+    },
+    {
+     "titulo": "Olla",
+     "texto": "En la olla exprés, los callos con morro, oreja, rabo, manitas y los huesos de jamón, cubiertos de agua, con la cabeza de ajos, el laurel, la cebolla, el puerro, la zanahoria, los tomates y sal. El chorizo y la morcilla, envueltos en papel de aluminio para que no revienten."
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Una hora desde que sube la válvula (en olla normal, hasta que estén blandos: dos horas o más).",
+     "seg": 3600
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "Fríe la cebolla picadita y los ajos, añade los taquitos de jamón y unas rodajas del chorizo. Echa el pimentón y la guindilla justo antes que el tomate, para que no se queme, y deja freír el tomate.",
+     "seg": 900
+    },
+    {
+     "titulo": "Triturar",
+     "texto": "Tritura las verduras de la cocción con un poco de su caldo y añádelo al sofrito."
+    },
+    {
+     "titulo": "Juntar",
+     "texto": "Junta los callos y las carnes troceadas con el sofrito y el caldo que haga falta. La morcilla, al final, en rodajas, solo un hervor.",
+     "seg": 900
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Mejor de un día para otro."
+    }
+   ],
+   "notas": [
+    "Mi receta: la base es mi nota pequeña cuadrada (olla exprés 1 hora, sofrito con chorizo, jamón, pimentón picante y guindilla, morcilla al final); la completé con mi otra nota de las verduras trituradas y el morro, oreja, rabo y manitas.",
+    "El blanqueo en la nota pone «que hierva 1 h y espume»: si son callos ya limpios de carnicería, basta con 15 minutos."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de Madrid o Toro",
+    "porque": "Pide un tinto con fruta y fuerza.",
+    "alt": "Cerveza tostada"
+   },
+   "kcal": 560,
+   "prot": 40,
+   "grupos": [
+    "carne",
+    "cuchara"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "botillo",
+   "apodo": "Botillo del Bierzo",
+   "titulo": "Botillo",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Botillo entero en olla exprés sobre repollo rizado, cubierto de agua, sin sal ni condimento. Con cachelos.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "botillo (750 g a 1,4 kg)"
+    },
+    {
+     "cant": 1,
+     "nombre": "repollo rizado (francés)"
+    },
+    {
+     "cant": 4,
+     "nombre": "patatas para cachelos"
+    },
+    {
+     "nombre": "agua, la que lo cubra"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Olla",
+     "texto": "En una olla exprés tradicional (no ultrarrápida), pon el botillo entero, tal cual (hay quien lo envuelve en papel de aluminio por si se rompe)."
+    },
+    {
+     "titulo": "Repollo y cachelos",
+     "texto": "Añade el repollo cortado en trocitos y las patatas en cachelos (muy recomendable). Cubre de agua."
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "De 50 a 65 minutos de válvula, según el tamaño (de 750 g a 1,4 kg).",
+     "seg": 3300
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Se lleva entero a la mesa y se abre allí."
+    }
+   ],
+   "notas": [
+    "Importante: nada de sal ni condimento, ya lo aporta el botillo.",
+    "De una hoja con la receta que venía con el botillo."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Mencía del Bierzo",
+    "porque": "Lo de allí con lo de allí.",
+    "alt": "Godello"
+   },
+   "kcal": 780,
+   "prot": 38,
+   "grupos": [
+    "carne",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "escarapuche-extremeno",
+   "apodo": "Las sobras a la extremeña",
+   "titulo": "Escarapuche extremeño",
+   "categoria": "Fríos y entrantes",
+   "descripcion": "Carne a la parrilla (chuletas de cerdo, por ejemplo) o pescado troceados y aliñados con sal, vinagre, aceite y cebolla, tomate y pimiento crudos.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "20 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 600,
+     "ud": "g",
+     "nombre": "carne a la parrilla (p. ej. chuletas de cerdo) o pescado"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde"
+    },
+    {
+     "cant": 6,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "vinagre"
     },
     {
      "nombre": "sal"
@@ -15372,53 +15815,320 @@
    ],
    "pasos": [
     {
-     "titulo": "Limpiar",
-     "texto": "Limpia los solomillos de grasa y telillas. Salpimienta."
+     "titulo": "Trocear",
+     "texto": "Trocea la carne o el pescado, ya hechos a la parrilla, quitando huesos o espinas."
     },
     {
-     "titulo": "Horno con vapor",
-     "texto": "Horno fuerte («todo al 7»: unos 220 °C). Pon debajo una bandeja con agua para que haga vapor y la carne no se seque.",
-     "seg": 600
+     "titulo": "Verduras",
+     "texto": "Trocea la cebolla, el tomate y el pimiento, en crudo."
     },
     {
-     "titulo": "Champiñón, ajo y almendra",
-     "texto": "Rehoga en una sartén el ajo laminado y la almendra picada y añade los champiñones (dos rehogados: primero ajo y almendra, luego el champiñón).",
-     "seg": 480
-    },
-    {
-     "titulo": "Al horno",
-     "texto": "Mete la carne. Échale por encima el champiñón con el ajo y la almendra y, de vez en cuando, rocíala con el agua de la bandeja del vapor.",
+     "titulo": "Aliñar",
+     "texto": "Mézclalo todo con sal, vinagre y aceite y deja que repose un rato antes de servir.",
      "seg": 900
-    },
-    {
-     "titulo": "Mantequilla",
-     "texto": "Cuando esté medio hecha, píntala con mantequilla con un pincel."
-    },
-    {
-     "titulo": "Punto",
-     "texto": "Termina: 30 minutos en total para dejarla poco hecha, 40 si la quieres más hecha («menos quemado 30/40 min»). Déjala reposar 10 minutos antes de cortar.",
-     "seg": 900
-    },
-    {
-     "titulo": "Guarnición",
-     "texto": "Mientras, cuece al vapor la patata y la cebolla. Escúrrelas bien, cuélalo todo y vuelve a meterlas al vapor un momento para servirlas calientes.",
-     "seg": 1500
     }
    ],
    "notas": [
-    "De mis notas de las cenas grandes, apuntadas a toda prisa: lo que no se leía bien lo he completado yo (tipo de carne, cantidades y temperatura).",
-    "Faltan las salsas que lo acompañaban: están pendientes de recuperar."
+    "Mi nota: perfecto para aprovechar lo que sobra de una parrillada."
    ],
    "maridaje": {
-    "tipo": "Tinto",
-    "vino": "Ribera del Duero reserva",
-    "porque": "Solomillo de fiesta.",
-    "alt": "Rioja reserva"
+    "tipo": "Blanco",
+    "vino": "Blanco de Ribera del Guadiana",
+    "porque": "Extremeño y fresco para el vinagre.",
+    "alt": "Cerveza"
    },
-   "kcal": 520,
-   "prot": 50,
+   "kcal": 380,
+   "prot": 32,
    "grupos": [
     "carne",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "ajoblanco-extremeno",
+   "apodo": "Ajoblanco sin almendra",
+   "titulo": "Ajoblanco extremeño",
+   "categoria": "Cremas y ensaladas",
+   "descripcion": "Sopa fría de ajo, pan duro, clara (o leche) y aceite, aligerada con agua y con tropezones de tomate, pepino y lechuga. Se acompaña con conejo.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "20 min + frío",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "pan duro rallado (un vaso)"
+    },
+    {
+     "cant": 1,
+     "nombre": "clara de huevo (o un chorro de leche)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "aceite de oliva (un vaso de los de leche)"
+    },
+    {
+     "cant": 1,
+     "ud": "l",
+     "nombre": "agua fría"
+    },
+    {
+     "cant": 1,
+     "nombre": "tomate"
+    },
+    {
+     "cant": 1,
+     "nombre": "pepino"
+    },
+    {
+     "cant": 0.25,
+     "nombre": "lechuga"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "melón (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Majar",
+     "texto": "Maja el ajo con sal y el pan duro rallado."
+    },
+    {
+     "titulo": "Emulsionar",
+     "texto": "Añade la clara (o la leche) y ve echando el aceite poco a poco, batiendo, hasta que quede como una mayonesa espesa."
+    },
+    {
+     "titulo": "Aligerar",
+     "texto": "Añade el litro de agua fría, removiendo. Prueba de sal."
+    },
+    {
+     "titulo": "Tropezones",
+     "texto": "Echa el tomate, el pepino y la lechuga picados (y melón si quieres). A la nevera.",
+     "seg": 3600
+    }
+   ],
+   "notas": [
+    "Mi nota pone «+ conejo»: en Extremadura se toma con conejo frito o al ajillo al lado."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Blanco de Ribera del Guadiana",
+    "porque": "Fresco para el ajo.",
+    "alt": "Fino"
+   },
+   "kcal": 330,
+   "prot": 5,
+   "grupos": [
+    "verdura"
+   ],
+   "tipo": "entrante",
+   "especial": true
+  },
+  {
+   "id": "pan-masa-madre",
+   "apodo": "Pan de casa",
+   "titulo": "Pan con masa madre",
+   "categoria": "Masas y arroces",
+   "descripcion": "Pan con un 40 % de masa madre del día anterior: 2 kg de harina, agua al 60 %, 2 % de sal y levadura. 20 minutos a 200 °C.",
+   "raciones": 13,
+   "unidad": "panes",
+   "tiempo": "1 h + 1 noche",
+   "foto": null,
+   "ingredientes": [
+    {
+     "seccion": "Masa madre (la víspera, 40 %)"
+    },
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "harina"
+    },
+    {
+     "cant": 480,
+     "ud": "ml",
+     "nombre": "agua"
+    },
+    {
+     "cant": 16,
+     "ud": "g",
+     "nombre": "sal"
+    },
+    {
+     "cant": 40,
+     "ud": "g",
+     "nombre": "levadura de panadería fresca"
+    },
+    {
+     "seccion": "Masa final (60 %)"
+    },
+    {
+     "cant": 1200,
+     "ud": "g",
+     "nombre": "harina"
+    },
+    {
+     "cant": 720,
+     "ud": "ml",
+     "nombre": "agua"
+    },
+    {
+     "cant": 24,
+     "ud": "g",
+     "nombre": "sal"
+    },
+    {
+     "cant": 60,
+     "ud": "g",
+     "nombre": "levadura de panadería fresca"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Masa madre",
+     "texto": "La víspera: amasa la harina con el agua (60 % del peso de la harina), la sal (2 %) y la levadura (5 %) hasta que quede homogénea y no se pegue.",
+     "seg": 600
+    },
+    {
+     "titulo": "Nevera",
+     "texto": "Déjala fermentar en la nevera, de un día para otro, hasta que doble el volumen."
+    },
+    {
+     "titulo": "Masa final",
+     "texto": "Añade el resto de la harina con la misma proporción de agua, sal y levadura y amasa otra vez.",
+     "seg": 600
+    },
+    {
+     "titulo": "Levar",
+     "texto": "Deja que doble el volumen.",
+     "seg": 5400
+    },
+    {
+     "titulo": "Formar",
+     "texto": "Divide en piezas (de 250 g salen unas 13) y deja que levanten un poco.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Horno a 200 °C, 20 minutos.",
+     "seg": 1200
+    }
+   ],
+   "notas": [
+    "Mi nota: 2 kg de harina en total, 800 g van a la masa madre (40 %).",
+    "Un 5 % de levadura fresca es mucha: con un 2 % fermenta más despacio y el pan sabe mejor."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "—",
+    "porque": "Es pan.",
+    "alt": "—"
+   },
+   "kcal": 540,
+   "prot": 17,
+   "grupos": [
+    "cereal"
+   ],
+   "tipo": "guarnicion",
+   "porcion": "1 pan de 250 g",
+   "especial": true
+  },
+  {
+   "id": "pimientos-mozzarella",
+   "apodo": "Pimientos a la italiana",
+   "titulo": "Pimientos rellenos de cherry y mozzarella",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Pimientos rojos rellenos de tomate cherry, ajo, cebolla roja, albahaca, mozzarella y parmesano. 20 minutos al horno fuerte.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "35 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 4,
+     "nombre": "pimientos rojos limpios"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "tomates cherry"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo picados finos"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla roja picada fina"
+    },
+    {
+     "cant": 1,
+     "ud": "manojo",
+     "nombre": "albahaca tierna y desmenuzada"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "mozzarella en dados"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "parmesano rallado"
+    },
+    {
+     "nombre": "pimienta negra a discreción"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Horno",
+     "texto": "Precalienta el horno a 220 °C. Vierte 2 cucharadas de aceite en una fuente refractaria y métela en el horno.",
+     "seg": 600
+    },
+    {
+     "titulo": "Mezcla",
+     "texto": "Mezcla todos los ingredientes (excepto los pimientos) en un cuenco con 1 cucharada de aceite."
+    },
+    {
+     "titulo": "Rellenar",
+     "texto": "Corta la tapa de los pimientos, límpialos, rellénalos con la mezcla y tápalos con sus cabezas."
+    },
+    {
+     "titulo": "Hornear",
+     "texto": "Colócalos en la fuente caliente y hornea 20 minutos. Sirve inmediatamente.",
+     "seg": 1200
+    }
+   ],
+   "notas": [
+    "De mi tarjeta escrita a mano."
+   ],
+   "maridaje": {
+    "tipo": "Rosado",
+    "vino": "Rosado de Navarra",
+    "porque": "Tomate, queso y albahaca.",
+    "alt": "Blanco joven"
+   },
+   "kcal": 290,
+   "prot": 14,
+   "grupos": [
     "verdura"
    ],
    "tipo": "plato",
