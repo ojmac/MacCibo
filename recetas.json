@@ -12207,7 +12207,8 @@
    ],
    "notas": [
     "Receta de la abuela Emiliana, de su cuaderno.",
-    "Las cantidades no venían: son mías."
+    "Las cantidades no venían: son mías.",
+    "En otra página del cuaderno la abuela los adoba con ajos muy menuditos, pimienta y sal (sin perejil)."
    ],
    "maridaje": {
     "tipo": "Tinto",
@@ -12625,6 +12626,1208 @@
     "verdura"
    ],
    "tipo": "guarnicion",
+   "especial": true
+  },
+  {
+   "id": "huevos-flamenca-abuela",
+   "apodo": "Huevos con volantes",
+   "titulo": "Huevos a la flamenca de la abuela Emiliana",
+   "categoria": "Huevos y tortillas",
+   "descripcion": "Receta de la abuela Emiliana: huevos cuajados al horno en cazuelitas sobre un sofrito de cebolla, jamón, tomate, guisantes, judías verdes y chorizo.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "nombre": "perejil"
+    },
+    {
+     "cant": 80,
+     "ud": "g",
+     "nombre": "jamón muy picadito"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "tomate frito"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "guisantes"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "judías verdes"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "chorizo"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofrito",
+     "texto": "Rehoga una cebolla, ajos y perejil. Añade el jamón muy picadito y cuatro cucharadas de tomate frito.",
+     "seg": 480
+    },
+    {
+     "titulo": "Verduras",
+     "texto": "Pon los guisantes, las judías verdes y el chorizo (reserva unas lonchitas para decorar). Sazona con sal y pimienta y deja a fuego lento hasta que todo esté bien cocido.",
+     "seg": 900
+    },
+    {
+     "titulo": "Cazuelitas",
+     "texto": "Reparte en platitos individuales, pon un huevo en el centro y decora con chorizo en lonchitas."
+    },
+    {
+     "titulo": "Horno",
+     "texto": "Mete en el horno (200 °C, añadido) hasta que los huevos estén cuajados.",
+     "seg": 480
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Las cantidades que no venían son mías."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de Ribera",
+    "porque": "Para el chorizo y el tomate.",
+    "alt": "Manzanilla"
+   },
+   "kcal": 360,
+   "prot": 18,
+   "grupos": [
+    "huevo",
+    "verdura",
+    "carne"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "huevos-rellenos-bonito-abuela",
+   "apodo": "Huevos con nevada",
+   "titulo": "Huevos rellenos de bonito de la abuela Emiliana",
+   "categoria": "Fríos y entrantes",
+   "descripcion": "Receta de la abuela Emiliana: huevos duros rellenos de aceitunas, bonito y tomate frito, boca abajo, cubiertos de mayonesa y con la yema tamizada por encima como si nevara.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 8,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 10,
+     "nombre": "aceitunas picadas"
+    },
+    {
+     "cant": 1,
+     "nombre": "lata de bonito"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "tomate frito"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "mayonesa"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cocer",
+     "texto": "Cuece los huevos, pélalos y pártelos por la mitad.",
+     "seg": 600
+    },
+    {
+     "titulo": "Relleno",
+     "texto": "Aparte, pica aceitunas y bonito y mézclalos con tomate frito (y parte de las yemas). Rellena los huevos."
+    },
+    {
+     "titulo": "Montar",
+     "texto": "Ponlos boca abajo en una fuente y cúbrelos de mayonesa."
+    },
+    {
+     "titulo": "Nevada",
+     "texto": "Pasa las yemas sobrantes por un tamiz por encima, dando la sensación de nieve."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "El nombre de la receta no se lee bien («Huevos al…»).",
+    "Las cantidades que no venían son mías."
+   ],
+   "maridaje": {
+    "tipo": "Espumoso",
+    "vino": "Cava brut",
+    "porque": "Clásico de aperitivo.",
+    "alt": "Fino"
+   },
+   "kcal": 490,
+   "prot": 19,
+   "grupos": [
+    "huevo",
+    "pescado"
+   ],
+   "tipo": "entrante",
+   "porcion": "4 mitades",
+   "especial": true
+  },
+  {
+   "id": "vendimiador-abuela",
+   "apodo": "Para mojar en la vendimia",
+   "titulo": "Vendimiador de la abuela Emiliana",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Receta de la abuela Emiliana: pimiento y tomate fritos como para pisto, con un poco de agua y un majado de ajo y comino. Para mojar pan.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "35 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 2,
+     "nombre": "pimientos"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "tomates"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "cominos (unos pocos)"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "agua (un poquito)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Pimiento",
+     "texto": "En una sartén con aceite caliente, echa el pimiento picado como para pisto.",
+     "seg": 600
+    },
+    {
+     "titulo": "Tomate",
+     "texto": "Cuando esté frito, pon el tomate también picado como para pisto y fríe todo bien picadito.",
+     "seg": 900
+    },
+    {
+     "titulo": "Majado",
+     "texto": "Añade un poquito de agua y, cuando hierva, machaca ajos y unos cominos, échalos y que hierva un poquito.",
+     "seg": 180
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Las cantidades que no venían son mías.",
+    "Con pan para mojar, o con un huevo frito encima."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven del año",
+    "porque": "De vendimia, claro.",
+    "alt": "Rosado"
+   },
+   "kcal": 130,
+   "prot": 2,
+   "grupos": [
+    "verdura"
+   ],
+   "tipo": "entrante",
+   "especial": true
+  },
+  {
+   "id": "tarta-frutas-abuela",
+   "apodo": "Tarta de lo que haya en el frutero",
+   "titulo": "Tarta de frutas de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: base de masa de mantequilla cubierta de fruta muy picada o mermelada, 20 minutos al horno.",
+   "raciones": 8,
+   "unidad": "raciones",
+   "tiempo": "45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "harina"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "mantequilla (o un poco menos)"
+    },
+    {
+     "cant": 125,
+     "ud": "g",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 1,
+     "nombre": "huevo batido"
+    },
+    {
+     "nombre": "mantequilla para la tartera"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "frutas partidas muy menuditas o mermelada"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Masa",
+     "texto": "Forma una masa con la harina, la mantequilla, el azúcar y el huevo batido."
+    },
+    {
+     "titulo": "Extender",
+     "texto": "Extiéndela dejándola de un centímetro de grosor o algo menos y colócala en una tartera engrasada con mantequilla."
+    },
+    {
+     "titulo": "Fruta",
+     "texto": "Cúbrela con una capa de frutas partidas muy menuditas o, si se quiere, mermelada."
+    },
+    {
+     "titulo": "Horno",
+     "texto": "Métela en el horno (180 °C, añadido) unos veinte minutos.",
+     "seg": 1200
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Se puede hacer con una sola fruta en vez de varias, según los gustos.",
+    "Con la masa 30 minutos en la nevera antes de estirarla, se trabaja mejor."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Moscatel",
+    "porque": "Fruta y mantequilla.",
+    "alt": "Té"
+   },
+   "kcal": 460,
+   "prot": 4,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
+  },
+  {
+   "id": "flan-fresa-abuela",
+   "apodo": "Flan con rubor",
+   "titulo": "Flan de fresa de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: flan de yemas, azúcar y canela con el jugo de medio kilo de fresas, al baño maría.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "1 h + enfriar",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "fresas"
+    },
+    {
+     "cant": 6,
+     "nombre": "yemas de huevo"
+    },
+    {
+     "cant": 6,
+     "ud": "cda",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "canela (algo)"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "azúcar para el caramelo"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Jugo",
+     "texto": "Exprime con un paño limpio el medio kilo de fresas para sacarles bien el jugo."
+    },
+    {
+     "titulo": "Batir",
+     "texto": "Bate las seis yemas con las seis cucharadas de azúcar y algo de canela, añadiendo el jugo de fresas."
+    },
+    {
+     "titulo": "Flanera",
+     "texto": "Echa la mezcla en una flanera untada de caramelo hecho con azúcar quemado.",
+     "seg": 300
+    },
+    {
+     "titulo": "Horno",
+     "texto": "Mételo en el horno al baño maría (170 °C, unos 45 minutos; añadido) hasta que esté en su punto.",
+     "seg": 2700
+    },
+    {
+     "titulo": "Desmoldar",
+     "texto": "Conviene quitarlo del molde cuando ya esté del todo frío.",
+     "seg": 7200
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Más fácil: tritura las fresas y cuélalas en vez de exprimirlas con el paño."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Moscatel",
+    "porque": "Fresa y caramelo.",
+    "alt": "Cava semiseco"
+   },
+   "kcal": 170,
+   "prot": 3,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
+  },
+  {
+   "id": "espuma-pera-abuela",
+   "apodo": "Pera en las nubes",
+   "titulo": "Espuma de pera de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: compota de pera colada y aligerada con clara a punto de nieve, unos minutos al horno.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "pera en trocitos"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "agua"
+    },
+    {
+     "cant": 65,
+     "ud": "g",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 1,
+     "nombre": "clara de huevo"
+    },
+    {
+     "nombre": "mantequilla para el molde"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Mermelada",
+     "texto": "Haz una mermelada con la pera en trocitos, el agua y el azúcar.",
+     "seg": 900
+    },
+    {
+     "titulo": "Colar",
+     "texto": "Cuando esté bien cocido, cuélalo exprimiendo bien la pulpa, que luego se mezcla otra vez con el jugo."
+    },
+    {
+     "titulo": "Clara",
+     "texto": "Añade una clara de huevo a punto de nieve, mezclándolo bien."
+    },
+    {
+     "titulo": "Horno",
+     "texto": "Échalo todo en un molde ligeramente engrasado y mételo en el horno (180 °C, añadido) unos minutos.",
+     "seg": 600
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Sírvelo nada más sacarlo, que baja."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Moscatel",
+    "porque": "Fruta y dulzor suave.",
+    "alt": "Sidra"
+   },
+   "kcal": 170,
+   "prot": 2,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
+  },
+  {
+   "id": "souffle-manzana-abuela",
+   "apodo": "El soufflé que no espera",
+   "titulo": "Soufflé de manzana de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: pulpa de manzana cocida con azúcar, triturada, con clara a punto de nieve y unos minutos de horno.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "pulpa de manzana"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 1,
+     "nombre": "clara de huevo"
+    },
+    {
+     "nombre": "mantequilla para el molde"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cocer",
+     "texto": "Cuece la pulpa de manzana con el azúcar unos quince minutos.",
+     "seg": 900
+    },
+    {
+     "titulo": "Triturar",
+     "texto": "Pásala por la túrmix y añade una clara de huevo a punto de nieve."
+    },
+    {
+     "titulo": "Horno",
+     "texto": "Échalo en un molde de soufflé engrasado y mételo en el horno (190 °C, añadido) unos ocho o diez minutos.",
+     "seg": 540
+    },
+    {
+     "titulo": "Servir",
+     "texto": "En cuanto se saca del horno hay que tomarlo."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Sidra natural",
+    "porque": "Manzana con manzana.",
+    "alt": "Moscatel"
+   },
+   "kcal": 135,
+   "prot": 2,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
+  },
+  {
+   "id": "copa-frutas-abuela",
+   "apodo": "Copa de lucirse",
+   "titulo": "Copa de frutas de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: capas de fruta picada en copas de cristal, cada una con azúcar y vino dulce, canela al final y a la nevera. Para cuando hay invitados.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "20 min + nevera",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "manzana"
+    },
+    {
+     "cant": 1,
+     "nombre": "melocotón"
+    },
+    {
+     "cant": 1,
+     "nombre": "plátano"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "melón o piña (la fruta que se prefiera)"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino dulce (o simplemente vino blanco)"
+    },
+    {
+     "nombre": "canela"
+    },
+    {
+     "nombre": "zumo de naranja o almíbar (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Manzana",
+     "texto": "En copas de cristal individuales, pon una capa de manzana muy picadita, espolvoréala de azúcar y rocíala de vino dulce o simplemente vino blanco."
+    },
+    {
+     "titulo": "Más capas",
+     "texto": "Encima, otra capa de melocotón picadito con la misma operación; después una de plátano haciendo lo mismo, y por último la fruta que se prefiera (melón, piña…)."
+    },
+    {
+     "titulo": "Canela",
+     "texto": "Al final espolvorea con canela y un poco más de vino."
+    },
+    {
+     "titulo": "Nevera",
+     "texto": "Déjalo en el frigorífico hasta la hora de comer.",
+     "seg": 3600
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "En vez de vino se puede echar zumo de naranja o almíbar."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "El mismo vino dulce",
+    "porque": "Repite el de las capas.",
+    "alt": "Cava semiseco"
+   },
+   "kcal": 180,
+   "prot": 2,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
+  },
+  {
+   "id": "manzanas-miel-abuela",
+   "apodo": "Manzanas de la abuela",
+   "titulo": "Manzanas asadas con miel de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: manzanas asadas con el hueco relleno de miel y miel disuelta en vino o agua en el fondo.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "manzanas medianas"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "miel (bastante)"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino o agua"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar",
+     "texto": "Coloca las manzanas en una fuente de horno, haciéndoles un hueco (quitando el corazón) y poniendo en él bastante miel."
+    },
+    {
+     "titulo": "Fondo",
+     "texto": "En el fondo de la fuente pon también miel disuelta en un poco de vino o agua."
+    },
+    {
+     "titulo": "Asar",
+     "texto": "Mételas en el horno (180 °C, añadido) hasta que estén asadas.",
+     "seg": 2700
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Moscatel",
+    "porque": "Clásico con manzana asada.",
+    "alt": "Sidra dulce"
+   },
+   "kcal": 165,
+   "prot": 1,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
+  },
+  {
+   "id": "compota-ciruelas-abuela",
+   "apodo": "Ciruelas con licor",
+   "titulo": "Compota de ciruelas pasas de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: ciruelas pasas remojadas y cocidas en su agua con azúcar y vainilla, con un chorrito de marrasquino o kirsch.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min + 12 h de remojo",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "ciruelas pasas (un cuarto de kilo)"
+    },
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "agua"
+    },
+    {
+     "cant": 80,
+     "ud": "g",
+     "nombre": "azúcar"
+    },
+    {
+     "nombre": "vainilla (algo)"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "licor marrasquino o kirsch (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Remojo",
+     "texto": "Lava bien las ciruelas y déjalas en remojo unas doce horas con el medio litro de agua."
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Ponlas en una cacerola con el agua del remojo y déjalas cocer a fuego lento como una hora.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Azúcar",
+     "texto": "Cuando lleven cociendo veinte minutos, añade los 80 g de azúcar y algo de vainilla, y sigue cociendo.",
+     "seg": 2400
+    },
+    {
+     "titulo": "Licor",
+     "texto": "Cuando terminen de cocer puedes agregar una copa de licor marrasquino o kirsch."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Pedro Ximénez",
+    "porque": "Pasa con pasa.",
+    "alt": "Café"
+   },
+   "kcal": 250,
+   "prot": 2,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
+  },
+  {
+   "id": "compota-platanos-abuela",
+   "apodo": "Plátanos al baño",
+   "titulo": "Compota de plátanos de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: plátanos en rodajas cocidos con agua y azúcar, servidos con su jugo y zumo de naranja, con pasas si se quiere.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "20 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "plátanos"
+    },
+    {
+     "cant": 60,
+     "ud": "g",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 300,
+     "ud": "ml",
+     "nombre": "agua hirviendo"
+    },
+    {
+     "cant": 2,
+     "nombre": "naranjas (su zumo)"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "pasas (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cocer",
+     "texto": "Parte los plátanos en rodajas y ponlos a cocer con agua hirviendo y azúcar (y las pasas, si las pones).",
+     "seg": 300
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Después de cocidos, sácalos del fuego y déjalos reposar en una compotera con su jugo de cocerlos, junto con el zumo de una naranja o dos."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Moscatel",
+    "porque": "Fruta madura.",
+    "alt": "Té"
+   },
+   "kcal": 185,
+   "prot": 2,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
+  },
+  {
+   "id": "mermelada-platano-abuela",
+   "apodo": "Mermelada de aprovechar",
+   "titulo": "Mermelada de plátano de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: plátanos maduros cocidos a fuego lento con agua y azúcar, pasados por el pasapurés, con canela o vainilla.",
+   "raciones": 16,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "plátanos maduros pequeños"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "azúcar (75 g por cada 2 plátanos)"
+    },
+    {
+     "nombre": "agua, la que los cubra"
+    },
+    {
+     "nombre": "canela o vainilla (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar",
+     "texto": "Escoge plátanos maduros, quítales la parte negra central y corta lo demás en trozos pequeños."
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Ponlos en una cacerola con agua que los cubra y bastante azúcar (75 g por cada dos plátanos pequeños). Déjalos cocer a fuego lento una hora o más.",
+     "seg": 3600
+    },
+    {
+     "titulo": "Pasar",
+     "texto": "Después de cocido, pásalo por el pasapurés dejándolo bien molido. Puedes añadir algo de canela o vainilla."
+    },
+    {
+     "titulo": "Enfriar",
+     "texto": "Ponlo en un recipiente de cristal para que se enfríe."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Dura una semana en la nevera."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "—",
+    "porque": "Para el desayuno o la tostada.",
+    "alt": "Té"
+   },
+   "kcal": 60,
+   "prot": 1,
+   "grupos": [],
+   "tipo": "postre",
+   "porcion": "2 cucharadas",
+   "especial": true
+  },
+  {
+   "id": "bizcocho-nata-abuela",
+   "apodo": "El bizcocho de la nata de la leche",
+   "titulo": "Bizcocho de nata (dulce de leche) de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: bizcocho hecho con la nata de la leche, la misma cantidad de azúcar y el doble de harina, huevos, levadura, limón y coñac.",
+   "raciones": 10,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "nata (la de la leche hervida)"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "azúcar (lo mismo que de nata)"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "harina (el doble que de nata)"
+    },
+    {
+     "cant": 3,
+     "nombre": "huevos enteros"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "levadura en polvo"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón (su ralladura)"
+    },
+    {
+     "cant": 50,
+     "ud": "ml",
+     "nombre": "coñac (media copa)"
+    },
+    {
+     "nombre": "mantequilla para el molde"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Mezclar",
+     "texto": "Junta la nata con la misma cantidad de azúcar y el doble de harina, dos o tres huevos enteros, una cucharadita de levadura en polvo, ralladura de limón y media copa de coñac. Mezcla bien todo."
+    },
+    {
+     "titulo": "Molde",
+     "texto": "Échalo en un molde untado de mantequilla."
+    },
+    {
+     "titulo": "Horno",
+     "texto": "Mételo al horno suave (170 °C, añadido) unos treinta y cinco minutos.",
+     "seg": 2100
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "En el cuaderno se llama «Dulce de leche (la nata)»: es la nata que se recoge al hervir la leche entera.",
+    "Con nata para montar de brik sale igual."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Moscatel",
+    "porque": "Bizcocho de casa.",
+    "alt": "Café con leche"
+   },
+   "kcal": 325,
+   "prot": 6,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
+  },
+  {
+   "id": "pescadilla-cacerola-abuela",
+   "apodo": "Pescadilla en su jugo",
+   "titulo": "Pescadilla en cacerola con patatas de la abuela Emiliana",
+   "categoria": "Pescados",
+   "descripcion": "Receta de la abuela Emiliana: capas de patata y pescadilla en cacerola con laurel, ajo, cebolla, pimienta, aceite crudo, limón y un poco de agua, a fuego lento.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "pescadilla en rajas"
+    },
+    {
+     "cant": 600,
+     "ud": "g",
+     "nombre": "patatas en rajas"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo picados"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla muy menudita"
+    },
+    {
+     "cant": 6,
+     "nombre": "granos de pimienta"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva crudo"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón (su zumo)"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "agua (una poquita)"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Capas",
+     "texto": "En una cacerola pon unas rajas de patatas y otras de pescadilla, una hoja de laurel, ajos picados, cebolla muy menudita y unas pimientas; así, en tandas. Sala."
+    },
+    {
+     "titulo": "Aliño",
+     "texto": "Añade aceite crudo, zumo de limón y una poquita de agua."
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Ponlo a fuego lento hasta que estén cocidas las patatas y la pescadilla.",
+     "seg": 1800
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "En el cuaderno se llama «Salsa de pescadilla».",
+    "Las cantidades que no venían son mías."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño",
+    "porque": "Limón y pescado blanco.",
+    "alt": "Verdejo"
+   },
+   "kcal": 320,
+   "prot": 28,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "confitura-fresa-abuela",
+   "apodo": "Fresas para todo el año",
+   "titulo": "Confitura de fresa o fresón de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: fresas pasadas por el colador y cocidas con el mismo peso de azúcar, espumando, unos 45 minutos.",
+   "raciones": 100,
+   "unidad": "raciones",
+   "tiempo": "1 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 2,
+     "ud": "kg",
+     "nombre": "fresas o fresones"
+    },
+    {
+     "cant": 2,
+     "ud": "kg",
+     "nombre": "azúcar"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Pulpa",
+     "texto": "Pasa los dos kilos de fresas por un colador."
+    },
+    {
+     "titulo": "Azúcar",
+     "texto": "A la pulpa agrégale los dos kilos de azúcar, ponlo al fuego y muévelo continuamente."
+    },
+    {
+     "titulo": "Espumar",
+     "texto": "Cuando haga espuma, quítala con la espumadera."
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Deja cocer unos cuarenta y cinco minutos.",
+     "seg": 2700
+    },
+    {
+     "titulo": "Enfriar",
+     "texto": "Después deja que se enfríe en un recipiente de cristal."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Salen unos 3 kg. En tarros esterilizados y cerrados en caliente aguanta meses."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "—",
+    "porque": "Para tostadas, yogur o la tarta de frutas.",
+    "alt": "—"
+   },
+   "kcal": 85,
+   "prot": 0,
+   "grupos": [],
+   "tipo": "postre",
+   "porcion": "1 cucharada colmada (30 g)",
+   "especial": true
+  },
+  {
+   "id": "carne-cacerola-abuela",
+   "apodo": "Carne de las de antes",
+   "titulo": "Carne en la cacerola de la abuela Emiliana",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Receta de la abuela Emiliana: carne guisada con ajo, tomate, perejil y cebolla picados, vino blanco, pimienta y laurel, con patatas.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "carne de ternera para guisar"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva crudo"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates"
+    },
+    {
+     "nombre": "perejil"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino blanco"
+    },
+    {
+     "cant": 6,
+     "nombre": "granos de pimienta"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "nombre": "agua, la que la cubra"
+    },
+    {
+     "cant": 600,
+     "ud": "g",
+     "nombre": "patatas"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Al fuego",
+     "texto": "Pon la carne con aceite crudo, ajos, tomates, perejil y cebolla, todo picado. Rehoga un poquito.",
+     "seg": 600
+    },
+    {
+     "titulo": "Vino",
+     "texto": "Ponle vino blanco, unas pimientas y laurel. Echa el agua."
+    },
+    {
+     "titulo": "Guisar",
+     "texto": "Cuando hierva, aparta a fuego lento y deja hasta que la carne esté tierna (añadido: 1 h - 1 h 15 min).",
+     "seg": 4200
+    },
+    {
+     "titulo": "Patatas",
+     "texto": "Ponle patatas, al vapor o fritas.",
+     "seg": 1200
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "El final de la página se lee a medias: «se le ponen patatas al vapor (fritas)».",
+    "Las cantidades que no venían son mías."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Rioja crianza",
+    "porque": "Guiso de carne de siempre.",
+    "alt": "Ribera joven"
+   },
+   "kcal": 625,
+   "prot": 46,
+   "grupos": [
+    "carne"
+   ],
+   "tipo": "plato",
    "especial": true
   }
  ]
