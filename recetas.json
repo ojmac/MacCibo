@@ -8629,15 +8629,19 @@
    "apodo": "Diálogo de besugos",
    "titulo": "Besugo al horno de la abuela Emiliana",
    "categoria": "Pescados",
-   "descripcion": "Receta de la abuela Emiliana: besugo con rodajas de limón en los cortes, sobre cama de cebolla con laurel y perejil, al horno.",
+   "descripcion": "Receta de la abuela Emiliana: besugo con rodajas de limón en los cortes, sobre patatas y cebolla con laurel y perejil, al horno.",
    "raciones": 4,
    "unidad": "raciones",
-   "tiempo": "40 min",
+   "tiempo": "50 min",
    "foto": null,
    "ingredientes": [
     {
      "cant": 1,
      "nombre": "besugo grande (1,2-1,5 kg), limpio"
+    },
+    {
+     "cant": 3,
+     "nombre": "patatas medianas en rodajas"
     },
     {
      "cant": 1,
@@ -8682,7 +8686,7 @@
     },
     {
      "titulo": "A la besuguera",
-     "texto": "Colócalo en una besuguera echando alrededor la cebolla en rodajas finas, laurel, perejil picado y pimienta (y sal). Rocía con aceite."
+     "texto": "Pon en la besuguera unas rodajas de patata y coloca el besugo encima (así lo recomienda la abuela), echando alrededor la cebolla en rodajas finas, laurel, perejil picado y pimienta (y sal). Rocía con aceite."
     },
     {
      "titulo": "Al horno",
@@ -8692,7 +8696,8 @@
    ],
    "notas": [
     "Receta de la abuela Emiliana, de su cuaderno. El nombre original parece «Besugo estilo del ...» y no se lee bien; dime cómo lo llamaba ella y lo cambio.",
-    "Tampoco se lee bien lo que se rocía junto al aceite: lo lógico es un chorrito de vino blanco."
+    "Tampoco se lee bien lo que se rocía junto al aceite: lo lógico es un chorrito de vino blanco.",
+    "Las patatas en rodajas finas (medio centímetro) para que se hagan a la vez que el besugo; si son gruesas, hornéalas 15 minutos antes de poner el pescado."
    ],
    "maridaje": {
     "tipo": "Blanco",
@@ -8700,10 +8705,104 @@
     "porque": "Fresco y cítrico, como el limón del besugo.",
     "alt": "Txakoli"
    },
-   "kcal": 300,
-   "prot": 35,
+   "kcal": 400,
+   "prot": 37,
    "grupos": [
     "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "truchas-montanesa",
+   "apodo": "Truchas en piragua",
+   "titulo": "Truchas a la montañesa de la abuela Emiliana",
+   "categoria": "Pescados",
+   "descripcion": "Receta de la abuela Emiliana: truchas enharinadas y doradas en mantequilla, cada una sobre media berenjena frita, con champiñones salteados alrededor y un golpe de horno.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "truchas limpias (cantidades puestas por mí)"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón (su zumo)"
+    },
+    {
+     "cant": 2,
+     "nombre": "berenjenas"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "champiñones"
+    },
+    {
+     "cant": 60,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "nombre": "harina para enharinar"
+    },
+    {
+     "nombre": "aceite de oliva para freír las berenjenas"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "jamón en trocitos (opcional)"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sazonar las truchas",
+     "texto": "Después de limpias, sazona las truchas con sal y zumo de limón y déjalas unos minutos.",
+     "seg": 300
+    },
+    {
+     "titulo": "Freír las truchas",
+     "texto": "Pásalas por harina y fríelas en mantequilla de forma que queden doradas por ambos lados.",
+     "seg": 360
+    },
+    {
+     "titulo": "Champiñones",
+     "texto": "Aparte, limpia los champiñones, pártelos en rodajas y saltéalos con mantequilla, sazonando con sal. Si quieres, añade trocitos de jamón y rehógalos junto.",
+     "seg": 300
+    },
+    {
+     "titulo": "Berenjenas",
+     "texto": "Parte las berenjenas por la mitad a lo largo y vacíalas un poco. Pásalas por harina y fríelas.",
+     "seg": 360
+    },
+    {
+     "titulo": "Montar y hornear",
+     "texto": "Coloca encima de cada media berenjena una trucha, ponlas en una fuente de horno con el champiñón alrededor y unas bolitas de mantequilla. Al horno unos minutos (180 °C, unos 10 minutos; añadido).",
+     "seg": 600
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno. Las cantidades y la temperatura del horno no venían.",
+    "La pulpa que sacas de las berenjenas puedes saltearla con los champiñones."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello (Valdeorras)",
+    "porque": "Con cuerpo para la mantequilla y fresco para la trucha.",
+    "alt": "Verdejo de Rueda"
+   },
+   "kcal": 530,
+   "prot": 36,
+   "grupos": [
+    "pescado",
+    "verdura"
    ],
    "tipo": "plato",
    "especial": true
