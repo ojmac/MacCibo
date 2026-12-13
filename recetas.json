@@ -11,7 +11,8 @@
   "Verduras y guarniciones",
   "Fríos y entrantes",
   "Salsas y bases",
-  "Curados"
+  "Curados",
+  "Postres"
  ],
  "recetas": [
   {
@@ -9054,6 +9055,204 @@
     "huevo"
    ],
    "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "pastel-bimbollo",
+   "apodo": "La torre de bimbollos",
+   "titulo": "Pastel de bimbollo de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: capas de bimbollo mojado en almíbar con licor, alternando natillas, chocolate y nata. De nevera, sin horno.",
+   "raciones": 8,
+   "unidad": "raciones",
+   "tiempo": "40 min + nevera",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 6,
+     "nombre": "bimbollos (cantidades puestas por mí)"
+    },
+    {
+     "seccion": "Almíbar"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "agua"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "licor (coñac, ron o el que tengas)"
+    },
+    {
+     "seccion": "Capas"
+    },
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "natillas"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "chocolate fundido (o chocolate a la taza espeso)"
+    },
+    {
+     "cant": 250,
+     "ud": "ml",
+     "nombre": "nata montada"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Primera capa de pan",
+     "texto": "Parte los bimbollos en dos o tres trozos (a lo largo, en láminas) y pon una capa en el fondo de una fuente."
+    },
+    {
+     "titulo": "Almíbar",
+     "texto": "Haz una especie de almíbar con agua y azúcar al fuego y ponle un poquito de licor.",
+     "seg": 300
+    },
+    {
+     "titulo": "Natillas",
+     "texto": "Riega el bimbollo con el almíbar y ponle una capa de natillas, y otra de pan."
+    },
+    {
+     "titulo": "Chocolate",
+     "texto": "Riega otra vez el pan con el almíbar y ponle una capa de chocolate, y otra de pan."
+    },
+    {
+     "titulo": "Nata",
+     "texto": "Moja otra vez con el almíbar y pon una capa de nata. Y así sucesivamente hasta acabar."
+    },
+    {
+     "titulo": "Nevera",
+     "texto": "Mételo en el frigo. Mejor de un día para otro (tiempo añadido).",
+     "seg": 14400
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno. Las cantidades no venían.",
+    "El almíbar templado, no caliente, para que no se deshaga el bimbollo."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Moscatel de Málaga",
+    "porque": "Dulce y fresco, aguanta el chocolate y la nata.",
+    "alt": "Pedro Ximénez muy frío o un café"
+   },
+   "kcal": 475,
+   "prot": 8,
+   "grupos": [],
+   "tipo": "postre",
+   "porcion": "1 porción",
+   "especial": true
+  },
+  {
+   "id": "ensalada-fiesta",
+   "apodo": "El cóctel de los domingos",
+   "titulo": "Ensalada de fiesta de la abuela Emiliana",
+   "categoria": "Fríos y entrantes",
+   "descripcion": "Receta de la abuela Emiliana: copas de lechuga, manzana y gambas en salsa rosa con un chorrito de coñac, adornadas con gamba entera, naranja y caviar.",
+   "raciones": 6,
+   "unidad": "copas",
+   "tiempo": "25 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "lechuga"
+    },
+    {
+     "cant": 3,
+     "nombre": "manzanas"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "gambas"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "jerez (para cocer las gambas)"
+    },
+    {
+     "seccion": "Salsa"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "mayonesa (cantidades de la salsa puestas por mí)"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "ketchup"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "coñac (un chorrito)"
+    },
+    {
+     "seccion": "Adorno"
+    },
+    {
+     "cant": 1,
+     "nombre": "naranja en rodajas"
+    },
+    {
+     "cant": 1,
+     "nombre": "latita de caviar (sucedáneo / huevas de lumpo)"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Lechuga y manzana",
+     "texto": "Corta una lechuga muy fina y tres manzanas en cuadritos pequeños. Reserva."
+    },
+    {
+     "titulo": "Cocer las gambas",
+     "texto": "Aparte, cuece un cuarto de kilo de gambas en agua con sal y un poco de jerez. Pélalas y guarda las más bonitas para el adorno.",
+     "seg": 120
+    },
+    {
+     "titulo": "Mezclar",
+     "texto": "Corta el resto de las gambas en trozos pequeños y mezcla todo con mayonesa, ketchup y un chorrito de coñac."
+    },
+    {
+     "titulo": "Montar las copas",
+     "texto": "Llena las copas con esta mezcla y adórnalas con unas gambas enteras, rodajas de naranja y caviar."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "La manzana, cortada justo antes o rociada con unas gotas de limón para que no se oxide."
+   ],
+   "maridaje": {
+    "tipo": "Espumoso",
+    "vino": "Cava brut",
+    "porque": "Es de fiesta: las burbujas limpian la mayonesa.",
+    "alt": "Albariño"
+   },
+   "kcal": 270,
+   "prot": 6,
+   "grupos": [
+    "pescado",
+    "verdura"
+   ],
+   "tipo": "entrante",
+   "porcion": "1 copa",
    "especial": true
   }
  ]
