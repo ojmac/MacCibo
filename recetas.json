@@ -15026,6 +15026,282 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "cocido-rogeliano",
+   "apodo": "El cocido de Rogelio",
+   "titulo": "Cocido rogeliano",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "El cocido de Rogelio, un amigo de Miraflores: en olla exprés, con las verduras del caldo trituradas para hacer la sopa y huevo cocido picado por encima.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min + 12 h de remojo",
+   "foto": null,
+   "ingredientes": [
+    {
+     "seccion": "Carne"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "morcillo"
+    },
+    {
+     "cant": 3,
+     "nombre": "trozos de espinazo"
+    },
+    {
+     "cant": 3,
+     "nombre": "huesos (de jamón o de caña)"
+    },
+    {
+     "cant": 1,
+     "nombre": "trozo de tocino blanco"
+    },
+    {
+     "seccion": "Verduras del caldo"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla entera"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo sin pelar"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento rojo limpio"
+    },
+    {
+     "cant": 1,
+     "nombre": "tomate"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "raja de calabaza"
+    },
+    {
+     "seccion": "Verduras del cocido"
+    },
+    {
+     "cant": 0.25,
+     "nombre": "repollo"
+    },
+    {
+     "cant": 2,
+     "nombre": "zanahorias"
+    },
+    {
+     "cant": 4,
+     "nombre": "patatas"
+    },
+    {
+     "nombre": "nabo, apio y puerro (opcional)"
+    },
+    {
+     "seccion": "Garbanzos"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "garbanzos"
+    },
+    {
+     "seccion": "Aparte (opcional)"
+    },
+    {
+     "cant": 1,
+     "nombre": "chorizo"
+    },
+    {
+     "cant": 1,
+     "nombre": "morcilla"
+    },
+    {
+     "seccion": "Para la sopa"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos cocidos"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Remojo",
+     "texto": "La noche antes, pon los garbanzos en remojo con agua templada y un poco de sal."
+    },
+    {
+     "titulo": "A la olla",
+     "texto": "En la olla exprés: el morcillo, el espinazo, los huesos y el tocino, con la cebolla entera, los ajos sin pelar, el pimiento rojo limpio, el tomate y la raja de calabaza. Añade los garbanzos escurridos y cubre de agua."
+    },
+    {
+     "titulo": "Verduras",
+     "texto": "Si los pones, añade el nabo, el apio y el puerro. Las zanahorias, las patatas y el repollo, también ahora (o en una olla aparte si no caben)."
+    },
+    {
+     "titulo": "Olla exprés",
+     "texto": "Cierra y deja 45 minutos desde que sube la válvula.",
+     "seg": 2700
+    },
+    {
+     "titulo": "Chorizo y morcilla",
+     "texto": "Si los pones, cuécelos aparte para que no tiñan ni engrasen el caldo.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Triturar",
+     "texto": "Saca la calabaza, el pimiento, la cebolla, los ajos (pelados) y el tomate, tritúralos y échalos al caldo: es lo que le da cuerpo a la sopa."
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Primero la sopa, con huevo cocido picado por encima. Después los garbanzos, las verduras y la carne."
+    }
+   ],
+   "notas": [
+    "De Rogelio, un amigo de Miraflores. De su papelito: las cantidades que no venían son mías.",
+    "Para la sopa se pueden cocer unos fideos en el caldo antes de echar el huevo."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de Madrid (Sierra de Gredos)",
+    "porque": "Cocido de la sierra con vino de la sierra.",
+    "alt": "Ribera joven"
+   },
+   "kcal": 780,
+   "prot": 48,
+   "grupos": [
+    "legumbre",
+    "carne",
+    "cuchara",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "sopa-marisco-rogeliana",
+   "apodo": "La sopa de Rogelio",
+   "titulo": "Sopa de marisco rogeliana",
+   "categoria": "Pescados",
+   "descripcion": "La sopa de marisco de Rogelio, un amigo de Miraflores: caldo de las cáscaras tostadas de las gambas, sofrito de pimientos, chirlas que se abren en él y pimentón.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "gambas"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "chirlas"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pimiento rojo"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "nombre": "tomate"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "tomate frito"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "cant": 1,
+     "nombre": "Avecrem de pescado (opcional)"
+    },
+    {
+     "cant": 1.5,
+     "ud": "l",
+     "nombre": "agua"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Caldo",
+     "texto": "Pela las gambas y reserva las colas. Tuesta las cabezas y cáscaras en la olla con un poco de aceite, añade el agua y cuécelas.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "En otra cazuela, haz un sofrito con el pimiento verde y el rojo, la cebolla, el ajo y el tomate, todo picado.",
+     "seg": 900
+    },
+    {
+     "titulo": "Chirlas",
+     "texto": "Echa las chirlas sobre el sofrito y, cuando se abran, añade el pimentón (sin que se queme).",
+     "seg": 240
+    },
+    {
+     "titulo": "Tomate frito",
+     "texto": "Pon el tomate frito antes del caldo.",
+     "seg": 60
+    },
+    {
+     "titulo": "Agua",
+     "texto": "Cuela el caldo de las cáscaras sobre el sofrito. Si lo ves flojo, añade el Avecrem. Deja hervir unos minutos.",
+     "seg": 600
+    },
+    {
+     "titulo": "Gambas",
+     "texto": "Echa las colas de gamba al final, un par de minutos, y apaga.",
+     "seg": 120
+    }
+   ],
+   "notas": [
+    "De Rogelio, un amigo de Miraflores. Las cantidades que no venían en su papel son mías.",
+    "El Avecrem lo apuntó con interrogación: ponlo solo si el caldo se queda corto."
+   ],
+   "maridaje": {
+    "tipo": "Generoso",
+    "vino": "Manzanilla",
+    "porque": "Clásico con sopa de marisco (lo dice hasta el cuaderno de la abuela).",
+    "alt": "Albariño"
+   },
+   "kcal": 260,
+   "prot": 26,
+   "grupos": [
+    "pescado",
+    "cuchara"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
