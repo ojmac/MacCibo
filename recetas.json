@@ -9823,6 +9823,127 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "ensalada-templada-judias",
+   "apodo": "Alubias del Cantábrico",
+   "titulo": "Ensalada templada de judías con anchoas",
+   "categoria": "Legumbres",
+   "descripcion": "Del cuaderno: alubias blancas cocidas con verduras que luego se pasan por el pasapurés para ligarlas, aliñadas en caliente con vinagreta de cebolla y jerez, y con anchoas en salazón desaladas.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "3 h + 12 h de remojo",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 600,
+     "ud": "g",
+     "nombre": "judías blancas (alubias) secas"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "anchoas en salazón"
+    },
+    {
+     "nombre": "leche, la que cubra, para desalar"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas medianas"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates maduros"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "nombre": "unos granos de pimienta"
+    },
+    {
+     "nombre": "cebollino fresco"
+    },
+    {
+     "nombre": "perejil"
+    },
+    {
+     "seccion": "Vinagreta"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "aceite de oliva (un decilitro)"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "vinagre de Jerez"
+    },
+    {
+     "nombre": "sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Remojo y desalado",
+     "texto": "Pon las judías a remojo con agua unas 12 horas antes de prepararlas. En otro bol, desala las anchoas cubiertas de leche."
+    },
+    {
+     "titulo": "Al fuego",
+     "texto": "Cubre las judías con agua fría, con una cebolla entera y pelada, el pimiento lavado y sin semillas, un tomate lavado, los dientes de ajo aplastados, la hoja de laurel y los granos de pimienta. Acerca al fuego."
+    },
+    {
+     "titulo": "Asustar",
+     "texto": "Cuando rompa a hervir, córtalo con un chorro de agua fría. Cuando hierva de nuevo, baja el fuego."
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Deja cocer lentamente hasta que estén tiernas (unas dos horas y media, según la clase). Sazona con sal media hora antes de terminar la cocción.",
+     "seg": 9000
+    },
+    {
+     "titulo": "Ligar",
+     "texto": "Saca el tomate, el pimiento, la cebolla y los ajos y pásalos por el pasapurés con algo del caldo de las alubias. Escurre las judías del exceso de caldo, añade el puré y mantén el calor."
+    },
+    {
+     "titulo": "Vinagreta",
+     "texto": "Prepara una vinagreta con la otra cebolla muy picada (reservando unos aros para adornar), el aceite, el vinagre, la sal y la pimienta."
+    },
+    {
+     "titulo": "Montar y servir",
+     "texto": "Coloca las judías muy calientes en una ensaladera o en platos y riégalas con la vinagreta. Comprueba el punto de sal y adorna con aros finos de cebolla, dados del otro tomate pelado, cebollino, perejil picado y las anchoas desaladas bien escurridas. Sirve inmediatamente."
+    }
+   ],
+   "notas": [
+    "Del cuaderno.",
+    "Con alubias de bote ya cocidas: calienta las verduras con un poco de agua, pásalas por el pasapurés y júntalo con las alubias escurridas. Lista en 20 minutos.",
+    "Las anchoas en salazón, limpias de espinas y en lomos antes de desalarlas; con 1-2 horas en leche suele bastar."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Txakoli",
+    "porque": "Ácido y salino, como las anchoas; corta la vinagreta sin pelearse con ella.",
+    "alt": "Albariño"
+   },
+   "kcal": 590,
+   "prot": 33,
+   "grupos": [
+    "legumbre",
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
