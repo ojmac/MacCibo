@@ -2328,117 +2328,6 @@
    "especial": true
   },
   {
-   "id": "tartar-salmon",
-   "apodo": "Tartar oh là là",
-   "titulo": "Tartar de salmón del chef francés",
-   "categoria": "Pescados",
-   "descripcion": "Salmón a cuchillo con limón, ajo, jengibre, cebolleta, chalota, cilantro y eneldo, ligado con huevos de codorniz crudos. Reposa 30 minutos.",
-   "raciones": 4,
-   "unidad": "raciones",
-   "tiempo": "50 min",
-   "foto": null,
-   "ingredientes": [
-    {
-     "cant": 500,
-     "ud": "g",
-     "nombre": "salmón sin piel ni espinas (congelado antes al menos 5 días)"
-    },
-    {
-     "cant": 4,
-     "nombre": "huevos de codorniz muy frescos"
-    },
-    {
-     "cant": 1,
-     "ud": "cda",
-     "nombre": "aceite de oliva virgen extra"
-    },
-    {
-     "cant": 1,
-     "nombre": "limón (zumo)"
-    },
-    {
-     "cant": 1,
-     "nombre": "diente de ajo"
-    },
-    {
-     "cant": 15,
-     "ud": "g",
-     "nombre": "jengibre fresco (un trozo como una nuez)"
-    },
-    {
-     "cant": 2,
-     "nombre": "cebolletas"
-    },
-    {
-     "cant": 4,
-     "nombre": "chalotas"
-    },
-    {
-     "cant": 2,
-     "ud": "cda",
-     "nombre": "cilantro fresco picado (al gusto)"
-    },
-    {
-     "cant": 2,
-     "ud": "cda",
-     "nombre": "eneldo fresco picado (al gusto)"
-    },
-    {
-     "cant": 0.5,
-     "ud": "cdta",
-     "nombre": "sal fina"
-    }
-   ],
-   "pasos": [
-    {
-     "titulo": "Descongelar",
-     "texto": "La noche antes, pasa el salmón del congelador a la nevera para que se descongele despacio.",
-     "seg": 43200
-    },
-    {
-     "titulo": "Picar las verduras",
-     "texto": "Pica muy fino las chalotas y las cebolletas (la parte blanca y algo de la verde). Ralla el ajo y el jengibre. Pica el cilantro y el eneldo."
-    },
-    {
-     "titulo": "Cortar el salmón",
-     "texto": "Sécalo y córtalo a cuchillo en dados de unos 5 mm. No lo tritures. Guárdalo en la nevera en un bol de cristal."
-    },
-    {
-     "titulo": "Hacer el aliño",
-     "texto": "Mezcla el zumo del limón, el aceite, el ajo, el jengibre y la sal. Casca los huevos de codorniz con un cuchillo de sierra, añádelos enteros y bate hasta integrar."
-    },
-    {
-     "titulo": "Mezclar",
-     "texto": "Junta el salmón con las chalotas, la cebolleta y las hierbas. Añade el aliño y mezcla con suavidad."
-    },
-    {
-     "titulo": "Reposar en la nevera",
-     "texto": "Film pegado a la superficie y a la nevera. Antes de servir, remueve, prueba y ajusta la sal.",
-     "seg": 1800
-    }
-   ],
-   "notas": [
-    "El reposo con el limón lo deja algo más firme por fuera, como un ceviche suave. Si algún día lo quieres más crudo, guarda la mitad del zumo y échala al servir.",
-    "No lo dejes mucho más de una hora: se queda gomoso.",
-    "Huevos crudos: muy frescos y todo en frío hasta servir.",
-    "La víspera puedes dejar picadas las verduras y cortado el salmón, en recipientes separados.",
-    "Para el tartar, los trozos más irregulares del salmón; los más gruesos, para ahumar."
-   ],
-   "maridaje": {
-    "tipo": "Blanco",
-    "vino": "Chablis o un Albariño de Rías Baixas",
-    "porque": "Acidez y mineralidad que acompañan al limón y a la grasa del salmón sin tapar las hierbas.",
-    "alt": "Cava brut nature o champán."
-   },
-   "kcal": 330,
-   "prot": 27,
-   "grupos": [
-    "pescado"
-   ],
-   "tipo": "entrante",
-   "especial": true
-  },
-  {
    "id": "salmon-ahumado",
    "apodo": "Ahumado sin humo (magia negra)",
    "titulo": "Salmón ahumado casero",
@@ -15304,9 +15193,9 @@
    "especial": true
   },
   {
-   "id": "tartar-salmon-original",
-   "apodo": "El tartar del chef, tal cual",
-   "titulo": "Tartar de salmón con jengibre (la receta original del chef)",
+   "id": "tartar-salmon",
+   "apodo": "Tartar oh là là",
+   "titulo": "Tartar de salmón con jengibre del chef francés",
    "categoria": "Pescados",
    "descripcion": "La receta que nos escribió a mano el chef francés: salmón en cubitos macerado con aceite y limón, mezclado con un poco de cada cosa y emplatado en corona con una yema de codorniz en el centro.",
    "raciones": 4,
@@ -15398,7 +15287,7 @@
     }
    ],
    "notas": [
-    "La receta original del chef francés, de su puño y letra. Es la versión de la que salió el «Tartar oh là là».",
+    "La receta original del chef francés, de su puño y letra.",
     "El dibujo del plato: salmón en corona, yema en el centro y alrededor chalotas, jengibre, cebolla y alcaparras.",
     "Huevos crudos: muy frescos y todo en frío hasta servir."
    ],
