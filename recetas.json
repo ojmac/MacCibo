@@ -7745,6 +7745,119 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "sopa-marisco",
+   "apodo": "Sopa de sobre con pedigrí",
+   "titulo": "Sopa de marisco",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "La del cuaderno: caldo de rape o congrio con las cáscaras de las gambas, ligado con crema de langosta de sobre, y con almejas, gambas, mejillones y el pescado desmigado.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "almejas"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "gambas arroceras"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "mejillones"
+    },
+    {
+     "cant": 1,
+     "nombre": "hueso de rape o trozo de congrio"
+    },
+    {
+     "cant": 1,
+     "nombre": "sobre de crema de langosta"
+    },
+    {
+     "seccion": "Caldo"
+    },
+    {
+     "cant": 1.5,
+     "ud": "l",
+     "nombre": "agua (añadido)"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 1,
+     "nombre": "pastilla de Avecrem (de pescado o de pollo)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Limpiar el marisco",
+     "texto": "Limpia las almejas (mejor si las dejas 30 minutos en agua con sal para que suelten la arena). Pela las gambas y guarda las cáscaras y cabezas. Limpia bien los mejillones."
+    },
+    {
+     "titulo": "Hacer el caldo",
+     "texto": "En una olla, el agua con la cebolla en trozos, los ajos, el laurel y la pastilla. Añade el hueso de rape o el congrio y las cáscaras de las gambas. Cuando hierva, a fuego medio.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Colar y desmigar (completado)",
+     "texto": "Saca el pescado, quita piel y espinas y desmígalo. Cuela el caldo apretando bien las cabezas de las gambas, que es donde está el sabor. Deben quedar algo más de 1 litro."
+    },
+    {
+     "titulo": "Abrir los mejillones (completado)",
+     "texto": "En una cazuela tapada con un dedo de caldo, hasta que se abran. Sácalos de la concha y cuela ese jugo al caldo.",
+     "seg": 180
+    },
+    {
+     "titulo": "Ligar con el sobre (completado)",
+     "texto": "Disuelve el sobre de crema de langosta en un vaso de caldo frío, sin grumos, y échalo a la olla con el resto del caldo. Hierve removiendo el tiempo que diga el sobre (suelen ser unos 5 minutos). Prueba antes de salar: el sobre y la pastilla ya llevan sal.",
+     "seg": 300
+    },
+    {
+     "titulo": "Marisco (completado)",
+     "texto": "Echa las almejas y, cuando se abran, las gambas peladas, los mejillones y el pescado desmigado. Un minuto más, solo para que las gambas se pongan rosas, y apaga.",
+     "seg": 120
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Enseguida, bien caliente, para que las gambas no se pasen."
+    }
+   ],
+   "notas": [
+    "Receta del cuaderno. No venía el final: a partir de colar el caldo lo he completado con la forma clásica (pasos marcados).",
+    "Si la quieres más de restaurante, sofríe un poco de cebolla y tomate rallado y añádelo al caldo antes del sobre.",
+    "Ojo con la sal: entre la pastilla, el sobre y el marisco no suele hacer falta añadir."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello (Valdeorras)",
+    "porque": "Con cuerpo para la crema y fresco para el marisco.",
+    "alt": "Albariño o una manzanilla fría"
+   },
+   "kcal": 180,
+   "prot": 20,
+   "grupos": [
+    "pescado",
+    "cuchara"
+   ],
+   "tipo": "entrante",
+   "especial": true
   }
  ]
 }
