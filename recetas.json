@@ -15305,6 +15305,124 @@
    ],
    "tipo": "entrante",
    "especial": true
+  },
+  {
+   "id": "solomillo-capullin",
+   "apodo": "Solomillo Capullín",
+   "titulo": "Solomillo al horno con champiñones, ajo y almendras",
+   "categoria": "Carnes y salteados",
+   "descripcion": "El solomillo de las cenas grandes (10-12 personas): al horno fuerte con vapor, cubierto de champiñón, ajo laminado y almendra, pincelado con mantequilla. Con patata y cebolla al vapor.",
+   "raciones": 10,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "seccion": "Carne"
+    },
+    {
+     "cant": 2,
+     "nombre": "solomillos de ternera enteros, limpios (unos 1,2 kg cada uno)"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "cant": 60,
+     "ud": "g",
+     "nombre": "mantequilla para pincelar"
+    },
+    {
+     "seccion": "Por encima"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "champiñones laminados"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo laminados"
+    },
+    {
+     "cant": 80,
+     "ud": "g",
+     "nombre": "almendras picadas (un puñado)"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "seccion": "Guarnición"
+    },
+    {
+     "cant": 1.5,
+     "ud": "kg",
+     "nombre": "patatas"
+    },
+    {
+     "cant": 4,
+     "nombre": "cebollas"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Limpiar",
+     "texto": "Limpia los solomillos de grasa y telillas. Salpimienta."
+    },
+    {
+     "titulo": "Horno con vapor",
+     "texto": "Horno fuerte («todo al 7»: unos 220 °C). Pon debajo una bandeja con agua para que haga vapor y la carne no se seque.",
+     "seg": 600
+    },
+    {
+     "titulo": "Champiñón, ajo y almendra",
+     "texto": "Rehoga en una sartén el ajo laminado y la almendra picada y añade los champiñones (dos rehogados: primero ajo y almendra, luego el champiñón).",
+     "seg": 480
+    },
+    {
+     "titulo": "Al horno",
+     "texto": "Mete la carne. Échale por encima el champiñón con el ajo y la almendra y, de vez en cuando, rocíala con el agua de la bandeja del vapor.",
+     "seg": 900
+    },
+    {
+     "titulo": "Mantequilla",
+     "texto": "Cuando esté medio hecha, píntala con mantequilla con un pincel."
+    },
+    {
+     "titulo": "Punto",
+     "texto": "Termina: 30 minutos en total para dejarla poco hecha, 40 si la quieres más hecha («menos quemado 30/40 min»). Déjala reposar 10 minutos antes de cortar.",
+     "seg": 900
+    },
+    {
+     "titulo": "Guarnición",
+     "texto": "Mientras, cuece al vapor la patata y la cebolla. Escúrrelas bien, cuélalo todo y vuelve a meterlas al vapor un momento para servirlas calientes.",
+     "seg": 1500
+    }
+   ],
+   "notas": [
+    "De mis notas de las cenas grandes, apuntadas a toda prisa: lo que no se leía bien lo he completado yo (tipo de carne, cantidades y temperatura).",
+    "Faltan las salsas que lo acompañaban: están pendientes de recuperar."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Ribera del Duero reserva",
+    "porque": "Solomillo de fiesta.",
+    "alt": "Rioja reserva"
+   },
+   "kcal": 520,
+   "prot": 50,
+   "grupos": [
+    "carne",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
