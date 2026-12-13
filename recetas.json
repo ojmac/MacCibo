@@ -10524,6 +10524,122 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "rape-escalfado-marisco",
+   "apodo": "Rape con cortejo de marisco",
+   "titulo": "Rape (o mero) escalfado con salsa de marisco",
+   "categoria": "Pescados",
+   "descripcion": "Del cuaderno: rape escalfado en un caldo de verduras estofadas con brandy, vino blanco y estragón, servido con una salsa de ese caldo triturado con las gambas y el carabinero y ligado con nata.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "cocochete de rape (o mero)"
+    },
+    {
+     "cant": 8,
+     "nombre": "gambas"
+    },
+    {
+     "cant": 1,
+     "nombre": "carabinero (gordo)"
+    },
+    {
+     "cant": 5,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo (o 3 chalotas en vez de cebolla y ajo)"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro"
+    },
+    {
+     "cant": 1,
+     "nombre": "zanahoria"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "brandy"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino blanco (no venía la cantidad)"
+    },
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "agua (no venía la cantidad)"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "nata líquida (no venía la cantidad)"
+    },
+    {
+     "nombre": "sal, pimienta y estragón"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar",
+     "texto": "Lava el rape y sazónalo con sal y pimienta. Lava las gambas y el carabinero."
+    },
+    {
+     "titulo": "Estofar verduras",
+     "texto": "Pica la cebolla y el ajo (o las chalotas), el puerro y la zanahoria, y estófalos lentamente en el aceite con la cacerola tapada.",
+     "seg": 900
+    },
+    {
+     "titulo": "Aromatizar",
+     "texto": "Cuando estén tiernas, añade el brandy, el vino blanco, sal, pimienta y estragón."
+    },
+    {
+     "titulo": "Escalfar",
+     "texto": "Riega con el agua y, en el momento en que rompa a hervir, introduce el rape (y las gambas y el carabinero). Tapa y cuenta un minuto desde que el agua recobre la ebullición. Saca el pescado y reserva el caldo.",
+     "seg": 60
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Pela las gambas y vacía en el agua el contenido de las cabezas y los cuerpos. Pasa por la trituradora el agua de cocción con las gambas y las verduras, cuela por el chino y añade la nata líquida. Rectifica de sal."
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Sirve el rape con la salsa, espolvoreando estragón picado."
+    }
+   ],
+   "notas": [
+    "Del cuaderno.",
+    "El minuto de escalfado es para trozos medianos; si el rape es grueso, déjalo reposar 3-4 minutos más en el caldo caliente con el fuego apagado.",
+    "Guarda algunas gambas peladas enteras para adornar el plato."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello con lías (Valdeorras)",
+    "porque": "Cremoso para la nata y marino para el carabinero.",
+    "alt": "Albariño"
+   },
+   "kcal": 465,
+   "prot": 44,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
