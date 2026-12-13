@@ -16133,6 +16133,102 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "sopa-mallorquina",
+   "apodo": "La sopa de col de siempre",
+   "titulo": "Sopa mallorquina (de col con sobrasada)",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "La de casa, de toda la vida: sofrito de cebolla, pimiento y tomate, la col picadita rehogada hasta que se beba el aceite, agua con Avecrem y sobrasada.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "col"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento"
+    },
+    {
+     "cant": 1,
+     "nombre": "tomate grande"
+    },
+    {
+     "cant": 5,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 1.2,
+     "ud": "l",
+     "nombre": "agua"
+    },
+    {
+     "cant": 1,
+     "nombre": "pastilla de Avecrem"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "sobrasada (o chorizo picadito)"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cebolla",
+     "texto": "En una cazuela con aceite pon la cebolla picadita y póchala hasta que esté transparente.",
+     "seg": 480
+    },
+    {
+     "titulo": "Pimiento y tomate",
+     "texto": "Añade el pimiento picado y, cuando esté tierno, el tomate picado. Deja freír.",
+     "seg": 600
+    },
+    {
+     "titulo": "Col",
+     "texto": "Por último añade la col picadita y deja que se haga hasta que se beba todo el aceite.",
+     "seg": 600
+    },
+    {
+     "titulo": "Agua",
+     "texto": "Pon el agua y la pastilla de Avecrem y deja hervir hasta que la col esté tierna.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Sobrasada",
+     "texto": "Añade la sobrasada (o el chorizo picadito) al final, para que se deshaga en el caldo.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Nuestra, la hacemos en casa desde siempre.",
+    "La sopa mallorquina tradicional lleva rebanadas finas de pan moreno: la nuestra va sin pan."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto mallorquín (manto negro)",
+    "porque": "De allí, y aguanta la sobrasada.",
+    "alt": "Rosado"
+   },
+   "kcal": 240,
+   "prot": 8,
+   "grupos": [
+    "verdura",
+    "cuchara"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
