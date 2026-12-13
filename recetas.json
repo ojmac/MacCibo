@@ -15302,6 +15302,120 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "tartar-salmon-original",
+   "apodo": "El tartar del chef, tal cual",
+   "titulo": "Tartar de salmón con jengibre (la receta original del chef)",
+   "categoria": "Pescados",
+   "descripcion": "La receta que nos escribió a mano el chef francés: salmón en cubitos macerado con aceite y limón, mezclado con un poco de cada cosa y emplatado en corona con una yema de codorniz en el centro.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "filetes de salmón (congelado antes al menos 5 días)"
+    },
+    {
+     "cant": 2,
+     "nombre": "chalotas"
+    },
+    {
+     "cant": 1.5,
+     "ud": "cda",
+     "nombre": "alcaparras"
+    },
+    {
+     "cant": 0.5,
+     "ud": "manojo",
+     "nombre": "cebollino fresco (o media cebolleta con un poco de lo verde)"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "cant": 15,
+     "ud": "g",
+     "nombre": "jengibre fresco, un trozo como una nuez"
+    },
+    {
+     "cant": 4,
+     "nombre": "huevos de codorniz"
+    },
+    {
+     "nombre": "cilantro picado o del molinillo"
+    },
+    {
+     "cant": 0.25,
+     "ud": "manojo",
+     "nombre": "eneldo fresco"
+    },
+    {
+     "nombre": "pimienta molida"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "limón (su zumo)"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Picar",
+     "texto": "Pica muy fino las chalotas, las alcaparras, el cebollino, el ajo y el eneldo. Pela el jengibre y pícalo (la cantidad, «lo que te dé la gana»)."
+    },
+    {
+     "titulo": "Cortar el salmón",
+     "texto": "Quita espinas y piel del filete y córtalo en cubitos."
+    },
+    {
+     "titulo": "Macerar",
+     "texto": "Aliña el salmón con las 4 cucharadas de aceite, el zumo de medio limón, sal y pimienta, y déjalo macerar en la nevera de 20 a 30 minutos.",
+     "seg": 1500
+    },
+    {
+     "titulo": "Mezclar",
+     "texto": "Mezcla el salmón con un poco de cada ingrediente picado."
+    },
+    {
+     "titulo": "Emplatar",
+     "texto": "En el plato, una corona de salmón con un hueco en el centro. Pon en el centro la yema de un huevo de codorniz y alrededor, en montoncitos, lo que ha sobrado de chalota, jengibre, cebollino y alcaparras."
+    },
+    {
+     "titulo": "Aderezar",
+     "texto": "Termina con las especias: pimienta y cilantro del molinillo."
+    }
+   ],
+   "notas": [
+    "La receta original del chef francés, de su puño y letra. Es la versión de la que salió el «Tartar oh là là».",
+    "El dibujo del plato: salmón en corona, yema en el centro y alrededor chalotas, jengibre, cebolla y alcaparras.",
+    "Huevos crudos: muy frescos y todo en frío hasta servir."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Condrieu de René Rostaing",
+    "porque": "Es el vino que apuntó el propio chef en la comanda: viognier del Ródano, aromático, que aguanta el jengibre y las hierbas.",
+    "alt": "Un viognier español o un albariño con algo de crianza"
+   },
+   "kcal": 360,
+   "prot": 26,
+   "grupos": [
+    "pescado",
+    "huevo"
+   ],
+   "tipo": "entrante",
+   "especial": true
   }
  ]
 }
