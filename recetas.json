@@ -10440,6 +10440,90 @@
     "cereal"
    ],
    "tipo": "plato"
+  },
+  {
+   "id": "besugo-espalda",
+   "apodo": "El besugo que da la espalda",
+   "titulo": "Besugo a la espalda",
+   "categoria": "Pescados",
+   "descripcion": "Del cuaderno: besugos asados al horno fuerte, abiertos por la mitad y regados con un refrito de ajo laminado, guindilla y vinagre de vino.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "35 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 2,
+     "nombre": "besugos de 800 g"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "vinagre de vino"
+    },
+    {
+     "nombre": "unos aros de guindilla"
+    },
+    {
+     "cant": 8,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "seccion": "Opcional"
+    },
+    {
+     "nombre": "un puñado de chirlas muy frescas"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar",
+     "texto": "Escama y lava los besugos después de vaciados. Sazónalos con sal por dentro y por fuera y úntalos de aceite con un pincel. Horno a 250 °C.",
+     "seg": 600
+    },
+    {
+     "titulo": "Asar",
+     "texto": "Ásalos en el horno a 250 °C durante 15 minutos, dándoles la vuelta a los 10 minutos de introducirlos.",
+     "seg": 900
+    },
+    {
+     "titulo": "Refrito",
+     "texto": "Mientras, pela los ajos y córtalos en láminas finas, y la guindilla en aros. Fríe los ajos en el aceite hasta que estén ligeramente dorados; añade en el último momento la guindilla para que no se queme y, fuera del fuego para que no salpique, añade el vinagre.",
+     "seg": 180
+    },
+    {
+     "titulo": "Abrir",
+     "texto": "Cuando los besugos estén asados, ábrelos por la mitad y quita la espina central y las laterales."
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Pon los lomos limpios en el plato y riégalos con la salsa preparada y con el jugo que soltaron al hacerse y al abrirlos. Para que estén más jugosos, puedes cocer un puñado de chirlas muy frescas en un vasito de agua salada y añadirlas a la salsa. Sirve inmediatamente."
+    }
+   ],
+   "notas": [
+    "Del cuaderno."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Txakoli",
+    "porque": "El clásico del besugo a la donostiarra: ácido y salino para el refrito.",
+    "alt": "Albariño"
+   },
+   "kcal": 380,
+   "prot": 38,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
