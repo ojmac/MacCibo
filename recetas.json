@@ -10247,6 +10247,119 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "entrecot-finas-hierbas",
+   "apodo": "Entrecot con estudios",
+   "titulo": "Entrecot a las finas hierbas con pan al queso",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Del cuaderno: entrecots de buey macerados en aceite con albahaca, orégano y romero, a la parrilla, con salsa de la maceración con nata y pan al queso.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "30 min + 2 h de maceración",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "entrecots gruesos (de buey)"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "nata"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "albahaca"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "orégano"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "romero"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "seccion": "Pan al queso"
+    },
+    {
+     "cant": 1,
+     "nombre": "barra de pan de 1/2 kg (mejor del día anterior)"
+    },
+    {
+     "cant": 75,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "cant": 2,
+     "nombre": "sobres de queso rallado (parmesano y otro; en el cuaderno pone «M G»)"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "nombre": "perejil"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Macerar",
+     "texto": "Deja macerar las carnes en el aceite con las finas hierbas picadas unas dos horas.",
+     "seg": 7200
+    },
+    {
+     "titulo": "Parrilla",
+     "texto": "Calienta previamente la parrilla. Pon la carne untada con el aceite sobre la parrilla y déjala unos minutos.",
+     "seg": 180
+    },
+    {
+     "titulo": "Vuelta",
+     "texto": "Dale la vuelta (sin pincharla) y cuécela unos minutos más; el tiempo depende de si se quiere más o menos hecha. Sazónala una vez cocida, en el momento de retirarla: la carne a la parrilla o salteada no se debe sazonar en crudo porque se endurece.",
+     "seg": 180
+    },
+    {
+     "titulo": "Pan al queso (completado)",
+     "texto": "Mientras tanto, abre la barra a lo largo y en rebanadas sin llegar al fondo. Mezcla la mantequilla blanda con el ajo y el perejil muy picados y úntala entre las rebanadas; cubre con el queso rallado. Al horno a 200 °C hasta que el queso se funda y se dore.",
+     "seg": 600
+    },
+    {
+     "titulo": "Salsa y servir",
+     "texto": "Calienta el jugo de la maceración y añade la nata. Sirve la carne con la salsa y el pan al queso."
+    }
+   ],
+   "notas": [
+    "Del cuaderno. Cómo se hace el pan al queso no venía (solo sus ingredientes): lo he completado yo.",
+    "Para unos 2 cm de grosor: 2-3 minutos por lado poco hecha, 4 al punto.",
+    "Plato contundente: unas 1.140 kcal por ración con el pan; sin pan, unas 600."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Ribera del Duero crianza",
+    "porque": "Cuerpo y tanino para el buey a la brasa.",
+    "alt": "Rioja reserva"
+   },
+   "kcal": 1140,
+   "prot": 72,
+   "grupos": [
+    "carne",
+    "cereal"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
