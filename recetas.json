@@ -8197,6 +8197,112 @@
     "carne"
    ],
    "tipo": "plato"
+  },
+  {
+   "id": "merluza-vasca",
+   "apodo": "La merluza que baila sola",
+   "titulo": "Merluza a la vasca",
+   "categoria": "Pescados",
+   "descripcion": "La del cuaderno: rodajas de merluza enharinadas con chirlas, gambas, pimiento rojo, espárragos y huevo duro, en salsa de vino y agua de espárragos. No se remueve: se balancea la cazuela.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "35 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "rodajas de merluza (unos 800 g; no venía la cantidad)"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "gambas arroceras"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "chirlas"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino blanco (1 vasito)"
+    },
+    {
+     "cant": 1,
+     "nombre": "lata de espárragos (con su agua)"
+    },
+    {
+     "cant": 1,
+     "nombre": "latita pequeña de pimientos rojos"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos cocidos duros"
+    },
+    {
+     "cant": 1,
+     "nombre": "pastilla de Avecrem"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "harina para rebozar"
+    },
+    {
+     "nombre": "sal, pimienta y perejil"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Chirlas",
+     "texto": "Pon las chirlas en agua con sal un rato antes para que suelten la arena. Luego pásalas por agua limpia.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Rebozar la merluza",
+     "texto": "Salpimienta las rodajas y pásalas por harina."
+    },
+    {
+     "titulo": "Montar la cazuela",
+     "texto": "En una cacerola ancha coloca las rodajas, las chirlas, las gambas limpias y los pimientos en tiras. Añade el aceite, el vino y el agua de los espárragos (desmenuza ahí la pastilla de Avecrem)."
+    },
+    {
+     "titulo": "Hervir",
+     "texto": "Cuando hierva, 5 minutos.",
+     "seg": 300
+    },
+    {
+     "titulo": "Espárragos y huevo",
+     "texto": "Pon los espárragos y los huevos en rodajas. Mantén el hervor 5 minutos más. No se remueve: balancea la cacerola de un lado a otro para que ligue la salsa.",
+     "seg": 300
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Espolvorea perejil picado y sirve en la misma cacerola."
+    }
+   ],
+   "notas": [
+    "En el cuaderno no pone dónde va la pastilla de Avecrem: lo lógico es disolverla en el agua de los espárragos.",
+    "El balanceo es la clave: la harina de la merluza liga la salsa sin romper el pescado."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Txakoli (Getariako Txakolina)",
+    "porque": "Ácido y salino, como manda la cocina vasca con merluza y marisco.",
+    "alt": "Albariño"
+   },
+   "kcal": 330,
+   "prot": 45,
+   "grupos": [
+    "pescado",
+    "huevo"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
