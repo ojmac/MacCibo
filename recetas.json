@@ -7958,6 +7958,126 @@
     "cuchara"
    ],
    "tipo": "entrante"
+  },
+  {
+   "id": "caldereta-salmon",
+   "apodo": "El salmón que se fue de vinos",
+   "titulo": "Caldereta de salmón al vino blanco",
+   "categoria": "Pescados",
+   "descripcion": "La del cuaderno: salmón en dados guisado con sofrito de cebolla, puerro, pimiento y tomate, patatas, guisantes y vino blanco.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "salmón"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento rojo"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "guisantes"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla grande"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "cant": 300,
+     "ud": "ml",
+     "nombre": "vino blanco seco"
+    },
+    {
+     "cant": 1,
+     "nombre": "puerro"
+    },
+    {
+     "cant": 4,
+     "nombre": "patatas grandes"
+    },
+    {
+     "nombre": "perejil"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "aceite de oliva (1 vasito)"
+    },
+    {
+     "cant": 1,
+     "nombre": "tomate maduro"
+    },
+    {
+     "nombre": "sal y pimienta negra"
+    },
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "agua (para los guisantes)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofrito",
+     "texto": "Pela la cebolla, el puerro y el ajo y pícalos en juliana. En una cazuela amplia con el aceite, rehógalos a fuego muy suave. Añade el laurel y sal.",
+     "seg": 600
+    },
+    {
+     "titulo": "Tomate y pimiento",
+     "texto": "Mientras tanto, pela el tomate, quítale las semillas y córtalo en cubitos junto con el pimiento. Échalos a la cazuela removiendo y sigue a fuego lento.",
+     "seg": 600
+    },
+    {
+     "titulo": "Cocer los guisantes",
+     "texto": "En un cazo, medio litro de agua con sal. Cuando rompa a hervir, cuece los guisantes. Guarda el agua.",
+     "seg": 900
+    },
+    {
+     "titulo": "Patatas",
+     "texto": "Pela las patatas y haz bolitas o cubos medianos. Añádelas a la cazuela junto con los guisantes y dales una vuelta a fuego bajo."
+    },
+    {
+     "titulo": "Salmón",
+     "texto": "Limpia el salmón de pieles y espinas, córtalo en dados y salpimiéntalo."
+    },
+    {
+     "titulo": "Guisar",
+     "texto": "Añade el salmón al sofrito y riega con el vino. Espolvorea perejil picado, añade un poco del agua de cocer los guisantes y deja cocer a fuego medio.",
+     "seg": 1200
+    }
+   ],
+   "notas": [
+    "Si te gusta el salmón jugoso, deja cocer las patatas 10 minutos con el vino y añade el salmón para los últimos 8-10 minutos.",
+    "Es un plato contundente (unas 950 kcal por ración). Con la mitad de aceite y 2 patatas baja a unas 720 kcal."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Verdejo (Rueda), el mismo que uses para guisar",
+    "porque": "Fresco y con cuerpo para el salmón; repite el sabor del guiso.",
+    "alt": "Albariño"
+   },
+   "kcal": 950,
+   "prot": 50,
+   "grupos": [
+    "pescado",
+    "cuchara",
+    "verdura"
+   ],
+   "tipo": "plato"
   }
  ]
 }
