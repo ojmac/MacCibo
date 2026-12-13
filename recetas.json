@@ -4301,7 +4301,7 @@
    "apodo": "Cocido de tres vuelcos y siesta obligada",
    "titulo": "Cocido con pelotas",
    "categoria": "Guisos y cuchara",
-   "descripcion": "Versión básica, pendiente de afinar. Cocido en olla exprés: carnes, garbanzos, verduras, repollo con patata y pelotas, servido por vuelcos.",
+   "descripcion": "Cocido en olla exprés: carnes, garbanzos, verduras, repollo con patata y pelotas, servido por vuelcos.",
    "raciones": 6,
    "unidad": "raciones",
    "tiempo": "1 h 30 min (olla exprés)",
@@ -4342,6 +4342,10 @@
      "nombre": "hueso de jamón o de espinazo"
     },
     {
+     "cant": 1,
+     "nombre": "hueso de rodilla de ternera"
+    },
+    {
      "cant": 2,
      "nombre": "chorizos"
     },
@@ -4368,6 +4372,18 @@
     {
      "cant": 1,
      "nombre": "puerro"
+    },
+    {
+     "cant": 1,
+     "nombre": "rama de apio"
+    },
+    {
+     "cant": 1,
+     "nombre": "penca de acelgas"
+    },
+    {
+     "cant": 1,
+     "nombre": "pastilla de Avecrem (o 2)"
     },
     {
      "cant": 1,
@@ -4414,7 +4430,7 @@
    "pasos": [
     {
      "titulo": "Espumar",
-     "texto": "Carnes, tocino, jamón y huesos en agua fría en la olla exprés, sin tapar. Al hervir, espuma bien.",
+     "texto": "Todo en crudo: carnes (pechuga o muslo, morcillo, tocino blanco salado o vetado), punta o hueso de jamón, rodilla y espinazo, con agua que lo cubra y una o dos pastillas de Avecrem. Al hervir, espuma bien.",
      "seg": 600
     },
     {
@@ -4443,7 +4459,8 @@
     }
    ],
    "notas": [
-    "Versión básica: pendiente de ajustar con la receta de casa."
+    "Completado con la hoja «Caldo para cocido» del archivador de casa: rodilla de ternera, apio, acelgas y Avecrem en el caldo.",
+    "Sin olla exprés: el caldo, de una a dos horas a fuego lento."
    ],
    "maridaje": {
     "tipo": "Tinto",
@@ -7539,13 +7556,13 @@
     {
      "cant": 750,
      "ud": "ml",
-     "nombre": "agua (añadido)"
+     "nombre": "agua"
     },
     {
      "nombre": "unas hebras de azafrán tostado"
     },
     {
-     "seccion": "Salsa (completada)"
+     "seccion": "Salsa"
     },
     {
      "cant": 1,
@@ -7562,7 +7579,7 @@
     {
      "cant": 1,
      "ud": "cda",
-     "nombre": "harina (añadido)"
+     "nombre": "harina"
     },
     {
      "cant": 100,
@@ -7570,7 +7587,7 @@
      "nombre": "vino blanco (añadido, opcional)"
     },
     {
-     "nombre": "perejil picado (añadido)"
+     "nombre": "perejil picado"
     }
    ],
    "pasos": [
@@ -7595,23 +7612,23 @@
     },
     {
      "titulo": "Abrir mejillones y almejas",
-     "texto": "En una sartén con un poco de caldo, tapados, hasta que se abran. Quita media concha y ponlos en la cazuela. Cuela su jugo y añádelo al caldo.",
+     "texto": "Tuesta el azafrán en una sartén y añade los mejillones y las almejas, tapados, hasta que se abran. Quita media concha y ponlos en la cazuela. Cuela su jugo al caldo.",
      "seg": 180
     },
     {
-     "titulo": "Sofrito (completado)",
+     "titulo": "Sofrito",
      "texto": "Enciende el horno a 180 °C. Cuela el aceite de freír y deja 3-4 cucharadas en la sartén. Cebolla picada fina a fuego medio hasta que esté blanda, luego el ajo picado 1 minuto y el tomate rallado hasta que pierda el agua.",
      "seg": 720
     },
     {
-     "titulo": "Salsa (completado)",
+     "titulo": "Salsa",
      "texto": "Añade la cucharada de harina y rehoga 1 minuto. Echa el vino y deja que se evapore. Ve añadiendo unos 500 ml del caldo con azafrán, removiendo, y deja hervir 5 minutos hasta que quede una salsa ligada. Prueba de sal.",
      "seg": 300
     },
     {
-     "titulo": "Al horno (completado)",
-     "texto": "Vierte la salsa por encima del pescado, que quede casi cubierto (si hace falta, más caldo). Al horno hasta que hierva por los bordes y el pescado esté hecho.",
-     "seg": 660
+     "titulo": "Al horno",
+     "texto": "Vierte la salsa por encima del pescado, que quede casi cubierto (si hace falta, más caldo). 10 minutos al horno.",
+     "seg": 600
     },
     {
      "titulo": "Terminar",
@@ -7619,7 +7636,7 @@
     }
    ],
    "notas": [
-    "Receta del cuaderno. No venía el final: el sofrito, la salsa y el horno los he completado con la forma clásica (pasos marcados).",
+    "Receta del cuaderno; el final (sofrito con el aceite de freír, tomate pelado, harina, caldo y 10 minutos de horno) está confirmado con la versión a máquina del archivador.",
     "Del vaso de aceite solo se queda en el plato una parte: fríe en él, cuélalo y usa 3-4 cucharadas para el sofrito.",
     "Si quieres la salsa más fina, pásala por el pasapurés antes de echarla, y si te gusta más espesa, añade una picada de almendras tostadas."
    ],
@@ -7733,7 +7750,8 @@
    "notas": [
     "Receta del cuaderno. No venía el final: a partir de colar el caldo lo he completado con la forma clásica (pasos marcados).",
     "Si la quieres más de restaurante, sofríe un poco de cebolla y tomate rallado y añádelo al caldo antes del sobre.",
-    "Ojo con la sal: entre la pastilla, el sobre y el marisco no suele hacer falta añadir."
+    "Ojo con la sal: entre la pastilla, el sobre y el marisco no suele hacer falta añadir.",
+    "Versión de casa (del archivador): sofrito de pimiento verde y media cebolla con una hoja de laurel; se doran las anillas de calamar, se añaden las chirlas, los mejillones y las gambas ya cocidos y pelados, un majado de ajo, perejil y azafrán, y el caldo de las cocciones; cuando hierva, un puñado de arroz (o fideos) por persona."
    ],
    "maridaje": {
     "tipo": "Blanco",
