@@ -9687,6 +9687,142 @@
    ],
    "tipo": "entrante",
    "especial": true
+  },
+  {
+   "id": "perdices-estofadas-conac",
+   "apodo": "Las perdices en llamas",
+   "titulo": "Perdices estofadas al coñac",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Del cuaderno: perdices rehogadas con tocino y verduras, flambeadas con coñac y estofadas en consomé, con la salsa pasada por el chino y ligada con salsa española.",
+   "raciones": 5,
+   "unidad": "raciones",
+   "tiempo": "1 h 30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 5,
+     "nombre": "perdices (con sus higadillos)"
+    },
+    {
+     "cant": 50,
+     "ud": "ml",
+     "nombre": "aceite de oliva (medio decilitro)"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "zanahoria"
+    },
+    {
+     "cant": 125,
+     "ud": "g",
+     "nombre": "cebollas"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "puerros"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "recortes de tocino"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "coñac (1 decilitro)"
+    },
+    {
+     "cant": 15,
+     "ud": "g",
+     "nombre": "pimienta negra molida (así viene; mejor empezar por 1 cucharadita)"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "cant": 1,
+     "nombre": "ramillete de hierbas aromáticas (perejil, tomillo y romero)"
+    },
+    {
+     "cant": 250,
+     "ud": "ml",
+     "nombre": "salsa española"
+    },
+    {
+     "cant": 250,
+     "ud": "ml",
+     "nombre": "consomé de ave"
+    },
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "agua"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cda",
+     "nombre": "fécula de patata"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Tocino",
+     "texto": "Calienta el aceite en una cacerola y rehoga los recortes de tocino.",
+     "seg": 180
+    },
+    {
+     "titulo": "Verduras",
+     "texto": "Añade la zanahoria cortada en bastoncitos, la cebolla en gajos, el puerro en rodajas y el ajo. Rehoga y retira las verduras.",
+     "seg": 420
+    },
+    {
+     "titulo": "Dorar las perdices",
+     "texto": "En la misma cacerola rehoga las perdices con sus higadillos. Sácalas.",
+     "seg": 480
+    },
+    {
+     "titulo": "Montar",
+     "texto": "Introduce las verduras y nuevamente las perdices, espolvoreadas con sal y pimienta. Añade el ramillete de hierbas."
+    },
+    {
+     "titulo": "Flambear",
+     "texto": "Flambea con el coñac (con el extractor apagado y lejos de cortinas)."
+    },
+    {
+     "titulo": "Estofar",
+     "texto": "Añade el agua y el consomé, tapa y cuece durante una hora, hasta que las perdices estén tiernas.",
+     "seg": 3600
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Saca las perdices y pasa la salsa por un chino fino. Incorpora la salsa española y disuelve la fécula de patata (desleída antes en un poco de agua fría). Dale un hervor y salsea las perdices.",
+     "seg": 120
+    }
+   ],
+   "notas": [
+    "Del cuaderno.",
+    "Si no tienes salsa española hecha, la hay en bote, o sustitúyela por más consomé reducido con una cucharadita de tomate concentrado.",
+    "Los higadillos, triturados con la salsa, la espesan y le dan mucho sabor."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto con crianza de Ribera del Duero",
+    "porque": "Estructura para la caza y la salsa oscura.",
+    "alt": "Priorat"
+   },
+   "kcal": 590,
+   "prot": 60,
+   "grupos": [
+    "ave"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
