@@ -10360,6 +10360,86 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "espaguetis-al-minuto",
+   "apodo": "Espaguetis que no esperan",
+   "titulo": "Espaguetis al minuto",
+   "categoria": "Masas y arroces",
+   "descripcion": "Del cuaderno: espaguetis salteados en aceite de oliva virgen con ajo laminado dorado, albahaca seca y pimienta recién molida.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "espaguetis"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "sal marina (para el agua)"
+    },
+    {
+     "cant": 6,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "nombre": "pimienta en grano"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "albahaca seca"
+    },
+    {
+     "nombre": "queso rallado (opcional)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cocer la pasta",
+     "texto": "Cuece la pasta en abundante agua hirviendo con sal durante unos ocho minutos. Escúrrela después.",
+     "seg": 480
+    },
+    {
+     "titulo": "Ajo y albahaca",
+     "texto": "Mientras la pasta cuece, calienta el aceite en una sartén no demasiado pequeña y fríe a fuego suave, hasta que se doren, los dientes de ajo cortados en rodajas y la albahaca seca picada.",
+     "seg": 180
+    },
+    {
+     "titulo": "Saltear",
+     "texto": "Añade la pasta, rehógala y espolvoréala con pimienta recién molida. Rectifica el punto de sal y sirve el plato inmediatamente.",
+     "seg": 60
+    },
+    {
+     "titulo": "Queso (opcional)",
+     "texto": "Si se quiere, pueden espolvorearse con queso rallado, pero no es imprescindible."
+    }
+   ],
+   "notas": [
+    "Del cuaderno.",
+    "Sola tiene poca proteína: con una lata de atún o unas gambas salteadas con el ajo se convierte en plato completo."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Verdejo joven",
+    "porque": "Fresco y aromático, no tapa el ajo ni la albahaca.",
+    "alt": "Rosado"
+   },
+   "kcal": 530,
+   "prot": 16,
+   "grupos": [
+    "cereal"
+   ],
+   "tipo": "plato"
   }
  ]
 }
