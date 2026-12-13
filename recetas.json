@@ -10127,6 +10127,126 @@
    ],
    "tipo": "entrante",
    "especial": true
+  },
+  {
+   "id": "rossejat",
+   "apodo": "Rossejat, que no paella",
+   "titulo": "Rossejat (arroz tostado con alioli)",
+   "categoria": "Masas y arroces",
+   "descripcion": "Del cuaderno: caldo de rape, congrio, merluza y espinas con pimentón; arroz (o fideos finos) tostado con ajo y cocido en ese caldo hasta quedar seco, cubierto de alioli y con los pescados hervidos al lado.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "rape"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "congrio"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "merluza"
+    },
+    {
+     "nombre": "espinas de diversos pescados"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "arroz (o 300 g de fideos finos)"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "pimentón dulce"
+    },
+    {
+     "cant": 2,
+     "ud": "l",
+     "nombre": "agua"
+    },
+    {
+     "nombre": "aceite de oliva, sal y pimienta"
+    },
+    {
+     "seccion": "Alioli (cantidades de la mayonesa puestas por mí)"
+    },
+    {
+     "cant": 1,
+     "nombre": "huevo"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "aceite de oliva suave"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo triturados"
+    },
+    {
+     "nombre": "sal y unas gotas de limón"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Alioli",
+     "texto": "Haz una mayonesa con el huevo, el aceite, sal y unas gotas de limón, y añádele 3 dientes de ajo triturados. Resérvalo en la nevera."
+    },
+    {
+     "titulo": "Caldo",
+     "texto": "Fríe en una cazuela dos de los dientes de ajo y añade el pimentón y dos litros de agua. Cuece en él durante media hora los pescados antes citados y las espinas (se pueden sustituir por otros que sirvan para hacer sopa).",
+     "seg": 1800
+    },
+    {
+     "titulo": "Colar",
+     "texto": "Cuando ya esté cocido, cuela el caldo y resérvalo. Coloca en una fuente los pescados hervidos."
+    },
+    {
+     "titulo": "Tostar el arroz",
+     "texto": "En la misma cazuela, con un poco de aceite, fríe el otro diente de ajo y el arroz, que debe tomar un color dorado. (Puede sustituirse por 300 g de fideos finos.)",
+     "seg": 300
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Añade el caldo de haber cocido el pescado (doble de caldo que de arroz) y déjalo en el fuego unos 25 minutos, hasta que el arroz esté en su punto y el caldo reducido totalmente.",
+     "seg": 1500
+    },
+    {
+     "titulo": "Reposar y servir",
+     "texto": "Deja reposar el arroz, cúbrelo de alioli y, si quieres, acompáñalo de los pescados hervidos.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Del cuaderno.",
+    "Doble de caldo que de arroz es en volumen: para 500 g de arroz, más o menos 1,1-1,2 litros de caldo. Prueba el caldo de sal antes de echarlo."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Blanco del Penedès (xarel·lo)",
+    "porque": "Catalán como el plato; fresco para el alioli y con cuerpo para el arroz.",
+    "alt": "Cava brut"
+   },
+   "kcal": 820,
+   "prot": 48,
+   "grupos": [
+    "pescado",
+    "cereal"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
