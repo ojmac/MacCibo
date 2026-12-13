@@ -8303,6 +8303,112 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "merluza-salsa-verde",
+   "apodo": "Merluza verde de envidia",
+   "titulo": "Merluza en salsa verde",
+   "categoria": "Pescados",
+   "descripcion": "La del cuaderno: rodajas de merluza enharinadas y fritas, con chirlas, guisantes y perejil en salsa de cebolla y vino blanco, espesita.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "35 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 4,
+     "nombre": "rodajas de merluza (unos 800 g; no venía la cantidad)"
+    },
+    {
+     "nombre": "harina para rebozar"
+    },
+    {
+     "nombre": "aceite de oliva para freír"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "perejil picado"
+    },
+    {
+     "cant": 1,
+     "nombre": "bote pequeño de guisantes"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino blanco (1 vaso pequeño)"
+    },
+    {
+     "cant": 1,
+     "nombre": "pastilla de Avecrem"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "chirlas"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva (para la salsa)"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "harina (para la salsa)"
+    },
+    {
+     "nombre": "sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Rebozar y freír",
+     "texto": "Salpimienta la merluza, rebózala en un plato con harina y fríela en aceite caliente, solo hasta dorar.",
+     "seg": 180
+    },
+    {
+     "titulo": "A la cacerola",
+     "texto": "Coloca las rodajas en una cacerola ancha y ponles encima las chirlas, los guisantes y el perejil."
+    },
+    {
+     "titulo": "Pochar la cebolla",
+     "texto": "En una sartén con las dos cucharadas de aceite, pocha la cebolla picada hasta que esté transparente.",
+     "seg": 480
+    },
+    {
+     "titulo": "Harina y vino",
+     "texto": "Añade la cucharada de harina y el vino (con la pastilla de Avecrem desmenuzada) y deshaz bien la harina."
+    },
+    {
+     "titulo": "Juntar",
+     "texto": "Agrégalo a la cacerola y mantén al fuego hasta que las chirlas estén abiertas. La salsa tiene que quedar espesita.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "En el cuaderno no pone dónde va la pastilla de Avecrem: lo lógico es disolverla con el vino.",
+    "Si la salsa queda corta, un chorrito de agua o del líquido de los guisantes, y mueve la cacerola en vaivén para que ligue."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Txakoli (Getariako Txakolina)",
+    "porque": "Su acidez y su punto salino van con la salsa verde y las chirlas.",
+    "alt": "Albariño"
+   },
+   "kcal": 340,
+   "prot": 36,
+   "grupos": [
+    "pescado",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
