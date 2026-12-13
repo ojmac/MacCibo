@@ -7578,6 +7578,173 @@
     "cuchara"
    ],
    "tipo": "salsa"
+  },
+  {
+   "id": "zarzuela-pescados",
+   "apodo": "Concierto para rape y orquesta",
+   "titulo": "Zarzuela de pescados",
+   "categoria": "Pescados",
+   "descripcion": "La del cuaderno: congrio, pescadilla, rape, calamar y marisco enharinados y fritos, con salsa de sofrito y caldo de espinas con azafrán, terminada al horno.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "congrio"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "pescadilla"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "rape"
+    },
+    {
+     "cant": 200,
+     "ud": "g",
+     "nombre": "calamares o pulpitos"
+    },
+    {
+     "cant": 4,
+     "nombre": "langostinos"
+    },
+    {
+     "cant": 4,
+     "nombre": "mejillones"
+    },
+    {
+     "cant": 4,
+     "nombre": "almejas o chirlas"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "harina (para enharinar)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "aceite de oliva (1 vaso, para freír)"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "seccion": "Caldo"
+    },
+    {
+     "nombre": "espinas de los pescados y cáscaras y cabezas de los langostinos"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 750,
+     "ud": "ml",
+     "nombre": "agua (añadido)"
+    },
+    {
+     "nombre": "unas hebras de azafrán tostado"
+    },
+    {
+     "seccion": "Salsa (completada)"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "nombre": "tomate rojo"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "harina (añadido)"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino blanco (añadido, opcional)"
+    },
+    {
+     "nombre": "perejil picado (añadido)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Limpiar el pescado",
+     "texto": "Quita la piel y las espinas a los pescados (guárdalas para el caldo) y córtalos en trozos medianos. Salpimienta. Calamares en anillas, con los tentáculos enteros. Pela los langostinos guardando cáscaras y cabezas. Lava bien los mejillones hasta dejar las conchas limpias, y lava las almejas."
+    },
+    {
+     "titulo": "Hacer el caldo",
+     "texto": "Espinas y despojos de los langostinos en un cazo con el agua y el laurel. Cuando hierva, 10 minutos y cuela.",
+     "seg": 600
+    },
+    {
+     "titulo": "Azafrán",
+     "texto": "Tuesta las hebras unos segundos en una sartén sin aceite, sin que se quemen. Desmenúzalas en el caldo.",
+     "seg": 20
+    },
+    {
+     "titulo": "Freír el pescado",
+     "texto": "Pasa pescados, calamares y langostinos por harina y sacude el exceso. Fríelos por tandas en el aceite bien caliente, solo para dorar por fuera (quedan crudos por dentro). Colócalos en una cazuela de horno.",
+     "seg": 120
+    },
+    {
+     "titulo": "Abrir mejillones y almejas",
+     "texto": "En una sartén con un poco de caldo, tapados, hasta que se abran. Quita media concha y ponlos en la cazuela. Cuela su jugo y añádelo al caldo.",
+     "seg": 180
+    },
+    {
+     "titulo": "Sofrito (completado)",
+     "texto": "Enciende el horno a 180 °C. Cuela el aceite de freír y deja 3-4 cucharadas en la sartén. Cebolla picada fina a fuego medio hasta que esté blanda, luego el ajo picado 1 minuto y el tomate rallado hasta que pierda el agua.",
+     "seg": 720
+    },
+    {
+     "titulo": "Salsa (completado)",
+     "texto": "Añade la cucharada de harina y rehoga 1 minuto. Echa el vino y deja que se evapore. Ve añadiendo unos 500 ml del caldo con azafrán, removiendo, y deja hervir 5 minutos hasta que quede una salsa ligada. Prueba de sal.",
+     "seg": 300
+    },
+    {
+     "titulo": "Al horno (completado)",
+     "texto": "Vierte la salsa por encima del pescado, que quede casi cubierto (si hace falta, más caldo). Al horno hasta que hierva por los bordes y el pescado esté hecho.",
+     "seg": 660
+    },
+    {
+     "titulo": "Terminar",
+     "texto": "Espolvorea perejil y deja reposar un par de minutos antes de servir en la misma cazuela."
+    }
+   ],
+   "notas": [
+    "Receta del cuaderno. No venía el final: el sofrito, la salsa y el horno los he completado con la forma clásica (pasos marcados).",
+    "Del vaso de aceite solo se queda en el plato una parte: fríe en él, cuélalo y usa 3-4 cucharadas para el sofrito.",
+    "Si quieres la salsa más fina, pásala por el pasapurés antes de echarla, y si te gusta más espesa, añade una picada de almendras tostadas."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño (Rías Baixas)",
+    "porque": "Fresco y salino; acompaña al marisco y corta el frito sin tapar el azafrán.",
+    "alt": "Godello de Valdeorras o un fino muy frío"
+   },
+   "kcal": 390,
+   "prot": 42,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
