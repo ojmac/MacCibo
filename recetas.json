@@ -9254,6 +9254,97 @@
    "tipo": "entrante",
    "porcion": "1 copa",
    "especial": true
+  },
+  {
+   "id": "maravillas",
+   "apodo": "Maravillas que vuelan",
+   "titulo": "Maravillas",
+   "categoria": "Postres",
+   "descripcion": "Del cuaderno: tiras de masa con anís o coñac, fritas hasta doradas y espolvoreadas de azúcar glas. También en forma de rosquillas.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 225,
+     "ud": "g",
+     "nombre": "harina"
+    },
+    {
+     "cant": 25,
+     "ud": "g",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "cant": 30,
+     "ud": "ml",
+     "nombre": "anís o coñac (1 copita)"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 5,
+     "ud": "g",
+     "nombre": "sal"
+    },
+    {
+     "nombre": "aceite abundante para freír"
+    },
+    {
+     "nombre": "azúcar glas para espolvorear"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Masa",
+     "texto": "En un recipiente pon todos los ingredientes, mézclalos y añade la harina para hacer una masa fina y lisa."
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Deja reposar la masa un rato.",
+     "seg": 1800
+    },
+    {
+     "titulo": "Estirar",
+     "texto": "Extiéndela en la mesa con el rodillo, dejándola de medio centímetro escaso de grosor."
+    },
+    {
+     "titulo": "Cortar",
+     "texto": "Córtala en tiras estrechas y dobla las puntas (o dales forma de rosquilla)."
+    },
+    {
+     "titulo": "Freír",
+     "texto": "Fríelas en abundante aceite caliente hasta dejarlas doradas.",
+     "seg": 120
+    },
+    {
+     "titulo": "Azúcar glas",
+     "texto": "Escúrrelas sobre papel y espolvoréalas de azúcar glas."
+    }
+   ],
+   "notas": [
+    "La mantequilla, blanda o derretida y templada, para que se mezcle bien.",
+    "Aceite a unos 170 °C: si está más caliente se doran por fuera y quedan crudas por dentro."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Moscatel o una copita de anís",
+    "porque": "Repite el anís de la masa.",
+    "alt": "Café o chocolate caliente"
+   },
+   "kcal": 335,
+   "prot": 6,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
   }
  ]
 }
