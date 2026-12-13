@@ -14741,6 +14741,291 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "perdices-estofadas-abuela",
+   "apodo": "Perdices con su huerto",
+   "titulo": "Perdices estofadas de la abuela Emiliana",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Receta de la abuela Emiliana: perdices cubiertas de aceite crudo, vinagre y vino blanco con zanahorias, cebollitas francesas, cebolla y ajos, a fuego lento hasta que se pinchen tiernas.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "1 h 45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 3,
+     "nombre": "perdices"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "zanahorias"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "cebollitas francesas"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas normales"
+    },
+    {
+     "cant": 1,
+     "nombre": "cabeza de ajos"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimienta negra en grano"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "aceite de oliva crudo (una taza)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "vino blanco (una taza)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "vinagre (una taza)"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Verduras",
+     "texto": "Parte las cebollas en trozos. Pela las zanahorias y trocéalas. Pela también las cebollitas francesas y déjalas enteras."
+    },
+    {
+     "titulo": "Cubrir",
+     "texto": "Limpia las perdices y ponlas en una cacerola (con la cabeza de ajos), cubriéndolas con el aceite, el vinagre y el vino blanco."
+    },
+    {
+     "titulo": "Guisar",
+     "texto": "Añade las cebollas y las zanahorias, sazona con sal y la pimienta negra y deja en cocción a fuego lento hasta que se pinche bien la carne.",
+     "seg": 5400
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Media perdiz por persona, con sus verduras."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Rioja reserva",
+    "porque": "Caza estofada.",
+    "alt": "Ribera crianza"
+   },
+   "kcal": 520,
+   "prot": 40,
+   "grupos": [
+    "ave",
+    "verdura"
+   ],
+   "tipo": "plato",
+   "porcion": "media perdiz",
+   "especial": true
+  },
+  {
+   "id": "truchas-escabechadas-abuela",
+   "apodo": "Truchas con paciencia",
+   "titulo": "Truchas escabechadas de la abuela Emiliana",
+   "categoria": "Pescados",
+   "descripcion": "Receta de la abuela Emiliana: truchas enharinadas y fritas a medio hacer, cocidas 20 minutos en escabeche de ajos, laurel, vinagre y pimienta, y comidas frías uno o dos días después.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "45 min + 1-2 días",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 6,
+     "nombre": "truchas"
+    },
+    {
+     "cant": 3,
+     "nombre": "cabezas de ajo"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimienta en grano"
+    },
+    {
+     "cant": 250,
+     "ud": "ml",
+     "nombre": "vinagre"
+    },
+    {
+     "cant": 250,
+     "ud": "ml",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "harina para pasarlas"
+    },
+    {
+     "nombre": "agua, la que las cubra"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Freír",
+     "texto": "Lavadas y destripadas las truchas, sazónalas con sal, pásalas por harina y fríelas en abundante aceite muy caliente para que se doren por fuera y queden medio hechas por dentro. Ve colocándolas en una cacerola.",
+     "seg": 480
+    },
+    {
+     "titulo": "Escabeche",
+     "texto": "En el aceite de freír el pescado, fríe ahora las cabezas de ajo partidas al medio. Añade el laurel, el vinagre y la pimienta.",
+     "seg": 180
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Vierte todo en la cacerola sobre las truchas, cúbrelas con agua y deja en cocción veinte minutos.",
+     "seg": 1200
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Resérvalas y sírvelas frías, uno o dos días después de preparadas."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Aguantan una semana en la nevera cubiertas de su escabeche."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Rueda verdejo",
+    "porque": "Escabeche y pescado de río.",
+    "alt": "Manzanilla"
+   },
+   "kcal": 380,
+   "prot": 30,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "ternera-riojana-abuela",
+   "apodo": "Ternera con pimientos y tomate",
+   "titulo": "Ternera a la riojana de la abuela Emiliana",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Receta de la abuela Emiliana: falda de ternera rehogada y guisada con salsa de tomate, cebolla y pimiento verde, vino blanco y pimiento morrón. Con arroz blanco.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "ternera de falda troceada"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "tomates maduros"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "azúcar (una pizca)"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "vino blanco (un vaso)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "agua (un poco)"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento morrón asado o de lata"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "cant": 240,
+     "ud": "g",
+     "nombre": "arroz blanco para acompañar"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Rehogar la carne",
+     "texto": "En una olla calienta tres cucharadas de aceite, echa la carne troceada, rehógala bien y resérvala.",
+     "seg": 600
+    },
+    {
+     "titulo": "Tomate",
+     "texto": "Pela los tomates, trocéalos y haz una salsa en la sartén cociéndolos a fuego lento. Sazona con sal y azúcar y echa el tomate sobre la carne.",
+     "seg": 900
+    },
+    {
+     "titulo": "Cebolla y pimiento",
+     "texto": "Aparte, fríe la cebolla picada y el pimiento verde. Cuando la cebolla esté transparente, añádelo a la carne.",
+     "seg": 600
+    },
+    {
+     "titulo": "Guisar",
+     "texto": "Cubre la carne con un vaso de vino blanco y un poco de agua y deja en cocción lenta hasta que esté tierna (añade el pimiento morrón en tiras al final).",
+     "seg": 4200
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Sírvela caliente acompañada de arroz blanco."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "El pimiento morrón está en los ingredientes pero no dice cuándo: lo he puesto al final, en tiras."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Rioja crianza",
+    "porque": "Es riojana.",
+    "alt": "Navarra tinto"
+   },
+   "kcal": 640,
+   "prot": 52,
+   "grupos": [
+    "carne",
+    "verdura",
+    "cereal"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
