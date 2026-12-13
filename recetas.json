@@ -10640,6 +10640,988 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "berenjenas-rellenas-abuela",
+   "apodo": "Las primas de los pimientos",
+   "titulo": "Berenjenas rellenas de la abuela Emiliana",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Receta de la abuela Emiliana: berenjenas vaciadas y fritas, rellenas con la misma masa de carne de los pimientos rellenos, rebozadas, fritas y con salsa de tomate.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 2,
+     "nombre": "berenjenas"
+    },
+    {
+     "seccion": "Relleno (el de los pimientos rellenos; cantidades puestas por mí)"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "carne picada"
+    },
+    {
+     "cant": 1,
+     "nombre": "tomate"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "perejil picado"
+    },
+    {
+     "cant": 1,
+     "nombre": "huevo batido"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "seccion": "Rebozado y salsa"
+    },
+    {
+     "nombre": "harina para rebozar"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos para rebozar"
+    },
+    {
+     "nombre": "aceite de oliva para freír"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "salsa de tomate"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Vaciar",
+     "texto": "Parte las berenjenas a lo largo y hazles un hoyito, sacando parte de la carne."
+    },
+    {
+     "titulo": "Freír",
+     "texto": "Fríelas igual que los pimientos, hasta que estén tiernas.",
+     "seg": 300
+    },
+    {
+     "titulo": "Rellenar",
+     "texto": "Pica muy menudo el tomate, la cebolla, el ajo y el perejil; mézclalo con la carne, el huevo, sal y pimienta, y rellena las berenjenas."
+    },
+    {
+     "titulo": "Rebozar y freír",
+     "texto": "Rebózalas en harina y huevo y fríelas.",
+     "seg": 300
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Sírvelas con salsa de tomate por encima."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "La pulpa que sacas de las berenjenas, picada, puedes añadirla al relleno."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de Rioja",
+    "porque": "Frutal para la carne y el tomate.",
+    "alt": "Garnacha"
+   },
+   "kcal": 560,
+   "prot": 20,
+   "grupos": [
+    "verdura",
+    "carne"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "almejas-marinera-abuela",
+   "apodo": "Almejas con mar de fondo",
+   "titulo": "Almejas a la marinera de la abuela Emiliana",
+   "categoria": "Pescados",
+   "descripcion": "Receta de la abuela Emiliana: almejas abiertas a fuego vivo en un sofrito de cebolla, tomate y ajo con laurel y vino blanco, con perejil por encima.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "almejas bien limpias"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 3,
+     "nombre": "tomates"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "vino blanco (medio vaso)"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal, pimienta y perejil"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofrito",
+     "texto": "Haz un sofrito con la cebolla, los tres tomates y los dos dientes de ajo.",
+     "seg": 600
+    },
+    {
+     "titulo": "Vino",
+     "texto": "Añade la hoja de laurel, sal, pimienta y el vino blanco. Déjalo cocer lentamente durante 10 minutos.",
+     "seg": 600
+    },
+    {
+     "titulo": "Almejas",
+     "texto": "Agrega el kilo de almejas bien limpias, tapa la sartén y mantenlas a fuego vivo 5 minutos, hasta que todas las almejas estén abiertas.",
+     "seg": 300
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Sirve caliente espolvoreado con perejil."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "La cantidad de vino no se lee bien; medio vaso va bien.",
+    "Las almejas, una hora antes en agua con sal para que suelten la arena."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño",
+    "porque": "Marino y fresco para la almeja.",
+    "alt": "Txakoli"
+   },
+   "kcal": 160,
+   "prot": 9,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "entrante",
+   "especial": true
+  },
+  {
+   "id": "mejillones-guindilla-abuela",
+   "apodo": "Mejillones picantones",
+   "titulo": "Mejillones a la valenciana de la abuela Emiliana",
+   "categoria": "Pescados",
+   "descripcion": "Receta de la abuela Emiliana: mejillones abiertos en cazuela con aceite, guindilla y una hoja de limón (o laurel).",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "mejillones"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 1,
+     "nombre": "guindilla"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de limón o de laurel"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Limpiar",
+     "texto": "Limpia bien los mejillones."
+    },
+    {
+     "titulo": "Cazuela",
+     "texto": "Ponlos en una cazuela con una hoja de limón (o laurel), un poco de aceite y la guindilla."
+    },
+    {
+     "titulo": "Abrir",
+     "texto": "Dales vueltas a fuego vivo hasta que se abran.",
+     "seg": 240
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "La página tiene una mancha: el nombre y la hoja se leen a medias."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Blanco de Valencia (merseguera)",
+    "porque": "Ligero y fresco para el picante.",
+    "alt": "Albariño"
+   },
+   "kcal": 100,
+   "prot": 8,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "entrante",
+   "especial": true
+  },
+  {
+   "id": "champinones-ajillo-abuela",
+   "apodo": "Champis al ajillo sin miedo",
+   "titulo": "Champiñones al ajillo de la abuela Emiliana",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Receta de la abuela Emiliana: champiñones salteados en aceite con bastantes ajos y guindilla.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "champiñones bien limpios"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 6,
+     "nombre": "dientes de ajo (bastantes)"
+    },
+    {
+     "cant": 1,
+     "nombre": "guindilla (un trocito)"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Ajo y guindilla",
+     "texto": "Fríe en el aceite bastantes ajos laminados y la guindilla (un trocito, que pica).",
+     "seg": 60
+    },
+    {
+     "titulo": "Champiñón",
+     "texto": "Echa el champiñón bien limpio y dale vueltas con la paleta hasta que esté. Sala.",
+     "seg": 420
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Verdejo",
+    "porque": "Fresco para el ajo.",
+    "alt": "Rosado"
+   },
+   "kcal": 120,
+   "prot": 4,
+   "grupos": [
+    "verdura"
+   ],
+   "tipo": "entrante",
+   "especial": true
+  },
+  {
+   "id": "croquetas-gallina-abuela",
+   "apodo": "Croquetas que no se cuentan",
+   "titulo": "Croquetas de gallina de la abuela Emiliana",
+   "categoria": "Fríos y entrantes",
+   "descripcion": "Receta de la abuela Emiliana: croquetas de bechamel con cebolla y pechuga de gallina, nuez moscada, rebozadas en huevo y pan rallado.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "1 h + enfriar",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla muy picada (un poco)"
+    },
+    {
+     "cant": 1,
+     "nombre": "pechuga de gallina frita o hervida, picada"
+    },
+    {
+     "cant": 80,
+     "ud": "g",
+     "nombre": "harina"
+    },
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "leche"
+    },
+    {
+     "nombre": "sal, pimienta y nuez moscada"
+    },
+    {
+     "seccion": "Rebozado"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos batidos"
+    },
+    {
+     "nombre": "pan rallado (harina de galleta)"
+    },
+    {
+     "nombre": "aceite abundante para freír"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofrito",
+     "texto": "Sofríe con la mantequilla un poco de cebolla muy picada.",
+     "seg": 300
+    },
+    {
+     "titulo": "Gallina",
+     "texto": "Añade la pechuga de gallina, previamente frita o hervida y picada.",
+     "seg": 60
+    },
+    {
+     "titulo": "Bechamel",
+     "texto": "Añade los 80 g de harina, deshaciéndola en el medio litro de leche."
+    },
+    {
+     "titulo": "Cocer la masa",
+     "texto": "Cuece sin dejar de mover hasta que la pasta esté bien espesa. Sazona con sal, pimienta y nuez moscada.",
+     "seg": 900
+    },
+    {
+     "titulo": "Enfriar",
+     "texto": "Retira del fuego y deja enfriar.",
+     "seg": 7200
+    },
+    {
+     "titulo": "Formar y freír",
+     "texto": "Forma las croquetas, envuélvelas en huevo batido y pan rallado y fríelas en abundante aceite.",
+     "seg": 180
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Salen unas 24 croquetas."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello",
+    "porque": "Cremoso para la bechamel.",
+    "alt": "Cava brut"
+   },
+   "kcal": 425,
+   "prot": 17,
+   "grupos": [
+    "ave"
+   ],
+   "tipo": "entrante",
+   "porcion": "4 croquetas",
+   "especial": true
+  },
+  {
+   "id": "patatas-guisadas-abuela",
+   "apodo": "Patatas con ojo al pimentón",
+   "titulo": "Patatas guisadas de la abuela Emiliana",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Receta de la abuela Emiliana: patatas sofritas con cebolla, pimiento y pimentón, cocidas en agua con majado de ajo y perejil.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "patatas"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva (un poquito)"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picadita"
+    },
+    {
+     "cant": 1,
+     "nombre": "trozo de pimiento"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "nombre": "perejil"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "nombre": "agua, la que las cubra"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofrito",
+     "texto": "Pon un poquito de aceite en una sartén y fríe la cebolla picadita y un trozo de pimiento.",
+     "seg": 300
+    },
+    {
+     "titulo": "Patatas",
+     "texto": "Echa las patatas (en trozos, cascadas) y sofríelas.",
+     "seg": 300
+    },
+    {
+     "titulo": "Pimentón",
+     "texto": "Ya sofritas, pon un poco de pimentón y sofríe sin que se queme el pimentón (¡ojo!, amarga).",
+     "seg": 20
+    },
+    {
+     "titulo": "Guisar",
+     "texto": "Pon agua que las cubra bien y la sal. Machaca 2 ajos con perejil y pimienta y añádelo. Que hierva hasta que las patatas estén tiernas.",
+     "seg": 1500
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Para que la salsa espese, casca las patatas en vez de cortarlas.",
+    "Con una lata de atún o unos huevos escalfados al final queda plato completo."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven",
+    "porque": "Sencillo para un guiso sencillo.",
+    "alt": "Caña"
+   },
+   "kcal": 250,
+   "prot": 5,
+   "grupos": [
+    "cuchara",
+    "verdura"
+   ],
+   "tipo": "entrante",
+   "especial": true
+  },
+  {
+   "id": "rosquillas-abuela",
+   "apodo": "Rosquillas para un regimiento",
+   "titulo": "Rosquillas de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: rosquillas fritas de huevo, aceite y azúcar con limón rallado, rebozadas en azúcar. Para mucha gente.",
+   "raciones": 80,
+   "unidad": "rosquillas",
+   "tiempo": "1 h 30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 12,
+     "nombre": "huevos (una docena)"
+    },
+    {
+     "cant": 11,
+     "nombre": "cascarones de aceite frito ya frío (unos 220 ml)"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 1,
+     "nombre": "caja de papelillos de gaseosa"
+    },
+    {
+     "cant": 1.5,
+     "ud": "kg",
+     "nombre": "harina (seis cuartos de kilo; se lee a medias)"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón (su ralladura)"
+    },
+    {
+     "nombre": "aceite abundante para freír"
+    },
+    {
+     "nombre": "azúcar para rebozar"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Batir",
+     "texto": "Bate bien la docena de huevos."
+    },
+    {
+     "titulo": "Masa",
+     "texto": "Añade los 11 cascarones de aceite frito ya frío, el medio kilo de azúcar, la caja de papelillos de gaseosa, el limón rallado y la harina. Amasa todo bien."
+    },
+    {
+     "titulo": "Formar",
+     "texto": "Ve formando rosquillas."
+    },
+    {
+     "titulo": "Freír",
+     "texto": "Fríelas en bastante aceite.",
+     "seg": 120
+    },
+    {
+     "titulo": "Azúcar",
+     "texto": "Luego rebózalas en azúcar."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "El «cascarón» es medio cascarón de huevo usado como medida (unos 20 ml).",
+    "La cantidad de harina no se lee del todo; ve añadiéndola hasta que la masa no se pegue."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Moscatel o anís",
+    "porque": "Clásico con rosquillas.",
+    "alt": "Café con leche"
+   },
+   "kcal": 170,
+   "prot": 3,
+   "grupos": [],
+   "tipo": "postre",
+   "porcion": "1 rosquilla",
+   "especial": true
+  },
+  {
+   "id": "brazo-gitano-galletas-abuela",
+   "apodo": "Brazo de gitano sin horno",
+   "titulo": "Brazo de gitano de galletas de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: galletas María mojadas en leche y unidas con crema de mantequilla, chocolate y coco, cubierto de la misma crema, con coco rallado y guindas.",
+   "raciones": 8,
+   "unidad": "raciones",
+   "tiempo": "40 min + nevera",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 1,
+     "nombre": "huevo (yema y clara)"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "chocolate a la taza hecho, espeso"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "coco rallado (un poco + para espolvorear)"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "galletas María"
+    },
+    {
+     "nombre": "leche para mojar"
+    },
+    {
+     "nombre": "guindas para adornar"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Crema",
+     "texto": "Mezcla en un tazón los 100 g de mantequilla con 3 o 4 cucharadas de azúcar; añade la yema de huevo y mezcla todo bien. La clara, batida, se añade a la masa (a gusto)."
+    },
+    {
+     "titulo": "Chocolate",
+     "texto": "Haz chocolate y échalo al tazón con un poco de coco rallado."
+    },
+    {
+     "titulo": "Montar",
+     "texto": "Moja ligeramente las galletas en leche, ponles un poco de masa del tazón (hasta la mitad de la crema) y ve colocándolas en una bandeja formando el brazo."
+    },
+    {
+     "titulo": "Cubrir",
+     "texto": "Con la masa sobrante cubre bien el brazo. Espolvorea con coco rallado y adorna con unas guindas."
+    },
+    {
+     "titulo": "Nevera",
+     "texto": "A la nevera hasta que esté firme (añadido).",
+     "seg": 7200
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Lleva huevo crudo: usa huevos muy frescos o pasteurizados."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Pedro Ximénez",
+    "porque": "Chocolate con chocolate.",
+    "alt": "Café"
+   },
+   "kcal": 520,
+   "prot": 6,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
+  },
+  {
+   "id": "tarta-manzana-abuela",
+   "apodo": "La tarta de capas de la abuela",
+   "titulo": "Tarta de manzana de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: capas de rodajitas de manzana, azúcar y torta en un molde caramelizado, cuajadas en el horno con leche y huevos, como un pudin.",
+   "raciones": 8,
+   "unidad": "raciones",
+   "tiempo": "1 h 30 min + enfriar",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 3,
+     "nombre": "manzanas en rodajitas finas"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "torta o bizcocho en rebanadas muy finitas"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "azúcar (un cuarto de kilo)"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "azúcar para caramelizar el molde"
+    },
+    {
+     "cant": 750,
+     "ud": "ml",
+     "nombre": "leche (medio litro o tres cuartos, según el molde)"
+    },
+    {
+     "cant": 4,
+     "nombre": "huevos"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Caramelo",
+     "texto": "Carameliza el molde.",
+     "seg": 300
+    },
+    {
+     "titulo": "Capas",
+     "texto": "Pon una tanda de rodajitas de manzana, una de azúcar, otra de torta, otra de manzana, azúcar… y así hasta tres tandas. Se empieza por manzana y se termina en torta."
+    },
+    {
+     "titulo": "Leche",
+     "texto": "A la leche ponle el azúcar que ha sobrado del cuarto de kilo y 3 o 4 huevos, bátelo y échalo al molde."
+    },
+    {
+     "titulo": "Horno",
+     "texto": "Mételo al horno (a 180 °C, al baño maría; temperatura añadida) sobre una hora, hasta que esté bien cuajada y se despegue bien de los lados.",
+     "seg": 3600
+    },
+    {
+     "titulo": "Desmoldar",
+     "texto": "Desmóldala ya bien fría.",
+     "seg": 7200
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "La «torta» puede ser bizcocho o pan dulce del día anterior."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Moscatel",
+    "porque": "Manzana y caramelo piden algo dulce y fresco.",
+    "alt": "Sidra natural"
+   },
+   "kcal": 390,
+   "prot": 8,
+   "grupos": [],
+   "tipo": "postre",
+   "especial": true
+  },
+  {
+   "id": "vinagreta-huevo-abuela",
+   "apodo": "Vinagreta que apenas se ve",
+   "titulo": "Salsa vinagreta para langostinos o pescado de la abuela Emiliana",
+   "categoria": "Salsas y bases",
+   "descripcion": "Receta de la abuela Emiliana: vinagreta de yema de huevo cocido, cebolla y pimiento de bote picadísimos, para langostinos o pescado.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "huevo"
+    },
+    {
+     "cant": 0.25,
+     "nombre": "cebolla (un trocito)"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "pimiento de bote"
+    },
+    {
+     "cant": 6,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "vinagre"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cocer el huevo",
+     "texto": "Cuece un huevo.",
+     "seg": 600
+    },
+    {
+     "titulo": "Picar",
+     "texto": "Pica la yema muy picadita, y la cebolla y el pimiento de bote, todo lo más picado que se pueda, que apenas se vea."
+    },
+    {
+     "titulo": "Aliñar",
+     "texto": "Ponle aceite, vinagre y sal. La clara, si se quiere, también se pica igual, que apenas se vea."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño",
+    "porque": "Para el marisco que acompaña.",
+    "alt": "Cava"
+   },
+   "kcal": 155,
+   "prot": 2,
+   "grupos": [],
+   "tipo": "salsa",
+   "especial": true
+  },
+  {
+   "id": "almejas-lorenzo",
+   "apodo": "Almejas a la Lorenzo",
+   "titulo": "Almejas como las hace Lorenzo de la abuela Emiliana",
+   "categoria": "Pescados",
+   "descripcion": "Receta de la abuela Emiliana: almejas abiertas en la sartén sobre un sofrito de bastante ajo y pimiento.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "20 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "almejas"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo (bastantes)"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Sofrito",
+     "texto": "Haz un sofrito con bastante ajo y pimiento, y ponle un poco de sal.",
+     "seg": 420
+    },
+    {
+     "titulo": "Almejas",
+     "texto": "Echa las almejas en la sartén hasta que se abran, y a la mesa calientes.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Parte de la página está borrosa: lo que se lee es esto."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño",
+    "porque": "Marino y fresco.",
+    "alt": "Verdejo"
+   },
+   "kcal": 150,
+   "prot": 8,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "entrante",
+   "especial": true
+  },
+  {
+   "id": "besugo-patatas-abuela",
+   "apodo": "Besugo sobre cama de patatas",
+   "titulo": "Besugo en cacerola con patatas de la abuela Emiliana",
+   "categoria": "Pescados",
+   "descripcion": "Receta de la abuela Emiliana: besugo sobre patatas finas fritas, con limón en los cortes, y una salsa de ajo, cebolla y harina cocida a fuego lento.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "besugo limpio (1,2 kg)"
+    },
+    {
+     "cant": 600,
+     "ud": "g",
+     "nombre": "patatas en rebanadas finas"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón"
+    },
+    {
+     "nombre": "aceite de oliva para freír"
+    },
+    {
+     "cant": 3,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "harina"
+    },
+    {
+     "cant": 250,
+     "ud": "ml",
+     "nombre": "agua"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Patatas",
+     "texto": "Fríe las patatas cortadas en rebanadas finas. Cuando estén fritas, colócalas en la besuguera.",
+     "seg": 600
+    },
+    {
+     "titulo": "Besugo",
+     "texto": "Pon encima el besugo limpio; hazle unas rajas y métele rodajas de limón."
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Fríe unos ajos y cebolla, añade un poco de harina y echa el agua correspondiente.",
+     "seg": 300
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Cuando tenga la salsa, échala a la besuguera y deja que hierva a fuego lento hasta que el besugo esté hecho (unos 20 minutos).",
+     "seg": 1200
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Media página está borrosa por la tinta: he unido lo que se lee; las cantidades son mías."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño",
+    "porque": "Para el besugo y la salsa suave.",
+    "alt": "Txakoli"
+   },
+   "kcal": 465,
+   "prot": 32,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
