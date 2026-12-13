@@ -8409,6 +8409,119 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "gallina-pepitoria",
+   "apodo": "La gallina del mortero",
+   "titulo": "Gallina en pepitoria de la abuela Emiliana",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Receta de la abuela Emiliana: gallina rehogada y guisada a fuego lento con sofrito de cebolla, ajo y perejil, majado de almendras y azafrán, y vino blanco.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "2 h 45 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "gallina en trozos (unos 2 kg)"
+    },
+    {
+     "cant": 1,
+     "nombre": "cabeza de ajo"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "nombre": "perejil"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 4,
+     "nombre": "almendras (así viene; con 12-15 la salsa queda más espesa)"
+    },
+    {
+     "nombre": "azafrán en rama"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "harina"
+    },
+    {
+     "cant": 150,
+     "ud": "ml",
+     "nombre": "vino blanco"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "nombre": "agua, la que cubra"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Rehogar la gallina",
+     "texto": "En una sartén con aceite, rehoga la gallina en trozos hasta que se dore. Resérvala en una cacerola.",
+     "seg": 600
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "En la misma sartén fríe la cebolla picada. Añade la hoja de laurel y una picada de ajos y perejil.",
+     "seg": 480
+    },
+    {
+     "titulo": "Harina",
+     "texto": "Cuando la cebolla empiece a dorarse, añade la cucharada de harina y deja que se tueste lentamente.",
+     "seg": 120
+    },
+    {
+     "titulo": "A la cacerola",
+     "texto": "Vierte el sofrito sobre la gallina."
+    },
+    {
+     "titulo": "Majado",
+     "texto": "En el mortero machaca las almendras y las hebras de azafrán. Añade una cucharada de agua para despegarlo de los bordes y échalo a la cacerola."
+    },
+    {
+     "titulo": "Guisar",
+     "texto": "Cubre de agua, pon a fuego lento y sazona con sal, pimienta y el vino blanco."
+    },
+    {
+     "titulo": "Cocer hasta tierna (añadido)",
+     "texto": "Fuego lento, tapada, hasta que la carne se separe del hueso. La gallina necesita unas 2-2,5 horas; si usas pollo, 45 minutos. Si la salsa queda clara, destapa al final para que reduzca.",
+     "seg": 8100
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno. El tiempo de cocción no venía: es el clásico para gallina.",
+    "En olla rápida, unos 40 minutos desde que sube la válvula.",
+    "Mucha gente le añade al final yemas de huevo duro machacadas en el majado y la clara picada por encima."
+   ],
+   "maridaje": {
+    "tipo": "Generoso",
+    "vino": "Fino de Montilla-Moriles",
+    "porque": "El clásico con almendra y azafrán: seco, salino y con cuerpo para la gallina.",
+    "alt": "Blanco con crianza de Rioja"
+   },
+   "kcal": 760,
+   "prot": 48,
+   "grupos": [
+    "ave",
+    "cuchara"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
