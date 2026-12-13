@@ -7864,7 +7864,7 @@
    "apodo": "El Canónigo y la Cabra",
    "titulo": "Crema de canónigos con queso de cabra",
    "categoria": "Cremas y ensaladas",
-   "descripcion": "La del cuaderno: crema verde de canónigos, puerro y patata con caldo de ave y rulo de cabra fundido.",
+   "descripcion": "La del cuaderno: crema de canónigos, puerro y patata con caldo de ave, servida con queso de cabra desmenuzado por encima.",
    "raciones": 4,
    "unidad": "raciones",
    "tiempo": "40 min",
@@ -7900,6 +7900,15 @@
     },
     {
      "nombre": "sal y pimienta"
+    },
+    {
+     "seccion": "Para decorar"
+    },
+    {
+     "nombre": "hierbas aromáticas"
+    },
+    {
+     "nombre": "trocitos de tomate"
     }
    ],
    "pasos": [
@@ -7908,33 +7917,33 @@
      "texto": "Quita los tallos de los canónigos y las hojas estropeadas, lávalos y escúrrelos. Lava los puerros y córtalos en rodajas finas. Pela las patatas y córtalas en dados."
     },
     {
-     "titulo": "Pochar el puerro (completado)",
-     "texto": "En una olla con el aceite, el puerro a fuego medio con una pizca de sal hasta que esté blando, sin que coja color.",
+     "titulo": "Estofar el puerro",
+     "texto": "En una cazuela amplia calienta el aceite y estofa los puerros a fuego medio hasta que estén blandos.",
      "seg": 480
     },
     {
-     "titulo": "Cocer la patata (completado)",
-     "texto": "Añade las patatas, rehoga un par de minutos y echa el caldo, que casi las cubra. Tapa y cuece a fuego medio hasta que la patata se deshaga al pincharla.",
+     "titulo": "Saltear",
+     "texto": "Incorpora las patatas y los canónigos y saltea unos minutos.",
+     "seg": 180
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Riega con el caldo y deja cocer hasta que las patatas estén tiernas.",
      "seg": 1200
     },
     {
-     "titulo": "Canónigos (completado)",
-     "texto": "Echa los canónigos y, en cuanto se arruguen, apaga el fuego. Si los cueces más, la crema pierde el verde.",
-     "seg": 90
-    },
-    {
-     "titulo": "Queso y triturar (completado)",
-     "texto": "Añade el queso de cabra en trozos (reserva un poco para decorar) y tritura hasta que quede fina. Si queda espesa, un poco más de caldo. Salpimienta."
+     "titulo": "Triturar",
+     "texto": "Retira del fuego, deja atemperar y tritura. Salpimienta."
     },
     {
      "titulo": "Servir",
-     "texto": "Con unos trocitos de queso por encima y un hilo de aceite."
+     "texto": "Desmenuza el queso de cabra. Sirve la crema en cuencos individuales con el queso por encima y decora con hierbas aromáticas y trocitos de tomate."
     }
    ],
    "notas": [
-    "Receta del cuaderno. No venía cómo se cocina: a partir de pochar el puerro lo he completado yo.",
     "Para cena completa, acompáñala con tortilla francesa, pescado a la plancha o pollo: sola tiene poca proteína.",
-    "Con 30 ml de aceite en vez de 50 queda igual de rica y ahorras unas 45 kcal por ración."
+    "Con 30 ml de aceite en vez de 50 queda igual de rica y ahorras unas 45 kcal por ración.",
+    "Si quieres que quede más verde, echa la mitad de los canónigos al final, justo antes de triturar."
    ],
    "maridaje": {
     "tipo": "Blanco",
