@@ -11045,7 +11045,8 @@
    ],
    "notas": [
     "Receta de la abuela Emiliana, de su cuaderno.",
-    "Salen unas 24 croquetas."
+    "Salen unas 24 croquetas.",
+    "Otra versión del cuaderno: cuece el pollo o la gallina con una pastilla de Avecrem y deja poco caldo; pica la carne menudita, dora una cebolla picada, añade la carne, el caldo de la pechuga y un vasito de leche, y harina hasta hacer una pasta. Reboza en huevo batido y harina de rebozar."
    ],
    "maridaje": {
     "tipo": "Blanco",
@@ -13828,6 +13829,313 @@
     "carne"
    ],
    "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "vichyssoise-abuela",
+   "apodo": "La crema fría con nombre francés",
+   "titulo": "Vichyssoise de la abuela Emiliana",
+   "categoria": "Cremas y ensaladas",
+   "descripcion": "Receta de la abuela Emiliana: crema fría de puerro y patata rehogados en mantequilla, cocida en caldo, triturada y terminada con nata, con picadillo de cebolla o cebollino.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "45 min + nevera",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 3,
+     "nombre": "puerros grandes muy blancos"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla mediana"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "cant": 4,
+     "nombre": "patatas"
+    },
+    {
+     "cant": 1,
+     "ud": "l",
+     "nombre": "caldo"
+    },
+    {
+     "cant": 250,
+     "ud": "ml",
+     "nombre": "crema de leche (nata líquida)"
+    },
+    {
+     "nombre": "cebollino o cebolla muy picada"
+    },
+    {
+     "nombre": "sal y pimienta blanca"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Rehogar",
+     "texto": "Parte los tres puerros (solo lo blanco) y la cebolla y rehógalos con la mantequilla hasta que se ablanden, sin dorar.",
+     "seg": 600
+    },
+    {
+     "titulo": "Patatas",
+     "texto": "Corta las patatas en rodajas y rehógalas con los puerros.",
+     "seg": 180
+    },
+    {
+     "titulo": "Cocer",
+     "texto": "Añade el litro de caldo y deja cocer unos 15 minutos, hasta que las patatas estén cocidas.",
+     "seg": 900
+    },
+    {
+     "titulo": "Triturar y enfriar",
+     "texto": "Pásalo todo por la túrmix y mételo en la nevera.",
+     "seg": 7200
+    },
+    {
+     "titulo": "Servir",
+     "texto": "En el momento de servir, añade el cuarto litro de crema ligeramente batida. Sírvela en tazas con un picadillo de cebolla o cebollino."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "La foto sale movida; es la vichyssoise clásica con lo que se lee."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello",
+    "porque": "Cremoso para la crema.",
+    "alt": "Cava brut"
+   },
+   "kcal": 460,
+   "prot": 6,
+   "grupos": [
+    "verdura",
+    "cuchara"
+   ],
+   "tipo": "entrante",
+   "especial": true
+  },
+  {
+   "id": "pollo-champan-abuela",
+   "apodo": "Pollitos de gala",
+   "titulo": "Pollo asado al champán de la abuela Emiliana",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Receta de la abuela Emiliana: pollitos rellenos de manzana y ciruelas, dorados en manteca y asados con champán, servidos en fuente con manzanas rellenas de lombarda, peras cocidas y ciruelas pasas.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "2 h",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 3,
+     "nombre": "pollos pequeños (picantones)"
+    },
+    {
+     "cant": 120,
+     "ud": "g",
+     "nombre": "manteca de cerdo (un poco dentro + 100 g para dorar)"
+    },
+    {
+     "cant": 2,
+     "nombre": "manzanas reinetas"
+    },
+    {
+     "cant": 8,
+     "nombre": "ciruelas pasas para el relleno"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "cant": 375,
+     "ud": "ml",
+     "nombre": "champán (media botella)"
+    },
+    {
+     "seccion": "Guarnición"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "manzanas (un cuarto de kilo)"
+    },
+    {
+     "cant": 50,
+     "ud": "ml",
+     "nombre": "vino (un poco)"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "cant": 1,
+     "ud": "kg",
+     "nombre": "lombarda picada"
+    },
+    {
+     "cant": 5,
+     "nombre": "peras"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón (su zumo)"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "azúcar"
+    },
+    {
+     "cant": 250,
+     "ud": "g",
+     "nombre": "ciruelas pasas (un cuarto de kilo)"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Rellenar",
+     "texto": "Chamusca y arma (brida) los tres pollitos. Ponles dentro un poco de manteca, las dos manzanas reinetas, unas ciruelas pasas y sal."
+    },
+    {
+     "titulo": "Dorar y asar",
+     "texto": "Dóralos en los cien gramos de manteca de cerdo, rocíalos con la media botella de champán y déjalos hacer en el horno (190 °C, añadido) hasta que estén.",
+     "seg": 3600
+    },
+    {
+     "titulo": "Deshuesar",
+     "texto": "Retíralos y pártelos por la mitad quitando los huesos. Reserva la salsa del asado."
+    },
+    {
+     "titulo": "Manzanas",
+     "texto": "Vacía del centro un cuarto de kilo de manzanas, ponles un poco de vino y mantequilla y ásalas al horno. Aparte cuece un kilo de lombarda picada y rellena con ella las manzanas.",
+     "seg": 2400
+    },
+    {
+     "titulo": "Peras",
+     "texto": "Corta cinco peras en trozos y ponlas a cocer con el zumo de un limón, un poco de agua y azúcar hasta que estén tiernas.",
+     "seg": 900
+    },
+    {
+     "titulo": "Ciruelas",
+     "texto": "Aparte, cuece un cuarto de kilo de ciruelas pasas en la salsa del pollo.",
+     "seg": 900
+    },
+    {
+     "titulo": "Montar",
+     "texto": "En una fuente larga, coloca las manzanas en el centro, a los lados los medios pollos y alrededor las peras y las ciruelas. Rocía con la salsa del asado."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Plato de fiesta: para Navidad es perfecto."
+   ],
+   "maridaje": {
+    "tipo": "Espumoso",
+    "vino": "El mismo cava o champán",
+    "porque": "Repite el de la salsa.",
+    "alt": "Blanco con crianza"
+   },
+   "kcal": 760,
+   "prot": 38,
+   "grupos": [
+    "ave"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "crema-castanas-abuela",
+   "apodo": "Pastel de castañas sin horno",
+   "titulo": "Crema de castañas de la abuela Emiliana",
+   "categoria": "Postres",
+   "descripcion": "Receta de la abuela Emiliana: puré de castañas mezclado con crema de chocolate, mantequilla y azúcar glas, cuajado en la nevera en molde de cake y adornado con nata y guindas.",
+   "raciones": 10,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min + nevera",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "castañas"
+    },
+    {
+     "nombre": "sal"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "chocolate"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "mantequilla (+ para el molde)"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "azúcar glas"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "nata montada para adornar"
+    },
+    {
+     "nombre": "guindas"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cocer",
+     "texto": "Limpia el medio kilo de castañas de su cáscara exterior y ponlas a cocer con agua caliente y sal.",
+     "seg": 2100
+    },
+    {
+     "titulo": "Puré",
+     "texto": "Cuando hayan hervido de treinta a cuarenta minutos, retíralas, quítales el agua y, después de pelarlas, pásalas por la batidora en caliente."
+    },
+    {
+     "titulo": "Crema",
+     "texto": "En un cazo aparte funde los 150 g de chocolate. Una vez derretido, agrega los 150 g de mantequilla y otro tanto de azúcar glas y trabájalo con el batidor hasta formar una crema."
+    },
+    {
+     "titulo": "Juntar",
+     "texto": "Cuando esté en su punto, añade el puré de castañas."
+    },
+    {
+     "titulo": "Molde",
+     "texto": "Unta con mantequilla un molde de cake forrado con papel de horno y llénalo de crema. Mételo en la nevera.",
+     "seg": 14400
+    },
+    {
+     "titulo": "Adornar",
+     "texto": "Desmolda y adorna con nata montada y unas guindas."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Pela las castañas en caliente: en frío la piel interior se pega."
+   ],
+   "maridaje": {
+    "tipo": "Dulce",
+    "vino": "Pedro Ximénez",
+    "porque": "Castaña y chocolate.",
+    "alt": "Café"
+   },
+   "kcal": 405,
+   "prot": 3,
+   "grupos": [],
+   "tipo": "postre",
    "especial": true
   }
  ]
