@@ -10016,6 +10016,117 @@
    "grupos": [],
    "tipo": "postre",
    "especial": true
+  },
+  {
+   "id": "pure-marinero",
+   "apodo": "El puré que se fue a la mar",
+   "titulo": "Puré marinero",
+   "categoria": "Fríos y entrantes",
+   "descripcion": "Del cuaderno: puré de patata hecho con el caldo de los mejillones, adornado con mejillones y alcaparras y regado con una vinagreta de anchoas machacadas, cebolla y perejil. Se sirve frío.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "25 min + enfriar",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "paquete de puré de patata (para 4)"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "mejillones"
+    },
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "cant": 250,
+     "ud": "ml",
+     "nombre": "agua (1/4 de litro)"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "alcaparras"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "seccion": "Salsa"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "vinagre"
+    },
+    {
+     "cant": 4,
+     "nombre": "filetes de anchoa en aceite"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla rallada"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "perejil picado"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Abrir los mejillones",
+     "texto": "Pon los mejillones en un cazo con un vaso de agua, tápalos y déjalos a fuego vivo hasta que se abran. Cuela el caldo y resérvalo.",
+     "seg": 240
+    },
+    {
+     "titulo": "Pelar",
+     "texto": "Quita las conchas a los mejillones."
+    },
+    {
+     "titulo": "Puré",
+     "texto": "Prepara el puré con el cuarto de litro de agua, el caldo de los mejillones, la mantequilla y un poco de sal."
+    },
+    {
+     "titulo": "A la fuente",
+     "texto": "Ponlo en una fuente y adórnalo con los mejillones y las alcaparras."
+    },
+    {
+     "titulo": "Salsa",
+     "texto": "Mezcla las 4 cucharadas de aceite con 2 de vinagre, las anchoas machacadas en el mortero, la cebolla rallada y un poco de perejil picado. Sazona con sal y pimienta."
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Vierte la salsa sobre el puré y sírvelo frío.",
+     "seg": 3600
+    }
+   ],
+   "notas": [
+    "Del cuaderno. No decía para cuántos: un paquete normal de puré da para 4.",
+    "Ojo con la sal: anchoas, alcaparras y el caldo de mejillón ya salan."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño",
+    "porque": "Marino y fresco, como el mejillón y la anchoa.",
+    "alt": "Manzanilla fría"
+   },
+   "kcal": 300,
+   "prot": 8,
+   "grupos": [
+    "pescado"
+   ],
+   "tipo": "entrante",
+   "especial": true
   }
  ]
 }
