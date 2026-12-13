@@ -8806,6 +8806,145 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "judias-espanola",
+   "apodo": "Las judías que se hicieron españolas",
+   "titulo": "Judías verdes a la española de la abuela Emiliana",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Receta de la abuela Emiliana: judías verdes cocidas y rehogadas en aceite de ajos dorados con taquitos de jamón y pimienta.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 800,
+     "ud": "g",
+     "nombre": "judías verdes (cantidades puestas por mí)"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 100,
+     "ud": "g",
+     "nombre": "jamón serrano en trocitos"
+    },
+    {
+     "nombre": "pimienta molida y sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cocer las judías",
+     "texto": "Limpia las judías y cuécelas en agua con sal. Ya cocidas, déjalas escurrir bien.",
+     "seg": 720
+    },
+    {
+     "titulo": "Dorar los ajos",
+     "texto": "En una cacerola pon el aceite y, cuando esté caliente, echa los ajos. Una vez dorados, sácalos.",
+     "seg": 120
+    },
+    {
+     "titulo": "Jamón",
+     "texto": "Echa el jamón partido en trocitos y deja que se rehogue unos minutos, apartándolo del fuego si hace falta para que no se queme.",
+     "seg": 120
+    },
+    {
+     "titulo": "Rehogar las judías",
+     "texto": "Incorpora las judías y deja que se rehoguen a fuego lento. Agrega pimienta molida.",
+     "seg": 300
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno. Las cantidades no venían.",
+    "Ojo con la sal: el jamón ya sala."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Verdejo (Rueda)",
+    "porque": "Fresco y herbáceo para la judía; aguanta el jamón.",
+    "alt": "Rosado de Navarra"
+   },
+   "kcal": 215,
+   "prot": 11,
+   "grupos": [
+    "verdura"
+   ],
+   "tipo": "entrante",
+   "especial": true
+  },
+  {
+   "id": "salsa-budin-verduras",
+   "apodo": "La bechamel con lágrimas",
+   "titulo": "Salsa para budín de verduras de la abuela Emiliana",
+   "categoria": "Salsas y bases",
+   "descripcion": "Receta de la abuela Emiliana: bechamel con cebolla muy picadita pochada en mantequilla y pimienta blanca, para napar budines de verdura.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 30,
+     "ud": "g",
+     "nombre": "mantequilla"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "cebolla muy picadita"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "harina (según lo espesa que la quieras)"
+    },
+    {
+     "cant": 250,
+     "ud": "ml",
+     "nombre": "leche hirviendo (un cuarto de litro)"
+    },
+    {
+     "nombre": "sal y pimienta blanca molida"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Pochar la cebolla",
+     "texto": "En un cazo pon la mantequilla y, cuando esté derretida, añade la cebolla muy picadita. Déjala a fuego muy lento unos minutos.",
+     "seg": 360
+    },
+    {
+     "titulo": "Harina",
+     "texto": "Añade la cucharada de harina (depende de la cantidad que quieras hacer) y rehógala bien.",
+     "seg": 60
+    },
+    {
+     "titulo": "Leche",
+     "texto": "Añade el cuarto litro de leche hirviendo sin dejar de remover rápidamente."
+    },
+    {
+     "titulo": "Terminar",
+     "texto": "Añade sal y pimienta blanca molida y deja unos minutos al fuego removiendo continuamente.",
+     "seg": 240
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Con 1 cucharada de harina queda para napar; con 2, más espesa, para gratinar."
+   ],
+   "kcal": 110,
+   "prot": 2,
+   "grupos": [],
+   "tipo": "salsa",
+   "especial": true
   }
  ]
 }
