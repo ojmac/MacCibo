@@ -8945,6 +8945,116 @@
    "grupos": [],
    "tipo": "salsa",
    "especial": true
+  },
+  {
+   "id": "pimientos-rellenos-abuela",
+   "apodo": "Pimientos de boca cerrada",
+   "titulo": "Pimientos rellenos de la abuela Emiliana",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Receta de la abuela Emiliana: pimientos gruesos rellenos de carne picada con tomate, cebolla, ajo, perejil y huevo, fritos y guisados en caldo que se espesa como salsa.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 8,
+     "nombre": "pimientos gruesos y cortos (cantidades puestas por mí)"
+    },
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "carne picada"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "perejil picado"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos batidos"
+    },
+    {
+     "nombre": "pan rallado"
+    },
+    {
+     "nombre": "aceite de oliva para freír"
+    },
+    {
+     "cant": 500,
+     "ud": "ml",
+     "nombre": "caldo de verduras o de huesos"
+    },
+    {
+     "cant": 1,
+     "ud": "cda",
+     "nombre": "harina (un poquito)"
+    },
+    {
+     "nombre": "sal y pimienta molida"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar los pimientos",
+     "texto": "Escoge pimientos gruesos y cortos. Lávalos y quítales el rabo, sacando por ese sitio las semillas con cuidado de no romperlos."
+    },
+    {
+     "titulo": "Relleno",
+     "texto": "Pica muy menuditos los dos tomates, el perejil, el ajo y la cebolla. Añade la carne picada, sal, los dos huevos batidos y algo de pimienta molida. Mezcla todo bien."
+    },
+    {
+     "titulo": "Rellenar",
+     "texto": "Rellena los pimientos, ponlos boca arriba y echa pan rallado en la boca para que no se salga el relleno al freírlos."
+    },
+    {
+     "titulo": "Freír",
+     "texto": "Fríelos en aceite, girándolos para que se doren por todos lados.",
+     "seg": 480
+    },
+    {
+     "titulo": "Guisar en caldo",
+     "texto": "Colócalos en una cacerola y echa el caldo (de verduras, o de haber cocido huesos). Cuece hasta que estén tiernos: unos 40 minutos a fuego lento (tiempo añadido).",
+     "seg": 2400
+    },
+    {
+     "titulo": "Salsa y servir",
+     "texto": "Retira los pimientos. Al caldo que quede añádele un poquito de harina para que espese y sírvelo caliente con los pimientos.",
+     "seg": 180
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno. Las cantidades y el tiempo de cocción no venían.",
+    "La harina, disuelta antes en un poco de caldo frío, para que no haga grumos."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto joven de Rioja",
+    "porque": "Frutal y fácil, va con la carne y el pimiento sin taparlos.",
+    "alt": "Mencía del Bierzo"
+   },
+   "kcal": 570,
+   "prot": 30,
+   "grupos": [
+    "carne",
+    "verdura",
+    "huevo"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
