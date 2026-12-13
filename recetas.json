@@ -8507,7 +8507,8 @@
    "notas": [
     "Receta de la abuela Emiliana, de su cuaderno. El tiempo de cocción no venía: es el clásico para gallina.",
     "En olla rápida, unos 40 minutos desde que sube la válvula.",
-    "Mucha gente le añade al final yemas de huevo duro machacadas en el majado y la clara picada por encima."
+    "Mucha gente le añade al final yemas de huevo duro machacadas en el majado y la clara picada por encima.",
+    "Otra versión del cuaderno, con pollo: dora el pollo troceado en la cacerola con la cebolla y los ajos; cuando la carne esté dorada, ponle vino blanco y coñac y rehoga todo junto. Saca los ajos y la cebolla y haz con ellos una picada con unas almendras y perejil. Vuelve a echarla con un poquito de agua y una cucharada de harina, y deja que se haga."
    ],
    "maridaje": {
     "tipo": "Generoso",
@@ -14136,6 +14137,609 @@
    "prot": 3,
    "grupos": [],
    "tipo": "postre",
+   "especial": true
+  },
+  {
+   "id": "potaje-verdura-abuela",
+   "apodo": "El potaje verde",
+   "titulo": "Potaje de verdura de la abuela Emiliana",
+   "categoria": "Guisos y cuchara",
+   "descripcion": "Receta de la abuela Emiliana: espinacas con tomate, cebolla, ajo y laurel cocidas en crudo a fuego lento, aceite crudo y un majado de ajo, perejil y pimienta al final. Con bacalao si se quiere.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "50 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 600,
+     "ud": "g",
+     "nombre": "espinacas"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomates"
+    },
+    {
+     "cant": 1,
+     "nombre": "pastilla de Avecrem"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 1.2,
+     "ud": "l",
+     "nombre": "agua"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva crudo"
+    },
+    {
+     "seccion": "Majado"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "nombre": "perejil"
+    },
+    {
+     "nombre": "pimienta"
+    },
+    {
+     "seccion": "Opcional"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "bacalao desalado"
+    },
+    {
+     "cant": 400,
+     "ud": "g",
+     "nombre": "garbanzos cocidos"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "En crudo",
+     "texto": "Pon todo en crudo en la olla: espinacas, tomate, la pastilla de Avecrem, la hoja de laurel, la cebolla y el ajo, con el agua. A hervir a fuego lento.",
+     "seg": 900
+    },
+    {
+     "titulo": "Aceite",
+     "texto": "Cuando haya hervido un rato, échale el aceite crudo y sigue a fuego lento (si pones bacalao, ahora).",
+     "seg": 1200
+    },
+    {
+     "titulo": "Majado",
+     "texto": "Cuando esté para apartarlo, haz un majado con un ajo, perejil y pimienta, todo bien picado, y añádelo.",
+     "seg": 120
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Tal como viene en el cuaderno no lleva legumbre; con unos garbanzos cocidos queda un potaje de vigilia completo.",
+    "Las cantidades que no venían son mías."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Verdejo",
+    "porque": "Verdura y bacalao.",
+    "alt": "Agua con gas"
+   },
+   "kcal": 290,
+   "prot": 24,
+   "grupos": [
+    "verdura",
+    "cuchara",
+    "pescado"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "huevos-serrin-abuela",
+   "apodo": "Huevos con serrín",
+   "titulo": "Huevos rellenos de atún (huevos al serrín) de la abuela Emiliana",
+   "categoria": "Huevos y tortillas",
+   "descripcion": "Receta de la abuela Emiliana: huevos duros rellenos de un sofrito de cebolla, tomate, pimiento y atún, con la yema rallada por encima como serrín. Se sirven fríos.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "40 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 8,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 1,
+     "nombre": "tomate"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "pimiento verde (un poquito)"
+    },
+    {
+     "nombre": "azúcar (una pizca)"
+    },
+    {
+     "cant": 0.5,
+     "nombre": "Avecrem (un poquito)"
+    },
+    {
+     "cant": 160,
+     "ud": "g",
+     "nombre": "atún en aceite, escurrido"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cocer",
+     "texto": "Cuece los huevos, pélalos, pártelos por la mitad y quítales las yemas. Coloca las claras en una bandeja.",
+     "seg": 600
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "Pocha la cebolla con un poquito de pimiento muy picadito. Cuando la cebolla esté rubia, pon el tomate y sal, con una pizca de azúcar y un poquito de Avecrem.",
+     "seg": 900
+    },
+    {
+     "titulo": "Atún",
+     "texto": "Cuando el tomate esté frito, añade el atún y pícalo todo con la paleta, muy picadito.",
+     "seg": 120
+    },
+    {
+     "titulo": "Rellenar",
+     "texto": "Con esto rellena las claras."
+    },
+    {
+     "titulo": "Serrín",
+     "texto": "Ralla las yemas por encima con una poca de sal. Se sirven fríos."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "En el cuaderno está dos veces: una lo llama «Huevos al serrín» y la otra lleva las yemas mezcladas en el relleno pasado por el chino.",
+    "Las cantidades que no venían son mías."
+   ],
+   "maridaje": {
+    "tipo": "Generoso",
+    "vino": "Fino",
+    "porque": "Atún y huevo, de aperitivo.",
+    "alt": "Cerveza"
+   },
+   "kcal": 330,
+   "prot": 24,
+   "grupos": [
+    "huevo",
+    "pescado"
+   ],
+   "tipo": "entrante",
+   "porcion": "4 mitades",
+   "especial": true
+  },
+  {
+   "id": "perdices-escabechadas-abuela",
+   "apodo": "Perdices que mejoran solas",
+   "titulo": "Perdices escabechadas de la abuela Emiliana",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Receta de la abuela Emiliana: perdices cocinadas muy despacio en aceite frito, vinagre y vino blanco con cabezas de ajo, cebolla, laurel, pimienta y clavo. Mejoran a los dos o tres días.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "1 h 45 min + reposo",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 3,
+     "nombre": "perdices"
+    },
+    {
+     "cant": 3,
+     "nombre": "cebollas"
+    },
+    {
+     "cant": 3,
+     "nombre": "cabezas de ajo"
+    },
+    {
+     "cant": 2,
+     "nombre": "hojas de laurel"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimienta negra en grano"
+    },
+    {
+     "cant": 2,
+     "nombre": "clavo"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "vino blanco (una taza)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "aceite de oliva (una taza)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "vinagre (una taza)"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Limpiar",
+     "texto": "Limpia las perdices vaciándolas, ábrelas por la parte de la pechuga y ponlas en una cacerola con las cebollas."
+    },
+    {
+     "titulo": "Ajos",
+     "texto": "En una sartén calienta la mitad del aceite y fríe las cabezas de ajo partidas por la mitad. Añádelas a las perdices.",
+     "seg": 300
+    },
+    {
+     "titulo": "Cubrir",
+     "texto": "Cubre las perdices con el vinagre, el resto del aceite y el vino. Sazona con sal y añade el laurel, la pimienta y el clavo."
+    },
+    {
+     "titulo": "Cocción",
+     "texto": "Ponlas a cocción muy lenta, tapadas, hasta que estén tiernas.",
+     "seg": 5400
+    },
+    {
+     "titulo": "Reposar",
+     "texto": "Es un guiso que se puede preparar con dos o tres días de antelación, ya que adquiere mejor sabor al quedar en este adobo."
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Media perdiz por persona. Se comen templadas o frías, con su escabeche y algo de lechuga."
+   ],
+   "maridaje": {
+    "tipo": "Tinto",
+    "vino": "Tinto de Toledo o Méntrida",
+    "porque": "Caza y escabeche castellanos.",
+    "alt": "Amontillado"
+   },
+   "kcal": 470,
+   "prot": 40,
+   "grupos": [
+    "ave"
+   ],
+   "tipo": "plato",
+   "porcion": "media perdiz",
+   "especial": true
+  },
+  {
+   "id": "pollo-asado-abuela",
+   "apodo": "El pollo de los domingos",
+   "titulo": "Pollo asado de la abuela Emiliana",
+   "categoria": "Carnes y salteados",
+   "descripcion": "Receta de la abuela Emiliana: pollos untados de manteca de cerdo, rociados con aceite frito y vino blanco, al horno suave y regados con limón antes de dorarlos.",
+   "raciones": 6,
+   "unidad": "raciones",
+   "tiempo": "1 h 30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 3,
+     "nombre": "pollos"
+    },
+    {
+     "cant": 60,
+     "ud": "g",
+     "nombre": "manteca de cerdo"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite frito (unas cucharadas)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "vino blanco"
+    },
+    {
+     "cant": 1,
+     "nombre": "limón"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Preparar",
+     "texto": "Unta los pollos, limpios y vaciados, con manteca de cerdo y sálalos."
+    },
+    {
+     "titulo": "Aceite y vino",
+     "texto": "Rocíalos con unas cucharadas de aceite frito, ponlos en un recipiente que resista al fuego y rocíalos con el vino."
+    },
+    {
+     "titulo": "Horno suave",
+     "texto": "Mételos al horno suave (170 °C, añadido) hasta que la carne esté bien hecha.",
+     "seg": 4200
+    },
+    {
+     "titulo": "Dorar",
+     "texto": "Antes de dorarlos, riégalos con el zumo de medio limón, sube el fuego y dóralos. Se sirven inmediatamente.",
+     "seg": 900
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Tres pollos dan para una mesa grande; para casa, uno solo y un tercio de todo lo demás."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello con crianza",
+    "porque": "Pollo asado con limón.",
+    "alt": "Tinto joven"
+   },
+   "kcal": 620,
+   "prot": 52,
+   "grupos": [
+    "ave"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "calamares-rellenos-abuela",
+   "apodo": "Calamares con sorpresa",
+   "titulo": "Calamares rellenos de la abuela Emiliana",
+   "categoria": "Pescados",
+   "descripcion": "Receta de la abuela Emiliana: calamares rellenos de carne picada con sus patas, sofrito y Avecrem, al horno en salsa de tomate y pimiento con patatas.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 15 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 8,
+     "nombre": "calamares medianos"
+    },
+    {
+     "cant": 300,
+     "ud": "g",
+     "nombre": "carne picada"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla"
+    },
+    {
+     "cant": 2,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 2,
+     "nombre": "tomate"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde"
+    },
+    {
+     "cant": 1,
+     "nombre": "pastilla de Avecrem"
+    },
+    {
+     "nombre": "perejil"
+    },
+    {
+     "seccion": "Salsa"
+    },
+    {
+     "cant": 3,
+     "nombre": "tomate crudo picado"
+    },
+    {
+     "cant": 1,
+     "nombre": "pimiento verde"
+    },
+    {
+     "cant": 1,
+     "nombre": "cebolla picadita"
+    },
+    {
+     "cant": 1,
+     "nombre": "diente de ajo"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "nombre": "pimienta"
+    },
+    {
+     "cant": 4,
+     "nombre": "patatas"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Carne",
+     "texto": "Pon la carne picada en la sartén y, cuando esté frita, añade la cebolla y el ajo picados.",
+     "seg": 480
+    },
+    {
+     "titulo": "Sofrito",
+     "texto": "Cuando todo esté dorado, pon el tomate y el pimiento. Añade también una pastilla de Avecrem y perejil.",
+     "seg": 600
+    },
+    {
+     "titulo": "Rellenar",
+     "texto": "Rellena los calamares con toda la carne y las patas de los calamares picadas. Ciérralos con un palillo."
+    },
+    {
+     "titulo": "Bandeja",
+     "texto": "Ponlos en la bandeja y échales el tomate crudo con pimiento y cebolla picadita, un ajo también picado, una hoja de laurel, perejil y pimienta."
+    },
+    {
+     "titulo": "Horno",
+     "texto": "Pon alrededor las patatas al bopar (cortadas en trozos) con su condimento y mételo al horno (180 °C, añadido) hasta que las patatas estén tiernas.",
+     "seg": 2700
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Las cantidades que no venían son mías."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Albariño",
+    "porque": "Calamar y tomate.",
+    "alt": "Rosado"
+   },
+   "kcal": 560,
+   "prot": 40,
+   "grupos": [
+    "pescado",
+    "carne"
+   ],
+   "tipo": "plato",
+   "especial": true
+  },
+  {
+   "id": "repollo-salchichas-abuela",
+   "apodo": "Repollo a la alemana",
+   "titulo": "Repollo con salchichas de la abuela Emiliana",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Receta de la abuela Emiliana: col en juliana sobre cebolla dorada, con vino blanco, laurel y perejil, y encima lonchas de tocino ahumado y salchichas Frankfurt. Dos horas de horno tapado.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "2 h 30 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 1,
+     "nombre": "repollo"
+    },
+    {
+     "cant": 2,
+     "nombre": "cebollas"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "vino blanco (un vaso)"
+    },
+    {
+     "cant": 200,
+     "ud": "ml",
+     "nombre": "agua (un vaso)"
+    },
+    {
+     "cant": 1,
+     "nombre": "hoja de laurel"
+    },
+    {
+     "nombre": "perejil"
+    },
+    {
+     "cant": 150,
+     "ud": "g",
+     "nombre": "tocino ahumado (bacon) en lonchas"
+    },
+    {
+     "cant": 8,
+     "nombre": "salchichas Frankfurt"
+    },
+    {
+     "nombre": "sal y pimienta"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Col",
+     "texto": "Limpia la col y córtala como si fuera para sopa juliana."
+    },
+    {
+     "titulo": "Cebolla",
+     "texto": "En una cacerola rehoga un par de cebollas cortadas muy finamente en rodajas. Cuando tengan color dorado, agrega la col mezclándolo bien.",
+     "seg": 900
+    },
+    {
+     "titulo": "Líquido",
+     "texto": "Añade un vaso de vino blanco y otro de agua, laurel y perejil, sal y pimienta. Tapa y deja así unos diez minutos.",
+     "seg": 600
+    },
+    {
+     "titulo": "Encima",
+     "texto": "Pon encima lonchas de tocino ahumado y las salchichas Frankfurt abiertas por la mitad."
+    },
+    {
+     "titulo": "Horno",
+     "texto": "Tapa y mételo en el horno (160 °C, añadido) hasta que esté, que tardará alrededor de dos horas.",
+     "seg": 7200
+    }
+   ],
+   "notas": [
+    "Receta de la abuela Emiliana, de su cuaderno.",
+    "Las cantidades que no venían son mías."
+   ],
+   "maridaje": {
+    "tipo": "Cerveza",
+    "vino": "Cerveza de trigo",
+    "porque": "Es casi un chucrut.",
+    "alt": "Blanco riesling"
+   },
+   "kcal": 520,
+   "prot": 22,
+   "grupos": [
+    "verdura",
+    "carne"
+   ],
+   "tipo": "plato",
    "especial": true
   }
  ]
