@@ -16946,6 +16946,92 @@
    ],
    "tipo": "plato",
    "especial": true
+  },
+  {
+   "id": "pure-boniato",
+   "apodo": "Boniato en terciopelo",
+   "titulo": "Puré de boniato fino",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Boniato asado, triturado en caliente con mantequilla fría y pasado por colador fino: sedoso, brillante y naranja, como el de restaurante.",
+   "raciones": 4,
+   "unidad": "raciones",
+   "tiempo": "1 h 10 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 700,
+     "ud": "g",
+     "nombre": "boniato de carne naranja (unos 2, pesados enteros)"
+    },
+    {
+     "cant": 50,
+     "ud": "g",
+     "nombre": "mantequilla fría en dados"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "leche entera caliente (o nata, para más untuosidad)"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "sal"
+    },
+    {
+     "nombre": "nuez moscada rallada, una pizca"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "zumo de limón o vinagre de Jerez"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Asar",
+     "texto": "Lava los boniatos, pínchalos con un tenedor y ásalos enteros, con piel, a 200 °C hasta que estén blanditos del todo y suelten almíbar. Asado en vez de hervido: menos agua y más sabor.",
+     "seg": 3300
+    },
+    {
+     "titulo": "Pelar en caliente",
+     "texto": "Ábrelos y saca la pulpa con una cuchara, todavía caliente. Si se enfría, el puré queda engrudoso."
+    },
+    {
+     "titulo": "Triturar con la mantequilla",
+     "texto": "Tritura la pulpa caliente con la batidora añadiendo la mantequilla poco a poco y luego la leche a chorritos, hasta que quede liso y brillante. Que quede espeso: que se sostenga en la cuchara."
+    },
+    {
+     "titulo": "Pasar por colador fino",
+     "texto": "Pásalo por un colador fino apretando con una espátula. Es el truco de la textura sedosa: quita las fibras."
+    },
+    {
+     "titulo": "Ajustar",
+     "texto": "Sal, nuez moscada y unas gotas de limón o vinagre de Jerez, que cortan el dulzor. Prueba y rectifica."
+    },
+    {
+     "titulo": "Servir",
+     "texto": "Caliente, extendido con el dorso de la cuchara en el plato. Si tienes que esperar, tápalo con film pegado a la superficie para que no haga costra."
+    }
+   ],
+   "notas": [
+    "Va de lujo con carrillada, carne guisada, pato o pescado a la plancha.",
+    "Versión ligera: cambia la mantequilla por 2 cucharadas de aceite de oliva suave.",
+    "Con prisa: boniato pinchado y envuelto en papel de cocina, 10-12 min al microondas."
+   ],
+   "maridaje": {
+    "tipo": "Blanco",
+    "vino": "Godello con algo de barrica",
+    "porque": "Tiene cuerpo para la mantequilla y frescura para el dulzor del boniato.",
+    "alt": "Si va con carne guisada, el tinto del plato principal."
+   },
+   "kcal": 215,
+   "prot": 3,
+   "grupos": [
+    "verdura"
+   ],
+   "tipo": "guarnicion",
+   "especial": true
   }
  ]
 }
