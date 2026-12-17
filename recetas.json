@@ -16949,29 +16949,39 @@
   },
   {
    "id": "pure-boniato",
-   "apodo": "Boniato en terciopelo",
-   "titulo": "Puré de boniato fino",
-   "categoria": "Verduras y guarniciones",
-   "descripcion": "Boniato asado, triturado en caliente con mantequilla fría y pasado por colador fino: sedoso, brillante y naranja, como el de restaurante.",
+   "apodo": "El naranja del pulpo",
+   "titulo": "Crema densa de boniato asado para pulpo",
+   "categoria": "Salsas y bases",
+   "descripcion": "Crema espesa, brillante y dulzona de boniato asado hasta caramelizar, con un punto de pimentón ahumado. En poca cantidad, de acompañamiento del pulpo a la brasa.",
    "raciones": 4,
    "unidad": "raciones",
-   "tiempo": "1 h 10 min",
+   "tiempo": "1 h 15 min",
    "foto": null,
    "ingredientes": [
     {
-     "cant": 700,
+     "cant": 600,
      "ud": "g",
-     "nombre": "boniato de carne naranja (unos 2, pesados enteros)"
+     "nombre": "boniato de carne naranja (pesado entero)"
     },
     {
-     "cant": 50,
+     "cant": 40,
      "ud": "g",
      "nombre": "mantequilla fría en dados"
     },
     {
-     "cant": 100,
-     "ud": "ml",
-     "nombre": "leche entera caliente (o nata, para más untuosidad)"
+     "cant": 2,
+     "ud": "cda",
+     "nombre": "aceite de oliva virgen extra"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "pimentón de la Vera ahumado dulce"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "vinagre de Jerez"
     },
     {
      "cant": 0.5,
@@ -16979,58 +16989,51 @@
      "nombre": "sal"
     },
     {
-     "nombre": "nuez moscada rallada, una pizca"
-    },
-    {
-     "cant": 0.5,
-     "ud": "cdta",
-     "nombre": "zumo de limón o vinagre de Jerez"
+     "cant": 40,
+     "ud": "ml",
+     "nombre": "agua de cocer el pulpo o caldo caliente (solo si hace falta)"
     }
    ],
    "pasos": [
     {
-     "titulo": "Asar",
-     "texto": "Lava los boniatos, pínchalos con un tenedor y ásalos enteros, con piel, a 200 °C hasta que estén blanditos del todo y suelten almíbar. Asado en vez de hervido: menos agua y más sabor.",
-     "seg": 3300
+     "titulo": "Asar hasta caramelizar",
+     "texto": "Pincha los boniatos y ásalos enteros con piel a 200 °C hasta que estén muy blandos y suelten almíbar caramelizado. Ese tostado da el sabor fuerte y dulzón.",
+     "seg": 3900
     },
     {
-     "titulo": "Pelar en caliente",
-     "texto": "Ábrelos y saca la pulpa con una cuchara, todavía caliente. Si se enfría, el puré queda engrudoso."
+     "titulo": "Sacar la pulpa",
+     "texto": "Ábrelos y saca la pulpa en caliente, raspando bien la parte pegada a la piel, que es la más caramelizada."
     },
     {
-     "titulo": "Triturar con la mantequilla",
-     "texto": "Tritura la pulpa caliente con la batidora añadiendo la mantequilla poco a poco y luego la leche a chorritos, hasta que quede liso y brillante. Que quede espeso: que se sostenga en la cuchara."
+     "titulo": "Triturar espeso",
+     "texto": "Tritura la pulpa caliente con la mantequilla, el aceite, el pimentón, el vinagre y la sal. Sin leche: tiene que quedar densa. Solo si no gira la batidora, añade el agua o caldo a cucharadas."
     },
     {
-     "titulo": "Pasar por colador fino",
-     "texto": "Pásalo por un colador fino apretando con una espátula. Es el truco de la textura sedosa: quita las fibras."
-    },
-    {
-     "titulo": "Ajustar",
-     "texto": "Sal, nuez moscada y unas gotas de limón o vinagre de Jerez, que cortan el dulzor. Prueba y rectifica."
+     "titulo": "Colar",
+     "texto": "Pásala por un colador fino apretando con una espátula, para que quede lisa y brillante."
     },
     {
      "titulo": "Servir",
-     "texto": "Caliente, extendido con el dorso de la cuchara en el plato. Si tienes que esperar, tápalo con film pegado a la superficie para que no haga costra."
+     "texto": "Templada, una cucharada generosa arrastrada en el plato junto al pulpo a la brasa, con aceite de oliva y sal en escamas por encima."
     }
    ],
    "notas": [
-    "Va de lujo con carrillada, carne guisada, pato o pescado a la plancha.",
-    "Versión ligera: cambia la mantequilla por 2 cucharadas de aceite de oliva suave.",
-    "Con prisa: boniato pinchado y envuelto en papel de cocina, 10-12 min al microondas."
+    "Más intensa: 5 minutos en un cazo a fuego suave removiendo, para que pierda agua.",
+    "Aguanta 4 días en la nevera con film pegado; se calienta en el microondas a golpes cortos.",
+    "También va con carrillada, pato o vieiras."
    ],
    "maridaje": {
     "tipo": "Blanco",
-    "vino": "Godello con algo de barrica",
-    "porque": "Tiene cuerpo para la mantequilla y frescura para el dulzor del boniato.",
-    "alt": "Si va con carne guisada, el tinto del plato principal."
+    "vino": "Albariño",
+    "porque": "Con el pulpo, de cajón: la acidez equilibra el dulzor del boniato.",
+    "alt": "Godello con algo de barrica."
    },
-   "kcal": 215,
-   "prot": 3,
+   "kcal": 190,
+   "prot": 2,
    "grupos": [
     "verdura"
    ],
-   "tipo": "guarnicion",
+   "tipo": "salsa",
    "especial": true
   }
  ]
