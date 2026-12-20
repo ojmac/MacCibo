@@ -17035,6 +17035,115 @@
    ],
    "tipo": "salsa",
    "especial": true
+  },
+  {
+   "id": "espinacas-picada-huevo",
+   "apodo": "Espinacas con majao y huevo (nada de Popeye)",
+   "titulo": "Espinacas con picada y huevo",
+   "categoria": "Verduras y guarniciones",
+   "descripcion": "Espinacas cocidas con una picada de ajo, pan frito, comino y vino blanco, y dos huevos que cuajan un poco al final.",
+   "raciones": 2,
+   "unidad": "raciones",
+   "tiempo": "25 min",
+   "foto": null,
+   "ingredientes": [
+    {
+     "cant": 500,
+     "ud": "g",
+     "nombre": "espinacas"
+    },
+    {
+     "cant": 4,
+     "nombre": "dientes de ajo"
+    },
+    {
+     "cant": 4,
+     "ud": "cda",
+     "nombre": "aceite de oliva"
+    },
+    {
+     "cant": 2,
+     "nombre": "rebanadas de pan"
+    },
+    {
+     "cant": 3,
+     "ud": "cda",
+     "nombre": "vino blanco (o un chorreón de vinagre, menos cantidad)"
+    },
+    {
+     "cant": 0.25,
+     "ud": "cdta",
+     "nombre": "pimienta"
+    },
+    {
+     "cant": 0.5,
+     "ud": "cdta",
+     "nombre": "comino"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "pimentón"
+    },
+    {
+     "cant": 100,
+     "ud": "ml",
+     "nombre": "agua"
+    },
+    {
+     "cant": 2,
+     "nombre": "huevos"
+    },
+    {
+     "cant": 1,
+     "ud": "cdta",
+     "nombre": "sal"
+    }
+   ],
+   "pasos": [
+    {
+     "titulo": "Cocer las espinacas",
+     "texto": "Cuécelas en agua con sal hasta que estén tiernas y escúrrelas bien. También se pueden freír en vez de cocer.",
+     "seg": 300
+    },
+    {
+     "titulo": "Freír ajos y pan",
+     "texto": "En una sartén con el aceite, fríe los ajos enteros y sácalos. En el mismo aceite fríe el pan hasta que esté dorado y sácalo también.",
+     "seg": 240
+    },
+    {
+     "titulo": "Hacer la picada",
+     "texto": "En el mortero, machaca los ajos fritos con el pan frito, la pimienta, el comino y el vino blanco hasta tener un majao."
+    },
+    {
+     "titulo": "Juntar",
+     "texto": "En la sartén, echa las espinacas con la picada, el pimentón, el agua y la sal. Mezcla y deja que se haga a fuego suave.",
+     "seg": 300
+    },
+    {
+     "titulo": "Los huevos",
+     "texto": "Al final, añade los huevos y remueve bien, sin dejarlo mucho rato, para que cuajen solo un poco.",
+     "seg": 90
+    }
+   ],
+   "notas": [
+    "Las cantidades de aceite, vino, agua, sal y comino son aproximadas; se dictó al ojo (medio kilo de espinacas, 4 ajos, 2 rebanadas de pan, 2 huevos).",
+    "Con vinagre en vez de vino: un buen chorreón, pero menos cantidad."
+   ],
+   "maridaje": {
+    "tipo": "Sin alcohol",
+    "vino": "Agua con gas con limón",
+    "porque": "Es plato de diario: aligera el majao.",
+    "alt": "Cerveza 0,0 bien fría."
+   },
+   "kcal": 310,
+   "prot": 15,
+   "grupos": [
+    "verdura",
+    "huevo"
+   ],
+   "tipo": "plato",
+   "especial": true
   }
  ]
 }
