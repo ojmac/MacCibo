@@ -2179,7 +2179,7 @@
    "raciones": 3,
    "unidad": "raciones",
    "tiempo": "40 min",
-   "foto": null,
+   "foto": "fotos/ternera-ostras.jpg",
    "ingredientes": [
     {
      "cant": 600,
